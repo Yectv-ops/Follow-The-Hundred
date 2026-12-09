@@ -86,15 +86,15 @@ export const HundredBar: React.FC<{
                 style={{
                   position: 'absolute',
                   left,
-                  top: height + 14 + (i % 2) * 52,
+                  top: height + 14 + (i % 2) * 64,
                   width: Math.max(w, 160),
                   opacity: o * (highlight !== undefined && highlight !== i ? 0.4 : 1),
                   fontFamily: TITLE,
                   color: C.ink,
                 }}
               >
-                <div style={{fontFamily: MONO, fontWeight: 700, fontSize: 28}}>${s.value.toFixed(s.value < 10 ? 2 : 0)}</div>
-                <div style={{fontSize: 22}}>{s.label}</div>
+                <div style={{fontFamily: MONO, fontWeight: 700, fontSize: 36}}>${s.value.toFixed(s.value < 10 ? 2 : 0)}</div>
+                <div style={{fontSize: 26}}>{s.label}</div>
               </div>
             );
           });
