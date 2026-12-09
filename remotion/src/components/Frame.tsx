@@ -1,22 +1,28 @@
 import React from 'react';
-import {AbsoluteFill} from 'remotion';
+import {AbsoluteFill, useCurrentFrame} from 'remotion';
 import {C} from '../brand';
 import {TITLE} from '../fonts';
 
 // Cream background, subtle paper grain via gradient. Every scene sits in this.
-export const Frame: React.FC<{children: React.ReactNode; dark?: boolean}> = ({children, dark}) => (
-  <AbsoluteFill
-    style={{
-      background: dark
-        ? `radial-gradient(circle at 50% 40%, #1B3A2A, ${C.ink})`
-        : `radial-gradient(circle at 50% 35%, #FBF8F0, ${C.cream} 70%)`,
-      fontFamily: TITLE,
-      color: dark ? C.cream : C.ink,
-    }}
-  >
-    {children}
-  </AbsoluteFill>
-);
+export const Frame: React.FC<{children: React.ReactNode; dark?: boolean}> = ({children, dark}) => {
+  const f = useCurrentFrame();
+  // the light source drifts slowly so even text-only scenes keep moving
+  const x = 50 + Math.sin(f / 90) * 12;
+  const y = 38 + Math.cos(f / 110) * 8;
+  return (
+    <AbsoluteFill
+      style={{
+        background: dark
+          ? `radial-gradient(circle at ${x}% ${y}%, #22483A, ${C.ink} 75%)`
+          : `radial-gradient(circle at ${x}% ${y}%, #FFFDF7, ${C.cream} 65%, #EAE3D3)`,
+        fontFamily: TITLE,
+        color: dark ? C.cream : C.ink,
+      }}
+    >
+      {children}
+    </AbsoluteFill>
+  );
+};
 
 export const PlaceholderBanner: React.FC = () => (
   <div

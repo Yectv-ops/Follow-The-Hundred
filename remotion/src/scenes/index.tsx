@@ -56,6 +56,19 @@ const Big: React.FC<{children: React.ReactNode; size: number; delay?: number; mo
 
 type P = {s: Scene; ep: Episode; vertical: boolean};
 
+// "$1.50" -> counts up from 0 while keeping prefix, decimals and suffix. Non-numeric text is returned as-is.
+const useCountUp = (text: string | undefined, delay = 4, dur = 26) => {
+  const f = useCurrentFrame();
+  if (!text) return '';
+  const m = text.match(/^([^0-9]*)([0-9][0-9,]*\.?[0-9]*)(.*)$/);
+  if (!m) return text;
+  const target = parseFloat(m[2].replace(/,/g, ''));
+  const dec = (m[2].split('.')[1] ?? '').length;
+  const t = interpolate(f, [delay, delay + dur], [0, 1], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp', easing: (x) => 1 - Math.pow(1 - x, 3)});
+  const v = (target * t).toLocaleString('en-US', {minimumFractionDigits: dec, maximumFractionDigits: dec});
+  return `${m[1]}${v}${m[3]}`;
+};
+
 const Title: React.FC<P> = ({s, vertical}) => (
   <Frame>
     <div style={{margin: 'auto', padding: 80, display: 'flex', flexDirection: 'column', gap: 24, alignItems: 'center'}}>
@@ -93,13 +106,14 @@ const Bar: React.FC<P> = ({s, ep, vertical}) => (
 
 const NumberScene: React.FC<P> = ({s, vertical}) => {
   const f = useCurrentFrame();
-  const shake = f > 8 && f < 14 ? Math.sin(f * 3) * 4 : 0;
+  const count = useCountUp(s.value);
+  const shake = f > 30 && f < 36 ? Math.sin(f * 3) * 4 : 0; // tiny thud when the count lands
   return (
     <Frame>
       <div style={{margin: 'auto', display: 'flex', flexDirection: 'column', gap: 30, alignItems: 'center', padding: 60}}>
         {s.title && <Big size={vertical ? 52 : 48}>{s.title}</Big>}
         <div style={{transform: `translateX(${shake}px)`}}>
-          <Big size={vertical ? 200 : 240} mono color={C.green} delay={4}>{s.value}</Big>
+          <Big size={vertical ? 200 : 240} mono color={C.green} delay={4}>{count}</Big>
         </div>
         {s.comparison && <Big size={vertical ? 44 : 40} delay={20}>{s.comparison}</Big>}
       </div>
@@ -122,10 +136,18 @@ const Bars: React.FC<P> = ({s, vertical}) => {
           return (
             <div key={i} style={{display: 'flex', alignItems: 'center', gap: 20}}>
               <div style={{width: vertical ? 260 : 300, fontSize: 32, textAlign: 'right'}}>{x.label}</div>
-              <div style={{height: 64, width: (x.value / max) * W * p, background: SLICE_COLORS[i % SLICE_COLORS.length], borderRadius: 8}} />
+              <div
+                style={{
+                  height: 64,
+                  width: (x.value / max) * W * p,
+                  background: `linear-gradient(90deg, ${SLICE_COLORS[i % SLICE_COLORS.length]}, ${SLICE_COLORS[(i + 1) % SLICE_COLORS.length]})`,
+                  borderRadius: 12,
+                  boxShadow: '0 10px 24px rgba(20,38,28,0.18), inset 0 2px 0 rgba(255,255,255,0.25)',
+                }}
+              />
               <div style={{fontFamily: MONO, fontSize: 32, fontWeight: 700, opacity: p}}>
                 {s.unit === '$' ? '$' : ''}
-                {x.value.toLocaleString('en-US')}
+                {Math.round(x.value * p * (Number.isInteger(x.value) ? 1 : 100)) / (Number.isInteger(x.value) ? 1 : 100)}
                 {s.unit && s.unit !== '$' ? s.unit : ''}
               </div>
             </div>
@@ -145,14 +167,26 @@ const Line: React.FC<P> = ({s, vertical}) => {
   const pts = d.map((x, i) => [(i / Math.max(d.length - 1, 1)) * W, H - (x.value / max) * H] as const);
   const prog = interpolate(f, [5, 60], [0, 1], {extrapolateRight: 'clamp'});
   const path = pts.map((p, i) => `${i ? 'L' : 'M'}${p[0]},${p[1]}`).join(' ');
-  const len = W * 2;
   return (
     <Frame>
       <div style={{position: 'absolute', top: vertical ? 280 : 70, width: '100%'}}>{s.title && <Big size={56}>{s.title}</Big>}</div>
       <svg width={W + 100} height={H + 80} style={{position: 'absolute', left: vertical ? 40 : 210, top: vertical ? 620 : 230}}>
         <g transform="translate(40,20)">
+          <defs>
+            <linearGradient id="area" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0%" stopColor={C.slice2} stopOpacity={0.55} />
+              <stop offset="100%" stopColor={C.slice3} stopOpacity={0} />
+            </linearGradient>
+            <clipPath id="reveal">
+              <rect x={0} y={-20} width={W * prog} height={H + 40} />
+            </clipPath>
+          </defs>
+          <path d={`${path} L${W},${H} L0,${H} Z`} fill="url(#area)" clipPath="url(#reveal)" />
+          {[0.25, 0.5, 0.75].map((g) => (
+            <line key={g} x1={0} y1={H * g} x2={W} y2={H * g} stroke={C.ink} strokeOpacity={0.08} strokeWidth={2} />
+          ))}
           <line x1={0} y1={H} x2={W} y2={H} stroke={C.ink} strokeWidth={3} />
-          <path d={path} fill="none" stroke={C.green} strokeWidth={10} strokeLinejoin="round" strokeDasharray={len} strokeDashoffset={len * (1 - prog)} />
+          <path d={path} fill="none" stroke={C.green} strokeWidth={10} strokeLinejoin="round" strokeLinecap="round" clipPath="url(#reveal)" />
           {pts.map((p, i) =>
             i / Math.max(d.length - 1, 1) <= prog ? (
               <g key={i}>
