@@ -1,17 +1,43 @@
 import React from 'react';
-import {AbsoluteFill, Audio, interpolate, Sequence, staticFile, useCurrentFrame, useVideoConfig} from 'remotion';
+import {AbsoluteFill, Audio, staticFile, useCurrentFrame, useVideoConfig} from 'remotion';
+import {linearTiming, TransitionSeries} from '@remotion/transitions';
+import {fade} from '@remotion/transitions/fade';
+import {slide} from '@remotion/transitions/slide';
+import {wipe} from '@remotion/transitions/wipe';
+import {flip} from '@remotion/transitions/flip';
+import {pushCut} from '@remotion/transitions/push-cut';
 import {C, FPS} from '../brand';
 import {TITLE} from '../fonts';
 import {PlaceholderBanner} from '../components/Frame';
 import {SceneView} from '../scenes';
-import type {Episode} from '../types';
+import type {Episode, Scene} from '../types';
 
-export const episodeFrames = (ep: Episode) => ep.scenes.reduce((a, s) => a + Math.round(s.seconds * FPS), 0);
+// Transition length. pipeline/eleven.py uses the same value to place narration (TRANSITION_S).
+export const TRANSITION_FRAMES = 12;
 
-// Each scene fades in over 8 frames so cuts never feel abrupt.
-const Fade: React.FC<{children: React.ReactNode}> = ({children}) => {
-  const f = useCurrentFrame();
-  return <AbsoluteFill style={{opacity: interpolate(f, [0, 8], [0, 1], {extrapolateRight: 'clamp'})}}>{children}</AbsoluteFill>;
+export const transitionFor = (s: Scene, i: number): NonNullable<Scene['transition']> => {
+  if (i === 0) return 'none';
+  if (s.transition) return s.transition;
+  if (s.type === 'chapter') return 'wipe';
+  if (s.type === 'teaser') return 'flip';
+  if (s.type === 'number' || s.type === 'bar') return 'push';
+  return i % 2 ? 'fade' : 'slide';
+};
+
+const frames = (s: Scene) => Math.round(s.seconds * FPS);
+
+export const episodeFrames = (ep: Episode) =>
+  ep.scenes.reduce((a, s, i) => a + frames(s) - (transitionFor(s, i) === 'none' ? 0 : TRANSITION_FRAMES), 0);
+
+const presentation = (t: string, i: number) => {
+  const dirs = ['from-right', 'from-bottom', 'from-left'] as const;
+  switch (t) {
+    case 'slide': return slide({direction: dirs[i % 3]});
+    case 'wipe': return wipe({direction: 'from-left'});
+    case 'flip': return flip({direction: 'from-bottom'});
+    case 'push': return pushCut({flashColor: C.cream});
+    default: return fade();
+  }
 };
 
 const Captions: React.FC<{ep: Episode}> = ({ep}) => {
@@ -32,21 +58,22 @@ const Captions: React.FC<{ep: Episode}> = ({ep}) => {
 export const EpisodeVideo: React.FC<{ep: Episode}> = ({ep}) => {
   const {width, height} = useVideoConfig();
   const vertical = height > width;
-  let from = 0;
   return (
     <AbsoluteFill style={{background: C.cream}}>
-      {ep.scenes.map((s) => {
-        const d = Math.round(s.seconds * FPS);
-        const el = (
-          <Sequence key={s.id} from={from} durationInFrames={d} name={`${s.id} (${s.type})`}>
-            <Fade>
+      <TransitionSeries>
+        {ep.scenes.flatMap((s, i) => {
+          const t = transitionFor(s, i);
+          const out: React.ReactNode[] = [];
+          if (t !== 'none')
+            out.push(<TransitionSeries.Transition key={`t${s.id}`} presentation={presentation(t, i) as never} timing={linearTiming({durationInFrames: TRANSITION_FRAMES})} />);
+          out.push(
+            <TransitionSeries.Sequence key={s.id} durationInFrames={frames(s)} name={`${s.id} (${s.type})`}>
               <SceneView s={s} ep={ep} vertical={vertical} />
-            </Fade>
-          </Sequence>
-        );
-        from += d;
-        return el;
-      })}
+            </TransitionSeries.Sequence>,
+          );
+          return out;
+        })}
+      </TransitionSeries>
       {ep.audio && <Audio src={staticFile(ep.audio)} />}
       {vertical && <Captions ep={ep} />}
       {ep.placeholder && <PlaceholderBanner />}

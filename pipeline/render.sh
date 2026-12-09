@@ -16,6 +16,7 @@ case "$KIND" in
   short) npx remotion render Short "$OUT/raw_short.mp4" --props="$PROPS" --gl=swangle ;;
   thumb) npx remotion still Thumbnail "$OUT/thumbnail.png" --props="$PROPS" --gl=swangle; exit 0 ;;
 esac
+python3 "$ROOT/pipeline/sfx.py" plan "$SLUG" >/dev/null
 AUDIO="$(python3 -c "import json,sys; print(json.load(open(sys.argv[1])).get('audio',''))" "$EP")"
 if [[ -n "$AUDIO" ]]; then
   python3 "$ROOT/pipeline/mix.py" "$OUT/raw_$KIND.mp4" "$ROOT/remotion/public/$AUDIO" "$OUT/$KIND.mp4" \

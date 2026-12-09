@@ -14,9 +14,9 @@ export const Thumbnail: React.FC<{ep: Episode}> = ({ep}) => {
   const t = ep.thumbnail ?? {object: 'bill' as const, number: '$100', words: 'Where it goes'};
   return (
     <AbsoluteFill style={{background: `radial-gradient(circle at 70% 50%, #FFFFFF, ${C.cream} 65%)`}}>
-      <AbsoluteFill style={{left: 380}}>
+      <AbsoluteFill style={{left: 300}}>
         {/* at: 3D objects animate in, so pin them at a settled pose. */}
-        <Stage camera={[0, 1, 9]}>
+        <Stage camera={[0, 1.2, 10.5]}>
           {t.object === 'hotdog' ? <HotDog3D at={50} /> : t.object === 'store' ? <Store3D at={150} /> : <Bill3D at={30} />}
         </Stage>
       </AbsoluteFill>

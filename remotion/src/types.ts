@@ -46,6 +46,7 @@ export const scene = z.object({
   photo: z.object({file: z.string(), credit: z.string()}).optional(),
   labels: z.array(z.object({text: z.string(), x: z.number(), y: z.number()})).optional(),
   source: source.optional(),
+  transition: z.enum(['fade', 'slide', 'wipe', 'flip', 'push', 'none']).optional(), // into this scene; default picked by type
 });
 
 export const episode = z.object({

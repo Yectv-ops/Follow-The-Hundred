@@ -1,12 +1,12 @@
 #!/usr/bin/env bash
 # Renders the Blender hero assets once (CLAUDE.md section 4) and writes assets/hero/{intro,sting}.mp4.
-# Needs: python with `bpy` (pip install bpy) and ffmpeg. ~20 min intro + ~8 min sting on 4 CPU cores at 8 samples.
+# Needs: python with `bpy` (pip install bpy) and ffmpeg. ~50 min intro + ~20 min sting on 4 CPU cores at 16 samples + motion blur.
 # Usage: pipeline/render_hero.sh [intro|sting|all]
 set -euo pipefail
 ROOT="$(cd "$(dirname "$0")/.." && pwd)"
 PY="${BPY_PYTHON:-python3}"
 WHAT="${1:-all}"
-export HERO_SAMPLES="${HERO_SAMPLES:-8}"
+export HERO_SAMPLES="${HERO_SAMPLES:-16}"
 for name in intro sting; do
   [[ "$WHAT" == all || "$WHAT" == "$name" ]] || continue
   out="$(mktemp -d)"

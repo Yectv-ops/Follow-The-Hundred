@@ -24,22 +24,32 @@ const Big: React.FC<{children: React.ReactNode; size: number; delay?: number; mo
   mono,
   color,
 }) => {
-  const p = useIn(delay);
+  const f = useCurrentFrame();
+  const {fps} = useVideoConfig();
+  const style: React.CSSProperties = {
+    fontFamily: mono ? MONO : TITLE,
+    fontWeight: 700,
+    fontSize: size,
+    lineHeight: 1.08,
+    letterSpacing: mono ? 0 : -1,
+    color,
+    textAlign: 'center',
+  };
+  // Kinetic type: each word rises in with a small stagger. Mono (numbers) lands as one block with a scale pop.
+  if (typeof children !== 'string' || mono) {
+    const p = spring({frame: f - delay, fps, config: {damping: 12, mass: 0.7}});
+    return <div style={{...style, opacity: Math.min(p * 1.5, 1), transform: `translateY(${(1 - p) * 30}px) scale(${0.85 + 0.15 * p})`}}>{children}</div>;
+  }
   return (
-    <div
-      style={{
-        fontFamily: mono ? MONO : TITLE,
-        fontWeight: 700,
-        fontSize: size,
-        lineHeight: 1.05,
-        letterSpacing: mono ? 0 : -1,
-        opacity: p,
-        transform: `translateY(${(1 - p) * 30}px)`,
-        color,
-        textAlign: 'center',
-      }}
-    >
-      {children}
+    <div style={style}>
+      {children.split(' ').map((w, i) => {
+        const p = spring({frame: f - delay - i * 3, fps, config: {damping: 16}});
+        return (
+          <span key={i} style={{display: 'inline-block', marginRight: '0.25em', opacity: p, transform: `translateY(${(1 - p) * 0.5}em)`}}>
+            {w}
+          </span>
+        );
+      })}
     </div>
   );
 };
@@ -175,16 +185,23 @@ const Photo: React.FC<P> = ({s, vertical}) => {
   );
 };
 
-const ThreeWrap: React.FC<P & {children: React.ReactNode; camera?: [number, number, number]}> = ({s, vertical, children, camera}) => (
-  <Frame>
-    <Stage camera={camera ?? (vertical ? [0, 1.5, 14] : [0, 1.5, 9])}>{children}</Stage>
-    {s.title && (
-      <div style={{position: 'absolute', bottom: vertical ? 420 : 110, width: '100%'}}>
-        <Big size={vertical ? 64 : 64} delay={10}>{s.title}</Big>
-      </div>
-    )}
-  </Frame>
-);
+type V3 = [number, number, number];
+const ThreeWrap: React.FC<P & {children: React.ReactNode; camera?: V3; cameraTo?: V3; target?: V3}> = ({s, vertical, children, camera, cameraTo, target}) => {
+  const z = vertical ? 1.6 : 1; // vertical frames need the camera further back
+  const sc = (v?: V3) => (v ? ([v[0], v[1], v[2] * z] as V3) : undefined);
+  return (
+    <Frame>
+      <Stage camera={sc(camera) ?? [0.6, 1.2, 9 * z]} cameraTo={sc(cameraTo) ?? [-0.6, 0.8, 8 * z]} target={target}>
+        {children}
+      </Stage>
+      {s.title && (
+        <div style={{position: 'absolute', bottom: vertical ? 420 : 90, width: '100%'}}>
+          <Big size={64} delay={12}>{s.title}</Big>
+        </div>
+      )}
+    </Frame>
+  );
+};
 
 const Summary: React.FC<P> = ({ep, vertical}) => (
   <Frame>
@@ -238,8 +255,8 @@ export const SceneView: React.FC<P> = (p) => {
     case 'line': body = <Line {...p} />; break;
     case 'photo': body = <Photo {...p} />; break;
     case 'three-bill': body = <ThreeWrap {...p}><Bill3D pieces={p.ep.split.slices.map((x) => x.value)} /></ThreeWrap>; break;
-    case 'three-store': body = <ThreeWrap {...p} camera={[0, 4, 16]}><Store3D /></ThreeWrap>; break;
-    case 'three-hotdog': body = <ThreeWrap {...p}><HotDog3D /></ThreeWrap>; break;
+    case 'three-store': body = <ThreeWrap {...p} camera={[10, 8, 19]} cameraTo={[-6, 4.5, 16]} target={[0, -0.5, -2]}><Store3D /></ThreeWrap>; break;
+    case 'three-hotdog': body = <ThreeWrap {...p} camera={[1.5, 2.2, 9]} cameraTo={[-0.8, 1.2, 7.2]} target={[0, 0.2, 0]}><HotDog3D /></ThreeWrap>; break;
     case 'summary': body = <Summary {...p} />; break;
     case 'teaser': body = <Teaser {...p} />; break;
   }

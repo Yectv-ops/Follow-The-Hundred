@@ -15,13 +15,15 @@ from pathlib import Path
 import requests
 
 from common import PUBLIC, WORK, duration, env, load_json, run, save_json
+from timeline import FPS, TRANSITION_FRAMES, starts
 
 API = "https://api.elevenlabs.io/v1"
 VOICE_NAME = "Brad"  # until the owner's cloned voice exists (CLAUDE.md section 6)
 VOICE_ID = None  # set to the owner's cloned voice_id when it exists
 MODEL = "eleven_multilingual_v2"  # GUESS: stable default; try eleven_v3 once the script is final
 RESERVE = 20_000  # characters that must remain after the run (shared with Worth It Job)
-PAD = 0.35  # seconds of air after each scene's narration
+PAD = 0.35  # seconds of air after each scene's narration (before the next transition starts)
+OVERLAP = TRANSITION_FRAMES / FPS  # the next scene slides in over the end of this one
 MIN_SCENE = 2.0
 
 
@@ -106,22 +108,27 @@ def narrate(slug: str) -> None:
     outdir = PUBLIC / "episodes" / slug
     outdir.mkdir(parents=True, exist_ok=True)
     tmp = Path(tempfile.mkdtemp())
-    parts, t, words = [], 0.0, []
-    for i, s in enumerate(ep["scenes"]):
-        text = s.get("narration", "").strip()
+    clips = {}
+    for i, sc in enumerate(ep["scenes"]):
+        text = sc.get("narration", "").strip()
+        if not text:
+            continue
         p = tmp / f"{i:03d}.mp3"
-        if text:
-            al = tts(text, vid, p)
-            words += words_from_alignment(al, t)
-            s["seconds"] = round(max(duration(p) + PAD, MIN_SCENE), 2)
-            run(["ffmpeg", "-loglevel", "error", "-y", "-i", p, "-af", f"apad=whole_dur={s['seconds']}", "-ar", "44100", tmp / f"{i:03d}.wav"])
-        else:
-            run(["ffmpeg", "-loglevel", "error", "-y", "-f", "lavfi", "-i", "anullsrc=r=44100:cl=mono", "-t", s["seconds"], tmp / f"{i:03d}.wav"])
-        parts.append(tmp / f"{i:03d}.wav")
-        t += s["seconds"]
-    lst = tmp / "list.txt"
-    lst.write_text("".join(f"file '{p}'\n" for p in parts))
-    run(["ffmpeg", "-loglevel", "error", "-y", "-f", "concat", "-safe", "0", "-i", lst, "-c:a", "libmp3lame", "-b:a", "192k", outdir / "narration.mp3"])
+        clips[i] = (p, tts(text, vid, p))
+        sc["seconds"] = round(max(duration(p) + PAD + OVERLAP, MIN_SCENE), 2)
+    # place every clip at its scene's start on the final (transition-overlapped) timeline
+    st = starts(ep["scenes"])
+    total = st[-1] + ep["scenes"][-1]["seconds"]
+    words, inputs, chains = [], [], []
+    for n, (i, (p, al)) in enumerate(sorted(clips.items())):
+        words += words_from_alignment(al, st[i])
+        inputs += ["-i", p]
+        ms = int(st[i] * 1000)
+        chains.append(f"[{n}:a]aresample=44100,aformat=channel_layouts=mono,adelay={ms}|{ms}[c{n}]")
+    graph = ";".join(chains) + f";{''.join(f'[c{n}]' for n in range(len(chains)))}amix=inputs={len(chains)}:normalize=0,apad=whole_dur={total}[o]"
+    run(["ffmpeg", "-loglevel", "error", "-y", *inputs, "-filter_complex", graph, "-map", "[o]", "-t", f"{total:.3f}",
+         "-c:a", "libmp3lame", "-b:a", "192k", outdir / "narration.mp3"])
+    t = total
     ep["audio"] = f"episodes/{slug}/narration.mp3"
     ep["captions"] = captions(words)
     save_json(WORK / slug / "episode.built.json", ep)

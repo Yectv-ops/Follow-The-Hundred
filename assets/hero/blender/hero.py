@@ -16,7 +16,7 @@ import bpy
 HERE = os.path.dirname(os.path.abspath(__file__))
 CREAM = (0.906, 0.863, 0.776, 1)  # #F4EFE3 in linear-ish terms, tuned by eye
 SLICES = [(0.055, 0.361, 0.227), (0.184, 0.459, 0.314), (0.498, 0.690, 0.561), (0.749, 0.851, 0.776), (0.886, 0.722, 0.294)]
-SAMPLES = int(os.environ.get("HERO_SAMPLES", "24"))
+SAMPLES = int(os.environ.get("HERO_SAMPLES", "16"))
 SCALE = int(os.environ.get("HERO_SCALE", "100"))  # resolution percentage
 
 
@@ -31,6 +31,8 @@ def reset(frames):
     sc.cycles.device = "CPU"
     sc.cycles.samples = SAMPLES
     sc.cycles.use_denoising = True
+    sc.cycles.denoiser = "OPENIMAGEDENOISE"
+    sc.cycles.use_adaptive_sampling = True
     sc.render.resolution_x, sc.render.resolution_y = 1920, 1080
     sc.render.resolution_percentage = SCALE
     sc.render.fps = 30
@@ -94,25 +96,40 @@ def flat_material(rgb, name):
     return m
 
 
-def slice_mesh(name, u0, u1, W=6.2, H=2.64, T=0.03):
-    """A thin box for the part u0..u1 of the bill; front/back faces UV-mapped to that part."""
+def slice_mesh(name, u0, u1, W=6.2, H=2.64, T=0.012, nx=12, nz=8):
+    """Part u0..u1 of the bill as a subdivided paper sheet (explicit UVs), thickened with Solidify."""
     x0, x1 = -W / 2 + u0 * W, -W / 2 + u1 * W
-    w = x1 - x0
-    bpy.ops.mesh.primitive_cube_add(location=(x0 + w / 2, 0, 0))
-    o = bpy.context.active_object
-    o.name = name
-    o.scale = (w / 2, T / 2, H / 2)
-    bpy.ops.object.transform_apply(scale=True)
-    bpy.ops.object.mode_set(mode="EDIT")
-    bpy.ops.uv.cube_project(cube_size=1)
-    bpy.ops.object.mode_set(mode="OBJECT")
-    uv = o.data.uv_layers.active.data
-    for poly in o.data.polygons:
+    cx = (x0 + x1) / 2
+    verts, faces, uvs = [], [], []
+    for j in range(nz + 1):
+        for i in range(nx + 1):
+            x = x0 + (x1 - x0) * i / nx
+            z = -H / 2 + H * j / nz
+            verts.append((x - cx, 0, z))
+    for j in range(nz):
+        for i in range(nx):
+            a = j * (nx + 1) + i
+            faces.append((a, a + 1, a + nx + 2, a + nx + 1))
+    me = bpy.data.meshes.new(name)
+    me.from_pydata(verts, [], faces)
+    uvl = me.uv_layers.new(name="UVMap")
+    for poly in me.polygons:
         for li in poly.loop_indices:
-            v = o.data.vertices[o.data.loops[li].vertex_index].co
-            uv[li].uv = ((v.x + (x0 + w / 2) + W / 2) / W, (v.z + H / 2) / H)
-    bpy.ops.object.origin_set(type="ORIGIN_GEOMETRY")
-    bpy.ops.object.shade_flat()
+            v = verts[me.loops[li].vertex_index]
+            uvl.data[li].uv = ((v[0] + cx + W / 2) / W, (v[2] + H / 2) / H)
+    o = bpy.data.objects.new(name, me)
+    bpy.context.scene.collection.objects.link(o)
+    o.location = (cx, 0, 0)
+    sol = o.modifiers.new("solid", "SOLIDIFY")
+    sol.thickness = T
+    sol.offset = 0
+    # gentle paper wave, animated per slice in intro()
+    bend = o.modifiers.new("bend", "SIMPLE_DEFORM")
+    bend.deform_method = "BEND"
+    bend.deform_axis = "Z"
+    bend.angle = 0
+    for p_ in me.polygons:
+        p_.use_smooth = True
     return o
 
 
@@ -131,11 +148,19 @@ def ease_all():
             for k in fc.keyframe_points:
                 k.interpolation = "BEZIER"
                 k.easing = "AUTO"
+                k.handle_left_type = k.handle_right_type = "AUTO_CLAMPED"  # no overshoot
 
 
 def intro(out):
     sc = reset(180)
-    camera(sc)
+    cam = camera(sc)
+    sc.render.use_motion_blur = True
+    sc.render.motion_blur_shutter = 0.5
+    cam.data.dof.use_dof = True
+    cam.data.dof.focus_object = bpy.data.objects["target"]
+    cam.data.dof.aperture_fstop = 2.8
+    key(cam, 1, (0.8, -16.5, 2.4))
+    key(cam, 180, (-0.4, -13.2, 1.3))
     lights(sc)
     tex = os.path.join(out, "bill_texture.png")
     import make_bill_texture
@@ -157,15 +182,20 @@ def intro(out):
     sc.collection.objects.link(rig)
     for o in parts:
         o.parent = rig
-    key(rig, 1, (5, 6, 5), (math.radians(-70), math.radians(200), math.radians(40)))
+    key(rig, 1, (6, 8, 6), (math.radians(-70), math.radians(200), math.radians(40)))
+    key(rig, 30, (1.2, 2, 2.2), (math.radians(-20), math.radians(60), math.radians(10)))
     key(rig, 55, (0, 0, 0.6), (math.radians(8), 0, 0))
     key(rig, 75, (0, 0, 0.6), (math.radians(4), 0, 0))
     key(rig, 180, (0, 0, 0.75), (math.radians(4), 0, math.radians(-4)))
     for i, o in enumerate(parts):
+        b = o.modifiers["bend"]
+        for fr, ang in [(1, 0.6), (20, -0.4), (40, 0.25), (55, 0.0), (80, 0.0), (110, (i - 2) * 0.12 + 0.15), (180, (i - 2) * 0.1 + 0.12)]:
+            b.angle = ang
+            b.keyframe_insert("angle", frame=fr)
         base = o.location.copy()
-        key(o, 80, tuple(base), (0, 0, 0))
+        key(o, 80 + i * 3, tuple(base), (0, 0, 0))
         spread = (i - 2) * 0.45
-        key(o, 110, (base.x + spread, base.y - 0.1 * i, base.z + 0.18 * math.sin(i * 1.7)), (0, math.radians((i - 2) * 4), math.radians((i - 2) * 3)))
+        key(o, 112 + i * 3, (base.x + spread, base.y - 0.1 * i, base.z + 0.18 * math.sin(i * 1.7)), (0, math.radians((i - 2) * 4), math.radians((i - 2) * 3)))
         key(o, 180, (base.x + spread * 1.15, base.y - 0.12 * i, base.z + 0.22 * math.sin(i * 1.7)), (0, math.radians((i - 2) * 5), math.radians((i - 2) * 4)))
     ease_all()
     render(sc, out)
@@ -173,7 +203,11 @@ def intro(out):
 
 def sting(out):
     sc = reset(75)
-    camera(sc, loc=(0, -12, 0.6), target=(0, 0, 0))
+    cam = camera(sc, loc=(0, -12, 0.6), target=(0, 0, 0))
+    sc.render.use_motion_blur = True
+    cam.data.dof.use_dof = True
+    cam.data.dof.focus_object = bpy.data.objects["target"]
+    cam.data.dof.aperture_fstop = 4
     lights(sc)
     widths = [0.42, 0.22, 0.16, 0.12, 0.08]
     W, H = 6.0, 1.1
