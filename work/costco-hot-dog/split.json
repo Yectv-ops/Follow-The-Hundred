@@ -1,11 +1,26 @@
 {
-  "_note": "FILL FROM THE 10-K (claims.md). Same unit for every amount. Slices must add up to base.",
-  "base": {"label": "Total revenue", "amount": 0, "claim": "C1"},
+  "_note": "Per $100 spent on goods at Costco (net sales), FY2026 (52 weeks ended Aug 30, 2026), $ millions, Costco 10-K Consolidated Statements of Income (C1-C4). Membership fees are NOT in this base: they are the twist (C5). 'Cost of the goods' = merchandise costs (incl. shipping, depots, fresh-food and food-court staff, net of vendor rebates; 10-K Note 1). 'Running the company' = SG&A.",
+  "base": {
+    "label": "Net sales FY2026",
+    "amount": 297247,
+    "claim": "C1"
+  },
   "slices": [
-    {"label": "Paid to suppliers", "amount": 0, "claim": "C3"},
-    {"label": "Wages & running stores", "amount": 0, "claim": "C4"},
-    {"label": "Other costs", "amount": 0, "claim": "?"},
-    {"label": "Taxes", "amount": 0, "claim": "C5"},
-    {"label": "Profit", "amount": 0, "claim": "C6", "profit": true}
+    {
+      "label": "Cost of the goods",
+      "amount": 264279,
+      "claim": "C2"
+    },
+    {
+      "label": "Running the company",
+      "amount": 27190,
+      "claim": "C3"
+    },
+    {
+      "label": "Left over",
+      "amount": 5778,
+      "claim": "D1",
+      "profit": true
+    }
   ]
 }
