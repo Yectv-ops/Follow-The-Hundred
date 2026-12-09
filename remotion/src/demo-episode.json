@@ -1,0 +1,28 @@
+{
+  "slug": "demo",
+  "title": "Pipeline demo (fake numbers)",
+  "placeholder": true,
+  "split": {
+    "slices": [
+      {"label": "Supplier", "value": 60},
+      {"label": "Wages", "value": 15},
+      {"label": "Rent & stores", "value": 10},
+      {"label": "Taxes", "value": 8},
+      {"label": "Profit", "value": 7, "profit": true}
+    ]
+  },
+  "thumbnail": {"object": "hotdog", "number": "$1.50", "words": "Since 1985?"},
+  "scenes": [
+    {"id": "intro", "type": "hero", "seconds": 6, "title": "Follow the hundred"},
+    {"id": "hook", "type": "title", "seconds": 2, "kicker": "THE PUZZLE", "title": "Why does this never get more expensive?"},
+    {"id": "dog", "type": "three-hotdog", "seconds": 3, "title": "Demo object"},
+    {"id": "ch1", "type": "chapter", "seconds": 2, "title": "The store"},
+    {"id": "store", "type": "three-store", "seconds": 3},
+    {"id": "num", "type": "number", "seconds": 2.5, "title": "Demo number", "value": "$X.XX", "comparison": "a human comparison goes here", "source": {"figure": "Exact figure: 0.00", "ref": "Company 10-K FY2025, p. 00"}},
+    {"id": "bars", "type": "bars", "seconds": 2.5, "title": "Demo bar chart", "data": [{"label": "A", "value": 30}, {"label": "B", "value": 20}, {"label": "C", "value": 10}]},
+    {"id": "line", "type": "line", "seconds": 2.5, "title": "Demo line chart", "data": [{"label": "2021", "value": 10}, {"label": "2022", "value": 14}, {"label": "2023", "value": 13}, {"label": "2024", "value": 18}]},
+    {"id": "bar", "type": "bar", "seconds": 3, "title": "Slice by slice", "upTo": 3},
+    {"id": "sum", "type": "summary", "seconds": 4},
+    {"id": "next", "type": "teaser", "seconds": 2.5, "title": "Next: where your $15 movie ticket goes"}
+  ]
+}

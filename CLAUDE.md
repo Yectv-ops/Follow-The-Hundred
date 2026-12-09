@@ -53,7 +53,7 @@ But the video is a STORY, not a report:
 ## 7. Hosting and publishing
 
 - Host MP4s on this repo's `media` branch (public raw URL, must return 200 via `curl -sIL`). Keep the branch under 3 GB; delete media older than 30 days that is already published.
-- Buffer `create_post`: schedulingType "automatic", mode "customScheduled", correct America/New_York offset (get_account currentTime is the reference). metadata.youtube: type "video" or "short", title ≤100 chars, categoryId "27", privacy "public", madeForKids false, notifySubscribers true, isAiGenerated per section 6.
+- Buffer `create_post`: schedulingType "automatic", mode "customScheduled", correct America/New_York offset (get_account currentTime is the reference). metadata.youtube: type "regularVideo" (long) or "short", title ≤100 chars, categoryId "27", privacy "public", madeForKids false, notifySubscribers true, isAiGenerated per section 6. Media goes in by asset id (`upload_asset` with the raw URL first). Buffer cannot set a custom YouTube thumbnail: send the thumbnail to the owner to set in YouTube Studio.
 - Schedule: long video Sunday 10:00 ET; cut Shorts Monday and Wednesday 18:00 ET; independent Short Friday 18:00 ET.
 - If Buffer cannot post a long video, send the owner the MP4, thumbnail, title, description and chapters for manual upload.
 

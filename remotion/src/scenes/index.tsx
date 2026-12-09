@@ -1,0 +1,252 @@
+import React from 'react';
+import {getStaticFiles, Img, interpolate, OffthreadVideo, spring, staticFile, useCurrentFrame, useVideoConfig} from 'remotion';
+import {C, SLICE_COLORS} from '../brand';
+import {MONO, TITLE} from '../fonts';
+import {Frame} from '../components/Frame';
+import {HundredBar} from '../components/HundredBar';
+import {SourceTag} from '../components/SourceTag';
+import {Stage} from '../three/Stage';
+import {Bill3D} from '../three/Bill';
+import {Store3D} from '../three/Store';
+import {HotDog3D} from '../three/HotDog';
+import type {Episode, Scene} from '../types';
+
+const useIn = (delay = 0) => {
+  const f = useCurrentFrame();
+  const {fps} = useVideoConfig();
+  return spring({frame: f - delay, fps, config: {damping: 20}});
+};
+
+const Big: React.FC<{children: React.ReactNode; size: number; delay?: number; mono?: boolean; color?: string}> = ({
+  children,
+  size,
+  delay = 0,
+  mono,
+  color,
+}) => {
+  const p = useIn(delay);
+  return (
+    <div
+      style={{
+        fontFamily: mono ? MONO : TITLE,
+        fontWeight: 700,
+        fontSize: size,
+        lineHeight: 1.05,
+        letterSpacing: mono ? 0 : -1,
+        opacity: p,
+        transform: `translateY(${(1 - p) * 30}px)`,
+        color,
+        textAlign: 'center',
+      }}
+    >
+      {children}
+    </div>
+  );
+};
+
+type P = {s: Scene; ep: Episode; vertical: boolean};
+
+const Title: React.FC<P> = ({s, vertical}) => (
+  <Frame>
+    <div style={{margin: 'auto', padding: 80, display: 'flex', flexDirection: 'column', gap: 24, alignItems: 'center'}}>
+      {s.kicker && <Big size={vertical ? 40 : 34} mono color={C.green}>{s.kicker}</Big>}
+      <Big size={vertical ? 96 : 110} delay={6}>{s.title}</Big>
+    </div>
+  </Frame>
+);
+
+const Chapter: React.FC<P> = ({s, ep, vertical}) => {
+  const n = ep.scenes.filter((x) => x.type === 'chapter').findIndex((x) => x.id === s.id) + 1;
+  const f = useCurrentFrame();
+  const w = interpolate(f, [0, 20], [0, 1], {extrapolateRight: 'clamp'});
+  return (
+    <Frame dark>
+      <div style={{margin: 'auto', display: 'flex', flexDirection: 'column', alignItems: 'center', gap: 20}}>
+        <div style={{fontFamily: MONO, fontSize: 36, color: C.gold}}>CHAPTER {n}</div>
+        <div style={{height: 6, width: 400 * w, background: C.gold}} />
+        <Big size={vertical ? 84 : 96} delay={8}>{s.title}</Big>
+      </div>
+    </Frame>
+  );
+};
+
+const Bar: React.FC<P> = ({s, ep, vertical}) => (
+  <Frame>
+    <div style={{position: 'absolute', top: vertical ? 300 : 120, width: '100%'}}>
+      {s.title && <Big size={vertical ? 64 : 64}>{s.title}</Big>}
+    </div>
+    <div style={{position: 'absolute', left: vertical ? 60 : 160, top: vertical ? 760 : 420}}>
+      <HundredBar slices={ep.split.slices} upTo={s.upTo} highlight={s.highlight} width={vertical ? 960 : 1600} height={vertical ? 180 : 150} />
+    </div>
+  </Frame>
+);
+
+const NumberScene: React.FC<P> = ({s, vertical}) => {
+  const f = useCurrentFrame();
+  const shake = f > 8 && f < 14 ? Math.sin(f * 3) * 4 : 0;
+  return (
+    <Frame>
+      <div style={{margin: 'auto', display: 'flex', flexDirection: 'column', gap: 30, alignItems: 'center', padding: 60}}>
+        {s.title && <Big size={vertical ? 52 : 48}>{s.title}</Big>}
+        <div style={{transform: `translateX(${shake}px)`}}>
+          <Big size={vertical ? 200 : 240} mono color={C.green} delay={4}>{s.value}</Big>
+        </div>
+        {s.comparison && <Big size={vertical ? 44 : 40} delay={20}>{s.comparison}</Big>}
+      </div>
+    </Frame>
+  );
+};
+
+const Bars: React.FC<P> = ({s, vertical}) => {
+  const f = useCurrentFrame();
+  const {fps} = useVideoConfig();
+  const d = s.data ?? [];
+  const max = Math.max(...d.map((x) => x.value), 1);
+  const W = vertical ? 700 : 1100;
+  return (
+    <Frame>
+      <div style={{position: 'absolute', top: vertical ? 280 : 90, width: '100%'}}>{s.title && <Big size={56}>{s.title}</Big>}</div>
+      <div style={{position: 'absolute', left: vertical ? 60 : 300, top: vertical ? 560 : 260, display: 'flex', flexDirection: 'column', gap: 26}}>
+        {d.map((x, i) => {
+          const p = spring({frame: f - 6 - i * 8, fps, config: {damping: 18}});
+          return (
+            <div key={i} style={{display: 'flex', alignItems: 'center', gap: 20}}>
+              <div style={{width: vertical ? 260 : 300, fontSize: 32, textAlign: 'right'}}>{x.label}</div>
+              <div style={{height: 64, width: (x.value / max) * W * p, background: SLICE_COLORS[i % SLICE_COLORS.length], borderRadius: 8}} />
+              <div style={{fontFamily: MONO, fontSize: 32, fontWeight: 700, opacity: p}}>
+                {s.unit === '$' ? '$' : ''}
+                {x.value.toLocaleString('en-US')}
+                {s.unit && s.unit !== '$' ? s.unit : ''}
+              </div>
+            </div>
+          );
+        })}
+      </div>
+    </Frame>
+  );
+};
+
+const Line: React.FC<P> = ({s, vertical}) => {
+  const f = useCurrentFrame();
+  const d = s.data ?? [];
+  const W = vertical ? 900 : 1500;
+  const H = vertical ? 700 : 600;
+  const max = Math.max(...d.map((x) => x.value), 1) * 1.15;
+  const pts = d.map((x, i) => [(i / Math.max(d.length - 1, 1)) * W, H - (x.value / max) * H] as const);
+  const prog = interpolate(f, [5, 60], [0, 1], {extrapolateRight: 'clamp'});
+  const path = pts.map((p, i) => `${i ? 'L' : 'M'}${p[0]},${p[1]}`).join(' ');
+  const len = W * 2;
+  return (
+    <Frame>
+      <div style={{position: 'absolute', top: vertical ? 280 : 70, width: '100%'}}>{s.title && <Big size={56}>{s.title}</Big>}</div>
+      <svg width={W + 100} height={H + 80} style={{position: 'absolute', left: vertical ? 40 : 210, top: vertical ? 620 : 230}}>
+        <g transform="translate(40,20)">
+          <line x1={0} y1={H} x2={W} y2={H} stroke={C.ink} strokeWidth={3} />
+          <path d={path} fill="none" stroke={C.green} strokeWidth={10} strokeLinejoin="round" strokeDasharray={len} strokeDashoffset={len * (1 - prog)} />
+          {pts.map((p, i) =>
+            i / Math.max(d.length - 1, 1) <= prog ? (
+              <g key={i}>
+                <circle cx={p[0]} cy={p[1]} r={12} fill={C.gold} stroke={C.ink} strokeWidth={3} />
+                <text x={p[0]} y={H + 50} textAnchor="middle" fontFamily={MONO} fontSize={28} fill={C.ink}>{d[i].label}</text>
+              </g>
+            ) : null,
+          )}
+        </g>
+      </svg>
+    </Frame>
+  );
+};
+
+const Photo: React.FC<P> = ({s, vertical}) => {
+  const f = useCurrentFrame();
+  const {durationInFrames} = useVideoConfig();
+  const z = interpolate(f, [0, durationInFrames], [1.05, 1.2]);
+  if (!s.photo) return <Title s={{...s, title: s.title ?? '(photo missing)'}} ep={{} as Episode} vertical={vertical} />;
+  return (
+    <Frame dark>
+      <Img src={staticFile(s.photo.file)} style={{width: '100%', height: '100%', objectFit: 'cover', transform: `scale(${z})`}} />
+      {(s.labels ?? []).map((l, i) => (
+        <div key={i} style={{position: 'absolute', left: `${l.x}%`, top: `${l.y}%`, background: C.cream, color: C.ink, padding: '10px 18px', borderRadius: 8, fontSize: 34, fontWeight: 700, opacity: interpolate(f, [15 + i * 10, 25 + i * 10], [0, 1], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'})}}>
+          {l.text}
+        </div>
+      ))}
+      <div style={{position: 'absolute', left: 30, bottom: 24, fontFamily: MONO, fontSize: 18, color: C.cream, opacity: 0.85}}>Photo: {s.photo.credit}</div>
+    </Frame>
+  );
+};
+
+const ThreeWrap: React.FC<P & {children: React.ReactNode; camera?: [number, number, number]}> = ({s, vertical, children, camera}) => (
+  <Frame>
+    <Stage camera={camera ?? (vertical ? [0, 1.5, 14] : [0, 1.5, 9])}>{children}</Stage>
+    {s.title && (
+      <div style={{position: 'absolute', bottom: vertical ? 420 : 110, width: '100%'}}>
+        <Big size={vertical ? 64 : 64} delay={10}>{s.title}</Big>
+      </div>
+    )}
+  </Frame>
+);
+
+const Summary: React.FC<P> = ({ep, vertical}) => (
+  <Frame>
+    <div style={{position: 'absolute', top: vertical ? 300 : 110, width: '100%'}}>
+      <Big size={vertical ? 80 : 84}>Where your $100 went</Big>
+    </div>
+    <div style={{position: 'absolute', left: vertical ? 60 : 160, top: vertical ? 760 : 400}}>
+      <HundredBar slices={ep.split.slices} width={vertical ? 960 : 1600} stagger={8} />
+    </div>
+  </Frame>
+);
+
+const Teaser: React.FC<P> = ({s, vertical}) => (
+  <Frame dark>
+    <div style={{margin: 'auto', display: 'flex', flexDirection: 'column', gap: 24, alignItems: 'center', padding: 80}}>
+      <Big size={34} mono color={C.gold}>NEXT</Big>
+      <Big size={vertical ? 72 : 80} delay={6}>{s.title}</Big>
+    </div>
+  </Frame>
+);
+
+const hasFile = (name: string) => getStaticFiles().some((f) => f.name === name);
+
+// Hero renders are 16:9; in vertical Shorts they are shown centred on cream.
+const Hero: React.FC<P & {file: string}> = (p) => {
+  const {s, vertical, file} = p;
+  if (!hasFile(file)) return <ThreeWrap {...p}><Bill3D pieces={p.ep.split.slices.map((x) => x.value)} /></ThreeWrap>;
+  return (
+    <Frame>
+      <OffthreadVideo src={staticFile(file)} muted style={{width: '100%', height: vertical ? 'auto' : '100%', marginTop: vertical ? 560 : 0}} />
+      {s.title && (
+        <div style={{position: 'absolute', bottom: vertical ? 420 : 120, width: '100%'}}>
+          <Big size={vertical ? 72 : 88} delay={110}>{s.title}</Big>
+        </div>
+      )}
+    </Frame>
+  );
+};
+
+export const SceneView: React.FC<P> = (p) => {
+  const {s, vertical} = p;
+  let body: React.ReactNode;
+  switch (s.type) {
+    case 'hero': body = <Hero {...p} file="hero/intro.mp4" />; break;
+    case 'sting': body = <Hero {...p} file="hero/sting.mp4" />; break;
+    case 'title': body = <Title {...p} />; break;
+    case 'chapter': body = <Chapter {...p} />; break;
+    case 'bar': body = <Bar {...p} />; break;
+    case 'number': body = <NumberScene {...p} />; break;
+    case 'bars': body = <Bars {...p} />; break;
+    case 'line': body = <Line {...p} />; break;
+    case 'photo': body = <Photo {...p} />; break;
+    case 'three-bill': body = <ThreeWrap {...p}><Bill3D pieces={p.ep.split.slices.map((x) => x.value)} /></ThreeWrap>; break;
+    case 'three-store': body = <ThreeWrap {...p} camera={[0, 4, 16]}><Store3D /></ThreeWrap>; break;
+    case 'three-hotdog': body = <ThreeWrap {...p}><HotDog3D /></ThreeWrap>; break;
+    case 'summary': body = <Summary {...p} />; break;
+    case 'teaser': body = <Teaser {...p} />; break;
+  }
+  return (
+    <>
+      {body}
+      {s.source && <SourceTag figure={s.source.figure} ref_={s.source.ref} vertical={vertical} />}
+    </>
+  );
+};

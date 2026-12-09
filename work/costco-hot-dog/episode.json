@@ -1,0 +1,170 @@
+{
+  "slug": "costco-hot-dog",
+  "title": "Follow $100 at Costco: It's Not the Groceries",
+  "placeholder": true,
+  "split": {
+    "slices": [
+      {
+        "label": "Paid to suppliers",
+        "value": 20
+      },
+      {
+        "label": "Wages & running stores",
+        "value": 20
+      },
+      {
+        "label": "Other costs",
+        "value": 20
+      },
+      {
+        "label": "Taxes",
+        "value": 20
+      },
+      {
+        "label": "Profit",
+        "value": 20,
+        "profit": true
+      }
+    ]
+  },
+  "thumbnail": {
+    "object": "hotdog",
+    "number": "$1.50",
+    "words": "Since 1985. Why?"
+  },
+  "scenes": [
+    {
+      "id": "intro",
+      "type": "hero",
+      "seconds": 6,
+      "title": "Follow the hundred",
+      "narration": ""
+    },
+    {
+      "id": "hook",
+      "type": "three-hotdog",
+      "seconds": 8,
+      "title": "$1.50 since 1985",
+      "narration": "TODO hook: the hot dog that never got more expensive."
+    },
+    {
+      "id": "hook-q",
+      "type": "title",
+      "seconds": 5,
+      "kicker": "THE PUZZLE",
+      "title": "How is this still $1.50?",
+      "narration": "TODO"
+    },
+    {
+      "id": "ch1",
+      "type": "chapter",
+      "seconds": 3,
+      "title": "The $100 cart",
+      "narration": ""
+    },
+    {
+      "id": "store",
+      "type": "three-store",
+      "seconds": 8,
+      "narration": "TODO"
+    },
+    {
+      "id": "slice1",
+      "type": "bar",
+      "seconds": 8,
+      "title": "First stop: suppliers",
+      "upTo": 1,
+      "narration": "TODO",
+      "source": {
+        "figure": "TODO exact figure",
+        "ref": "Costco 10-K FY?, p. ?"
+      }
+    },
+    {
+      "id": "ch2",
+      "type": "chapter",
+      "seconds": 3,
+      "title": "The thin middle",
+      "narration": ""
+    },
+    {
+      "id": "middle",
+      "type": "number",
+      "seconds": 7,
+      "value": "$?.??",
+      "comparison": "TODO human comparison",
+      "narration": "TODO"
+    },
+    {
+      "id": "ch3",
+      "type": "chapter",
+      "seconds": 3,
+      "title": "Who works the floor",
+      "narration": ""
+    },
+    {
+      "id": "wages",
+      "type": "bars",
+      "seconds": 8,
+      "title": "TODO",
+      "data": [
+        {
+          "label": "TODO",
+          "value": 1
+        }
+      ],
+      "narration": "TODO"
+    },
+    {
+      "id": "ch4",
+      "type": "chapter",
+      "seconds": 3,
+      "title": "The twist: the card",
+      "narration": ""
+    },
+    {
+      "id": "fees",
+      "type": "line",
+      "seconds": 9,
+      "title": "Membership fees",
+      "data": [
+        {
+          "label": "Y1",
+          "value": 1
+        },
+        {
+          "label": "Y2",
+          "value": 2
+        }
+      ],
+      "narration": "TODO"
+    },
+    {
+      "id": "ch5",
+      "type": "chapter",
+      "seconds": 3,
+      "title": "Back to the hot dog",
+      "narration": ""
+    },
+    {
+      "id": "answer",
+      "type": "three-hotdog",
+      "seconds": 8,
+      "title": "TODO answer",
+      "narration": "TODO"
+    },
+    {
+      "id": "summary",
+      "type": "summary",
+      "seconds": 10,
+      "narration": "TODO summary"
+    },
+    {
+      "id": "next",
+      "type": "teaser",
+      "seconds": 5,
+      "title": "Next: where your $15 movie ticket goes",
+      "narration": "TODO teaser"
+    }
+  ]
+}
