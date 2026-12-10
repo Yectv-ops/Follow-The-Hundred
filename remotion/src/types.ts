@@ -22,6 +22,7 @@ export const sceneTypes = [
   'number', // one big number landing, with a human comparison line
   'bars', // simple horizontal bar chart
   'line', // line chart over years
+  'waffle', // 100 squares = $100, coloured by category (data values sum to ~100)
   'photo', // real photo (Wikimedia Commons) with slow zoom, labels, credit
   'three-bill', // 3D $100 bill, optionally slicing
   'three-store', // 3D low-poly warehouse store

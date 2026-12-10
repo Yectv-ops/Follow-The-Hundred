@@ -1,6 +1,6 @@
 # Claims — Follow $100 at Costco (costco-hot-dog)
 
-Fiscal 2026 = 52 weeks ended **August 30, 2026**. $ in millions unless stated. Status: **researched 2026-12-09; independent check: round 1 NOT APPROVED (fixed), round 2 **APPROVED**.**
+Fiscal 2026 = 52 weeks ended **August 30, 2026**. $ in millions unless stated. Status: **researched 2026-12-09; independent check: round 1 NOT APPROVED (fixed), round 2 **APPROVED**. Extended 2026-12-10 (C26–C33, D13–D19): round 3 NOT APPROVED (4 small fixes applied: ans2b one number per sentence, float5/mix8 refs, seg0 73%). Round 4 NOT APPROVED (2 wording fixes applied: float8 'interest & other income', seg0 'from the US'). Round 5 (fresh agent, fixed scenes): **APPROVED**.**
 
 Primary source: Costco Wholesale Corp. Form 10-K for FY2026, filed 2026-10-07, accession 0000909832-26-000093
 - 10-K: https://www.sec.gov/Archives/edgar/data/909832/000090983226000093/cost-20260830.htm
@@ -34,6 +34,14 @@ Primary source: Costco Wholesale Corp. Form 10-K for FY2026, filed 2026-10-07, a
 | C24 | Cash dividends declared $2,458M; worldwide renewal 89.8% | 10-K FY2026 | Consolidated Statements of Equity (R7); Item 1 | ☑ |
 | C25 | "prices we believe are consistently lower than elsewhere" | 10-K FY2026 | Item 1 | ☑ |
 | C16 | Costco said it sold nearly 200 million hot dog and soda combos in fiscal 2023 | NPR (above) | text | ☑ (press) |
+| C26 | Net sales by category FY2026: foods & sundries 116,788; non-foods 77,375; fresh foods 41,715; warehouse ancillary & other businesses 61,369 (FY2025: 109,564 / 71,190 / 37,988 / 51,170) | 10-K FY2026 https://www.sec.gov/Archives/edgar/data/909832/000090983226000093/R74.htm | Note 11, Segment Reporting by Item Category | ☑ |
+| C27 | Core merchandise sales +$17,136M (8%); warehouse ancillary & other +$10,199M (20%); ancillary = gasoline, pharmacy, food court, optical, hearing aids, tire installation; other = e-commerce, business centers, travel | 10-K FY2026 | Item 7 | ☑ |
+| C28 | Kirkland Signature products "represent a growing portion of our overall sales" | 10-K FY2026 | Item 1A, Risk Factors | ☑ |
+| C29 | Merchandise inventories 19,324; accounts payable 22,591 (Aug 30, 2026) | 10-K FY2026 https://www.sec.gov/Archives/edgar/data/909832/000090983226000093/R5.htm | Consolidated Balance Sheets | ☑ |
+| C30 | "We often sell inventory before we are required to pay for it, even while taking advantage of early payment discounts." | 10-K FY2026 | Item 1 (not Item 7; fixed round 3) | ☑ |
+| C31 | Segment FY2026 total revenue / operating income: US 219,823 / 7,647; Canada 40,561 / 2,107; Other International 42,770 / 1,931; total 303,154 / 11,685 | 10-K FY2026 https://www.sec.gov/Archives/edgar/data/909832/000090983226000093/R72.htm | Note 11 | ☑ |
+| C32 | "We opened 28 new warehouses, including three relocations, for a total of 25 net new warehouses" | 10-K FY2026 | Item 7 | ☑ |
+| C33 | FY2023 net sales 237,710 | 10-K FY2024 https://www.sec.gov/Archives/edgar/data/909832/000090983224000049/cost-20240901.htm | Item 7 Net Sales table | ☑ |
 
 ## Derived (recomputed in Python, pipeline/split.py + inline check)
 
@@ -51,6 +59,13 @@ Primary source: Costco Wholesale Corp. Form 10-K for FY2026, filed 2026-10-07, a
 | D11 | Dividends ≈ a quarter of net income | 2,458 / 9,226 = 26.6% |
 | D12 | Half of paid members are Executive | 42.3 / 84.1 = 50.3% |
 | D6 | Membership fees ≈ $70 per paid member per year (rough: fees are recognised over the membership year and include Executive upgrades) | 5,907 / 84.1 |
+| D13 | Per $100 of net sales: food & sundries $39.29, non-foods $26.03, fresh $14.03, outside the aisles $20.65 | C26 / 297,247 |
+| D14 | Unpaid bills exceed inventory by $3,267M (117%) | C29 |
+| D15 | Goods sit ~27 days on average (rough, year-end inventory) | 19,324 / 264,279 × 364 |
+| D16 | Interest & other income ≈ 4.9× interest expense | 711 / 145 |
+| D17 | Operating income per $100 revenue: US $3.48, Canada $5.19, Other $4.51; Canada 13.4% of revenue, 18.0% of operating income; US 72.5% (→73%) of revenue | C31 |
+| D18 | ~200M combos × $1.50 ≈ $300M ≈ 0.13% of FY2023 net sales (≈ $1 of every $792) | C16, C33 |
+| D19 | Gasoline (~11%) is more than half of ancillary & other (20.6%) | C19, C26 |
 
 ## Split table (pipeline/split.py, base = net sales)
 

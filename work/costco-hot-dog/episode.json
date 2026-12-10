@@ -182,6 +182,221 @@
       }
     },
     {
+      "id": "ch1b",
+      "type": "chapter",
+      "seconds": 3,
+      "narration": "",
+      "title": "What's really in the cart"
+    },
+    {
+      "id": "mix1",
+      "type": "waffle",
+      "seconds": 6.4,
+      "narration": "Let's open the cart. Picture your hundred dollars as one hundred little squares.",
+      "title": "Your $100, by aisle",
+      "data": [
+        {
+          "label": "Food & sundries",
+          "value": 39.29
+        },
+        {
+          "label": "Non-foods",
+          "value": 26.03
+        },
+        {
+          "label": "Fresh foods",
+          "value": 14.03
+        },
+        {
+          "label": "Outside the aisles",
+          "value": 20.65
+        }
+      ],
+      "source": {
+        "figure": "Net sales by category: foods & sundries $116,788M; non-foods $77,375M; fresh foods $41,715M; warehouse ancillary & other $61,369M",
+        "ref": "Costco 10-K FY2026, Note 11, Segment Reporting"
+      }
+    },
+    {
+      "id": "mix2",
+      "type": "waffle",
+      "seconds": 7.7,
+      "narration": "The biggest pile is packaged food and household basics. Snacks, drinks, paper towels. About thirty-nine dollars.",
+      "title": "Food & sundries: ~$39",
+      "data": [
+        {
+          "label": "Food & sundries",
+          "value": 39.29
+        },
+        {
+          "label": "Non-foods",
+          "value": 26.03
+        },
+        {
+          "label": "Fresh foods",
+          "value": 14.03
+        },
+        {
+          "label": "Outside the aisles",
+          "value": 20.65
+        }
+      ],
+      "highlight": 0,
+      "source": {
+        "figure": "Foods & sundries $116,788M = 39.3% of net sales",
+        "ref": "Costco 10-K FY2026, Note 11"
+      }
+    },
+    {
+      "id": "mix3",
+      "type": "waffle",
+      "seconds": 6.8,
+      "narration": "Next come the TVs, the tires, the clothes and the furniture. About twenty-six dollars.",
+      "title": "Non-foods: ~$26",
+      "data": [
+        {
+          "label": "Food & sundries",
+          "value": 39.29
+        },
+        {
+          "label": "Non-foods",
+          "value": 26.03
+        },
+        {
+          "label": "Fresh foods",
+          "value": 14.03
+        },
+        {
+          "label": "Outside the aisles",
+          "value": 20.65
+        }
+      ],
+      "highlight": 1,
+      "source": {
+        "figure": "Non-foods $77,375M = 26.0% of net sales",
+        "ref": "Costco 10-K FY2026, Note 11"
+      }
+    },
+    {
+      "id": "mix4",
+      "type": "waffle",
+      "seconds": 6.0,
+      "narration": "Fresh food, the meat, the fruit and the bakery, takes about fourteen.",
+      "title": "Fresh foods: ~$14",
+      "data": [
+        {
+          "label": "Food & sundries",
+          "value": 39.29
+        },
+        {
+          "label": "Non-foods",
+          "value": 26.03
+        },
+        {
+          "label": "Fresh foods",
+          "value": 14.03
+        },
+        {
+          "label": "Outside the aisles",
+          "value": 20.65
+        }
+      ],
+      "highlight": 2,
+      "source": {
+        "figure": "Fresh foods $41,715M = 14.0% of net sales",
+        "ref": "Costco 10-K FY2026, Note 11"
+      }
+    },
+    {
+      "id": "mix5",
+      "type": "waffle",
+      "seconds": 7.7,
+      "narration": "And then there is the surprising pile. About twenty-one dollars goes to things outside the aisles.",
+      "title": "Outside the aisles: ~$21",
+      "data": [
+        {
+          "label": "Food & sundries",
+          "value": 39.29
+        },
+        {
+          "label": "Non-foods",
+          "value": 26.03
+        },
+        {
+          "label": "Fresh foods",
+          "value": 14.03
+        },
+        {
+          "label": "Outside the aisles",
+          "value": 20.65
+        }
+      ],
+      "highlight": 3,
+      "source": {
+        "figure": "Warehouse ancillary & other businesses $61,369M = 20.6% of net sales",
+        "ref": "Costco 10-K FY2026, Note 11"
+      }
+    },
+    {
+      "id": "mix6",
+      "type": "title",
+      "seconds": 10.6,
+      "narration": "Gas pumps. The pharmacy. Glasses and hearing aids. Tire fitting. Online orders and travel. And the food court, where our hot dog lives.",
+      "kicker": "THE OTHER CART",
+      "title": "Gas, glasses, tires… and hot dogs",
+      "source": {
+        "figure": "Ancillary: gasoline, pharmacy, food court, optical, hearing aids, tire installation; other: e-commerce, business centers, travel",
+        "ref": "Costco 10-K FY2026, Item 7"
+      }
+    },
+    {
+      "id": "mix6b",
+      "type": "number",
+      "seconds": 12.2,
+      "narration": "The biggest piece of that pile is fuel. Gasoline alone is about eleven dollars of your hundred. That is more than half of everything outside the aisles.",
+      "title": "Gasoline, per $100",
+      "value": "~$11",
+      "comparison": "of the ~$21 outside the aisles",
+      "source": {
+        "figure": "Gasoline ≈ 11% of net sales; ancillary & other 20.6%",
+        "ref": "Costco 10-K FY2026, Item 1; Note 11"
+      }
+    },
+    {
+      "id": "mix7",
+      "type": "bars",
+      "seconds": 9.3,
+      "narration": "That outside pile is also growing fastest. It grew about twenty percent in one year. The aisles grew about eight.",
+      "title": "Sales growth in one year",
+      "data": [
+        {
+          "label": "The aisles",
+          "value": 8
+        },
+        {
+          "label": "Outside the aisles",
+          "value": 20
+        }
+      ],
+      "unit": "%",
+      "source": {
+        "figure": "Core merchandise categories +$17,136M (8%); warehouse ancillary & other +$10,199M (20%)",
+        "ref": "Costco 10-K FY2026, Item 7"
+      }
+    },
+    {
+      "id": "mix8",
+      "type": "title",
+      "seconds": 11.8,
+      "narration": "And a lot of what is in that cart carries Costco's own label, Kirkland Signature. Costco says that brand is a growing part of its sales.",
+      "kicker": "FROM THE 10-K",
+      "title": "Kirkland Signature: “a growing portion”",
+      "source": {
+        "figure": "Kirkland Signature products \"represent a growing portion of our overall sales\"",
+        "ref": "Costco 10-K FY2026, Item 1A, Risk Factors"
+      }
+    },
+    {
       "id": "ch2",
       "type": "chapter",
       "seconds": 3,
@@ -334,6 +549,109 @@
       "seconds": 8.1,
       "narration": "But busy does not mean rich. On every hundred dollars of goods, the margin stays razor thin.",
       "title": "Busy ≠ rich"
+    },
+    {
+      "id": "ch3b",
+      "type": "chapter",
+      "seconds": 3,
+      "narration": "",
+      "title": "Sold before it's paid for"
+    },
+    {
+      "id": "float1",
+      "type": "three-store",
+      "seconds": 8.9,
+      "narration": "There is one more trick, hidden in the balance sheet. Think about everything sitting on Costco's shelves right now.",
+      "title": "Everything on the shelves"
+    },
+    {
+      "id": "float2",
+      "type": "number",
+      "seconds": 7.2,
+      "narration": "At the end of the year, all those goods were worth about nineteen billion dollars.",
+      "title": "Goods on the shelves (year end)",
+      "value": "$19.3B",
+      "comparison": "merchandise inventories",
+      "source": {
+        "figure": "Merchandise inventories $19,324M at Aug 30, 2026",
+        "ref": "Costco 10-K FY2026, Consolidated Balance Sheets"
+      }
+    },
+    {
+      "id": "float3",
+      "type": "number",
+      "seconds": 6.8,
+      "narration": "On the same day, Costco's unpaid bills were even bigger. About twenty-three billion dollars.",
+      "title": "Bills not yet paid (year end)",
+      "value": "$22.6B",
+      "comparison": "accounts payable",
+      "source": {
+        "figure": "Accounts payable $22,591M at Aug 30, 2026",
+        "ref": "Costco 10-K FY2026, Consolidated Balance Sheets"
+      }
+    },
+    {
+      "id": "float4",
+      "type": "bars",
+      "seconds": 6.4,
+      "narration": "Put them side by side. The bills are bigger than the whole stockroom.",
+      "title": "At year end, $ billions",
+      "data": [
+        {
+          "label": "Goods on shelves",
+          "value": 19.3
+        },
+        {
+          "label": "Unpaid bills",
+          "value": 22.6
+        }
+      ],
+      "unit": ""
+    },
+    {
+      "id": "float5",
+      "type": "title",
+      "seconds": 9.3,
+      "narration": "Costco explains it in its own words. It often sells the goods before it even has to pay for them.",
+      "kicker": "FROM THE 10-K",
+      "title": "“We often sell inventory before we are required to pay for it”",
+      "source": {
+        "figure": "\"We often sell inventory before we are required to pay for it, even while taking advantage of early payment discounts.\"",
+        "ref": "Costco 10-K FY2026, Item 1"
+      }
+    },
+    {
+      "id": "float6",
+      "type": "number",
+      "seconds": 6.4,
+      "narration": "On average, the goods sit on the shelves for only about four weeks.",
+      "title": "Average time on the shelf",
+      "value": "~4 weeks",
+      "comparison": "rough estimate from year-end numbers",
+      "source": {
+        "figure": "Inventories $19,324M / merchandise costs $264,279M × 364 days ≈ 27 days",
+        "ref": "Computed from Costco 10-K FY2026"
+      }
+    },
+    {
+      "id": "float7",
+      "type": "title",
+      "seconds": 11.0,
+      "narration": "So shoppers often pay first, and suppliers get paid later. A thin margin feels a lot less thin when the cash shows up early.",
+      "title": "Shoppers pay first"
+    },
+    {
+      "id": "float8",
+      "type": "number",
+      "seconds": 8.5,
+      "narration": "And Costco's cash earns something too. Its interest and other income was about five times its interest bill.",
+      "title": "Interest & other income vs. interest paid",
+      "value": "~5x",
+      "comparison": "$711M in, $145M out",
+      "source": {
+        "figure": "Interest income and other, net $711M; interest expense $145M",
+        "ref": "Costco 10-K FY2026, Income statement"
+      }
     },
     {
       "id": "thin7",
@@ -540,6 +858,15 @@
       }
     },
     {
+      "id": "recap",
+      "type": "bar",
+      "seconds": 14.3,
+      "narration": "Quick check on your hundred dollars. Most of it paid for the goods. A slice ran the company. A sliver was left over. And on top of all that, sits the card.",
+      "title": "So far",
+      "upTo": 3,
+      "transition": "fade"
+    },
+    {
       "id": "ch5",
       "type": "chapter",
       "seconds": 3,
@@ -581,6 +908,13 @@
       "title": "Low prices → members → fees"
     },
     {
+      "id": "ch5b",
+      "type": "chapter",
+      "seconds": 3,
+      "narration": "",
+      "title": "Around the world"
+    },
+    {
       "id": "world1",
       "type": "title",
       "seconds": 10.6,
@@ -602,6 +936,69 @@
       "source": {
         "figure": "Worldwide renewal rate 89.8%",
         "ref": "Costco 10-K FY2026, Item 1, Membership"
+      }
+    },
+    {
+      "id": "seg0",
+      "type": "number",
+      "seconds": 8.1,
+      "narration": "The United States is still the giant. Nearly three of every four dollars come from the US.",
+      "title": "US share of Costco's revenue",
+      "value": "73%",
+      "comparison": "Canada 13%, other countries 14%",
+      "source": {
+        "figure": "Revenue: US $219,823M; Canada $40,561M; Other $42,770M of $303,154M (Note 11)",
+        "ref": "Computed from Costco 10-K FY2026"
+      }
+    },
+    {
+      "id": "seg1",
+      "type": "bars",
+      "seconds": 8.5,
+      "narration": "Now look at how much each region keeps as operating profit, for every hundred dollars that comes in.",
+      "title": "Operating profit per $100 of revenue",
+      "data": [
+        {
+          "label": "United States",
+          "value": 3.48
+        },
+        {
+          "label": "Canada",
+          "value": 5.19
+        },
+        {
+          "label": "Other countries",
+          "value": 4.51
+        }
+      ],
+      "unit": "$",
+      "source": {
+        "figure": "Operating income / total revenue by segment: US $7,647M / $219,823M; Canada $2,107M / $40,561M; Other $1,931M / $42,770M (Note 11)",
+        "ref": "Computed from Costco 10-K FY2026"
+      }
+    },
+    {
+      "id": "seg2",
+      "type": "number",
+      "seconds": 12.2,
+      "narration": "The surprise is Canada. It brings in less than one in seven of Costco's dollars. Yet it earns close to one in five of its operating profit.",
+      "title": "Canada's share of operating profit",
+      "value": "18%",
+      "comparison": "from about 13% of the revenue",
+      "source": {
+        "figure": "Canada: revenue $40,561M / $303,154M = 13.4%; operating income $2,107M / $11,685M = 18.0% (Note 11)",
+        "ref": "Computed from Costco 10-K FY2026"
+      }
+    },
+    {
+      "id": "seg3",
+      "type": "title",
+      "seconds": 6.0,
+      "narration": "And the machine keeps growing. Last year, Costco opened twenty-eight new warehouses.",
+      "title": "28 new warehouses in a year",
+      "source": {
+        "figure": "\"We opened 28 new warehouses, including three relocations, for a total of 25 net new warehouses\"",
+        "ref": "Costco 10-K FY2026, Item 7"
       }
     },
     {
@@ -700,6 +1097,30 @@
       "source": {
         "figure": "\"Nearly 200 million\" combos in fiscal 2023, per Costco",
         "ref": "NPR, June 3, 2024"
+      }
+    },
+    {
+      "id": "ans2b",
+      "type": "number",
+      "seconds": 10.6,
+      "narration": "Do the math. Each combo costs a dollar fifty. Multiply that by all those combos, and you get roughly three hundred million dollars.",
+      "title": "Hot dog combo sales, roughly",
+      "value": "~$300M",
+      "comparison": "200 million × $1.50",
+      "source": {
+        "figure": "~200M combos × $1.50 ≈ $300M (rough; FY2023)",
+        "ref": "NPR, June 2024; computed"
+      }
+    },
+    {
+      "id": "ans2c",
+      "type": "title",
+      "seconds": 13.9,
+      "narration": "Sounds big. But it is only about one dollar out of every eight hundred Costco sold that year. Even if every combo lost a little money, you would barely see it.",
+      "title": "$1 of every $800 (FY2023)",
+      "source": {
+        "figure": "$300M / FY2023 net sales $237,710M ≈ 0.13%",
+        "ref": "Costco 10-K FY2024, Item 7; computed"
       }
     },
     {
