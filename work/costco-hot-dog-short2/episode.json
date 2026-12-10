@@ -1,0 +1,204 @@
+{
+  "slug": "costco-hot-dog-short2",
+  "title": "$21 of your $100 Costco trip never hits the aisles",
+  "placeholder": false,
+  "split": {
+    "slices": [
+      {
+        "label": "Cost of the goods",
+        "value": 88.91
+      },
+      {
+        "label": "Running the company",
+        "value": 9.15
+      },
+      {
+        "label": "Left over",
+        "value": 1.94,
+        "profit": true
+      }
+    ]
+  },
+  "scenes": [
+    {
+      "id": "b1",
+      "type": "title",
+      "seconds": 6.2,
+      "narration": "Take your Costco hundred. About twenty-one dollars of it never reaches the warehouse aisles.",
+      "instant": true,
+      "kicker": "YOUR $100 AT COSTCO",
+      "title": "$21 outside the aisles",
+      "source": {
+        "figure": "Warehouse ancillary & other businesses = 20.6% of net sales",
+        "ref": "Costco 10-K FY2026, Net sales by category"
+      }
+    },
+    {
+      "id": "b2",
+      "type": "waffle",
+      "seconds": 7.3,
+      "narration": "Picture your hundred as a grid of squares. About thirty-nine go to packaged food and household basics.",
+      "title": "Your $100, by aisle",
+      "data": [
+        {
+          "label": "Food & sundries",
+          "value": 39.29
+        },
+        {
+          "label": "Non-foods",
+          "value": 26.03
+        },
+        {
+          "label": "Fresh foods",
+          "value": 14.03
+        },
+        {
+          "label": "Outside the aisles",
+          "value": 20.65
+        }
+      ],
+      "highlight": 0,
+      "source": {
+        "figure": "Foods & sundries $116,788M = 39.3% of net sales",
+        "ref": "Costco 10-K FY2026, Net sales by category"
+      }
+    },
+    {
+      "id": "b3",
+      "type": "waffle",
+      "seconds": 3.9,
+      "narration": "About twenty-six go to TVs, tires and clothes.",
+      "title": "Non-foods: ~$26",
+      "data": [
+        {
+          "label": "Food & sundries",
+          "value": 39.29
+        },
+        {
+          "label": "Non-foods",
+          "value": 26.03
+        },
+        {
+          "label": "Fresh foods",
+          "value": 14.03
+        },
+        {
+          "label": "Outside the aisles",
+          "value": 20.65
+        }
+      ],
+      "highlight": 1,
+      "source": {
+        "figure": "Non-foods $77,375M = 26.0%",
+        "ref": "Costco 10-K FY2026, Net sales by category"
+      }
+    },
+    {
+      "id": "b4",
+      "type": "waffle",
+      "seconds": 2.7,
+      "narration": "Fresh food takes about fourteen.",
+      "title": "Fresh foods: ~$14",
+      "data": [
+        {
+          "label": "Food & sundries",
+          "value": 39.29
+        },
+        {
+          "label": "Non-foods",
+          "value": 26.03
+        },
+        {
+          "label": "Fresh foods",
+          "value": 14.03
+        },
+        {
+          "label": "Outside the aisles",
+          "value": 20.65
+        }
+      ],
+      "highlight": 2,
+      "source": {
+        "figure": "Fresh foods $41,715M = 14.0%",
+        "ref": "Costco 10-K FY2026, Net sales by category"
+      }
+    },
+    {
+      "id": "b5",
+      "type": "waffle",
+      "seconds": 3.5,
+      "narration": "And about twenty-one go outside the aisles.",
+      "title": "Outside the aisles: ~$21",
+      "data": [
+        {
+          "label": "Food & sundries",
+          "value": 39.29
+        },
+        {
+          "label": "Non-foods",
+          "value": 26.03
+        },
+        {
+          "label": "Fresh foods",
+          "value": 14.03
+        },
+        {
+          "label": "Outside the aisles",
+          "value": 20.65
+        }
+      ],
+      "highlight": 3,
+      "source": {
+        "figure": "Warehouse ancillary & other $61,369M = 20.6%",
+        "ref": "Costco 10-K FY2026, Net sales by category"
+      }
+    },
+    {
+      "id": "b6",
+      "type": "title",
+      "seconds": 7.7,
+      "narration": "Gas pumps. The pharmacy. Glasses and hearing aids. Tire installation. Online orders and travel. And the food court.",
+      "kicker": "THE OTHER CART",
+      "title": "Gas, glasses, tires… hot dogs",
+      "source": {
+        "figure": "Ancillary: gasoline, pharmacy, food court, optical, hearing aids, tire installation; other: e-commerce, travel",
+        "ref": "Costco 10-K FY2026, Item 7"
+      }
+    },
+    {
+      "id": "b7",
+      "type": "number",
+      "seconds": 4.3,
+      "narration": "Gasoline alone is about eleven dollars of every hundred.",
+      "title": "Gasoline, per $100",
+      "value": "~$11",
+      "comparison": "more than half of the outside pile",
+      "source": {
+        "figure": "Gasoline ≈ 11% of net sales",
+        "ref": "Costco 10-K FY2026, Item 1"
+      }
+    },
+    {
+      "id": "b8",
+      "type": "bars",
+      "seconds": 8.1,
+      "narration": "That pile grew about twenty percent in a year. The aisles grew about eight. Full breakdown on the channel.",
+      "title": "Sales growth in one year",
+      "data": [
+        {
+          "label": "The aisles",
+          "value": 8
+        },
+        {
+          "label": "Outside the aisles",
+          "value": 20
+        }
+      ],
+      "unit": "%",
+      "source": {
+        "figure": "Core +$17,136M (8%); ancillary & other +$10,199M (20%)",
+        "ref": "Costco 10-K FY2026, Item 7"
+      }
+    }
+  ]
+}

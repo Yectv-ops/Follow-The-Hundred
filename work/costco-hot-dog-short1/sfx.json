@@ -1,0 +1,50 @@
+[
+ {
+  "file": "assets/sfx/tick.wav",
+  "at": 0.3
+ },
+ {
+  "file": "assets/sfx/whoosh.wav",
+  "at": 6.467
+ },
+ {
+  "file": "assets/sfx/tick.wav",
+  "at": 6.667
+ },
+ {
+  "file": "assets/sfx/tick.wav",
+  "at": 7.067
+ },
+ {
+  "file": "assets/sfx/tick.wav",
+  "at": 7.467
+ },
+ {
+  "file": "assets/sfx/whoosh.wav",
+  "at": 11.6
+ },
+ {
+  "file": "assets/sfx/whoosh.wav",
+  "at": 14.467
+ },
+ {
+  "file": "assets/sfx/tick.wav",
+  "at": 14.767
+ },
+ {
+  "file": "assets/sfx/whoosh.wav",
+  "at": 19.3
+ },
+ {
+  "file": "assets/sfx/tick.wav",
+  "at": 19.6
+ },
+ {
+  "file": "assets/sfx/whoosh.wav",
+  "at": 23.967
+ },
+ {
+  "file": "assets/sfx/whoosh.wav",
+  "at": 29.7
+ }
+]

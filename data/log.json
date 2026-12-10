@@ -1,6 +1,6 @@
 [
   {
-    "date": "2026-12-13",
+    "date": "2026-12-11",
     "format": "long",
     "slug": "costco-hot-dog",
     "topic": "Costco $1.50 hot dog: follow $100 through Costco (FY2026 10-K)",
@@ -53,6 +53,32 @@
     ],
     "buffer_post_id": "6b1aaf2405aece22e387a266",
     "video_url": "https://raw.githubusercontent.com/Yectv-ops/Follow-The-Hundred/media/2026-12-10/costco-hot-dog/long.mp4",
-    "scheduled": "2026-12-13T10:00:00-05:00"
+    "scheduled": "2026-12-11T11:00:00-05:00"
+  },
+  {
+    "date": "2026-12-14",
+    "format": "short",
+    "slug": "costco-hot-dog-short1",
+    "topic": "Cut from Costco long video",
+    "look": "number → $100 bar → card fees bars; frame-0 cover $1.94",
+    "sources": [
+      "https://www.sec.gov/Archives/edgar/data/909832/000090983226000093/cost-20260830.htm"
+    ],
+    "buffer_post_id": "6b1af3ca200229e2e5b2fb18",
+    "video_url": "https://raw.githubusercontent.com/Yectv-ops/Follow-The-Hundred/media/2026-12-10/costco-hot-dog-short1/short.mp4",
+    "scheduled": "2026-12-14T18:00:00-05:00"
+  },
+  {
+    "date": "2026-12-16",
+    "format": "short",
+    "slug": "costco-hot-dog-short2",
+    "topic": "Cut from Costco long video",
+    "look": "waffle 10x10 by category → gasoline number → growth bars; frame-0 cover '$21 outside the aisles'",
+    "sources": [
+      "https://www.sec.gov/Archives/edgar/data/909832/000090983226000093/cost-20260830.htm"
+    ],
+    "buffer_post_id": "6b1af3ca7542fe63e3b8b287",
+    "video_url": "https://raw.githubusercontent.com/Yectv-ops/Follow-The-Hundred/media/2026-12-10/costco-hot-dog-short2/short.mp4",
+    "scheduled": "2026-12-16T18:00:00-05:00"
   }
 ]

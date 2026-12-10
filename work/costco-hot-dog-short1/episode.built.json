@@ -1,0 +1,273 @@
+{
+  "slug": "costco-hot-dog-short1",
+  "title": "Costco keeps $2 of your $100. So how does it make billions?",
+  "placeholder": false,
+  "split": {
+    "slices": [
+      {
+        "label": "Cost of the goods",
+        "value": 88.91
+      },
+      {
+        "label": "Running the company",
+        "value": 9.15
+      },
+      {
+        "label": "Left over",
+        "value": 1.94,
+        "profit": true
+      }
+    ]
+  },
+  "scenes": [
+    {
+      "id": "a1",
+      "type": "number",
+      "seconds": 6.86,
+      "narration": "Spend a hundred dollars at Costco. After paying for the goods and running the place, about two are left.",
+      "instant": true,
+      "title": "Left from your $100",
+      "value": "$1.94",
+      "comparison": "after the goods and running the company",
+      "source": {
+        "figure": "Net sales − merchandise costs − SG&A = $5,778M = 1.94%",
+        "ref": "Computed from Costco 10-K FY2026"
+      }
+    },
+    {
+      "id": "a2",
+      "type": "bar",
+      "seconds": 5.53,
+      "narration": "About eighty-nine dollars pays for the goods. About nine runs the company.",
+      "title": "Your $100 at Costco",
+      "upTo": 3,
+      "highlight": 2,
+      "source": {
+        "figure": "Merchandise costs $88.91; SG&A $9.15 per $100 of net sales",
+        "ref": "Costco 10-K FY2026, Income statement"
+      }
+    },
+    {
+      "id": "a3",
+      "type": "title",
+      "seconds": 3.28,
+      "narration": "So where do the billions in profit come from?",
+      "kicker": "THE PUZZLE",
+      "title": "Then where's the money?"
+    },
+    {
+      "id": "a4",
+      "type": "number",
+      "seconds": 5.24,
+      "narration": "The card in your wallet. A basic membership costs sixty-five dollars a year.",
+      "title": "Basic membership, US",
+      "value": "$65",
+      "comparison": "per year, before you buy a thing",
+      "source": {
+        "figure": "Annual fee $65 in the U.S.",
+        "ref": "Costco 10-K FY2026, Item 1, Membership"
+      }
+    },
+    {
+      "id": "a5",
+      "type": "number",
+      "seconds": 5.06,
+      "narration": "About eighty-four million households and businesses pay for one.",
+      "title": "Paid members",
+      "value": "84.1M",
+      "comparison": "and about 9 in 10 renew",
+      "source": {
+        "figure": "84.1M paid members; renewal 92.3% U.S. & Canada",
+        "ref": "Costco 10-K FY2026, Item 1, Membership"
+      }
+    },
+    {
+      "id": "a6",
+      "type": "bars",
+      "seconds": 6.13,
+      "narration": "Last year, those fees brought in slightly more than everything left over from selling goods.",
+      "title": "Left from goods vs. card fees ($B)",
+      "data": [
+        {
+          "label": "Selling goods",
+          "value": 5.78
+        },
+        {
+          "label": "Card fees",
+          "value": 5.91
+        }
+      ],
+      "unit": "",
+      "source": {
+        "figure": "Fees $5,907M vs. $5,778M left from goods",
+        "ref": "Computed from Costco 10-K FY2026"
+      }
+    },
+    {
+      "id": "a7",
+      "type": "title",
+      "seconds": 5.53,
+      "narration": "Thin margins in the store, and the card does the heavy lifting. Full breakdown on the channel.",
+      "kicker": "THE TWIST",
+      "title": "The card beats the store"
+    }
+  ],
+  "audio": "episodes/costco-hot-dog-short1/narration.mp3",
+  "captions": [
+    {
+      "start": 0.0,
+      "end": 1.1,
+      "text": "Spend a hundred dollars"
+    },
+    {
+      "start": 1.03,
+      "end": 1.89,
+      "text": "at Costco."
+    },
+    {
+      "start": 2.48,
+      "end": 3.41,
+      "text": "After paying for the"
+    },
+    {
+      "start": 3.35,
+      "end": 4.24,
+      "text": "goods and running the"
+    },
+    {
+      "start": 4.18,
+      "end": 4.71,
+      "text": "place,"
+    },
+    {
+      "start": 4.82,
+      "end": 6.18,
+      "text": "about two are left."
+    },
+    {
+      "start": 6.47,
+      "end": 8.18,
+      "text": "About eighty-nine dollars pays"
+    },
+    {
+      "start": 8.14,
+      "end": 9.03,
+      "text": "for the goods."
+    },
+    {
+      "start": 9.37,
+      "end": 10.58,
+      "text": "About nine runs the"
+    },
+    {
+      "start": 10.54,
+      "end": 11.3,
+      "text": "company."
+    },
+    {
+      "start": 11.6,
+      "end": 12.35,
+      "text": "So where do the"
+    },
+    {
+      "start": 12.31,
+      "end": 13.67,
+      "text": "billions in profit come"
+    },
+    {
+      "start": 13.61,
+      "end": 14.21,
+      "text": "from?"
+    },
+    {
+      "start": 14.47,
+      "end": 15.19,
+      "text": "The card in your"
+    },
+    {
+      "start": 15.14,
+      "end": 15.73,
+      "text": "wallet."
+    },
+    {
+      "start": 16.07,
+      "end": 17.43,
+      "text": "A basic membership costs"
+    },
+    {
+      "start": 17.37,
+      "end": 19.02,
+      "text": "sixty-five dollars a year."
+    },
+    {
+      "start": 19.3,
+      "end": 21.59,
+      "text": "About eighty-four million households"
+    },
+    {
+      "start": 21.53,
+      "end": 22.95,
+      "text": "and businesses pay for"
+    },
+    {
+      "start": 22.95,
+      "end": 23.67,
+      "text": "one."
+    },
+    {
+      "start": 23.97,
+      "end": 24.86,
+      "text": "Last year,"
+    },
+    {
+      "start": 25.0,
+      "end": 26.13,
+      "text": "those fees brought in"
+    },
+    {
+      "start": 26.15,
+      "end": 27.64,
+      "text": "slightly more than everything"
+    },
+    {
+      "start": 27.59,
+      "end": 28.73,
+      "text": "left over from selling"
+    },
+    {
+      "start": 28.68,
+      "end": 29.41,
+      "text": "goods."
+    },
+    {
+      "start": 29.7,
+      "end": 30.74,
+      "text": "Thin margins in the"
+    },
+    {
+      "start": 30.68,
+      "end": 31.22,
+      "text": "store,"
+    },
+    {
+      "start": 31.14,
+      "end": 32.04,
+      "text": "and the card does"
+    },
+    {
+      "start": 32.0,
+      "end": 32.84,
+      "text": "the heavy lifting."
+    },
+    {
+      "start": 32.87,
+      "end": 33.89,
+      "text": "Full breakdown on the"
+    },
+    {
+      "start": 33.82,
+      "end": 34.54,
+      "text": "channel."
+    }
+  ]
+}

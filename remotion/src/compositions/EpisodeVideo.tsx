@@ -1,5 +1,5 @@
 import React from 'react';
-import {AbsoluteFill, Audio, staticFile, useCurrentFrame, useVideoConfig} from 'remotion';
+import {AbsoluteFill, Audio, Sequence, staticFile, useCurrentFrame, useVideoConfig} from 'remotion';
 import {linearTiming, TransitionSeries} from '@remotion/transitions';
 import {fade} from '@remotion/transitions/fade';
 import {slide} from '@remotion/transitions/slide';
@@ -68,7 +68,13 @@ export const EpisodeVideo: React.FC<{ep: Episode}> = ({ep}) => {
             out.push(<TransitionSeries.Transition key={`t${s.id}`} presentation={presentation(t, i) as never} timing={linearTiming({durationInFrames: TRANSITION_FRAMES})} />);
           out.push(
             <TransitionSeries.Sequence key={s.id} durationInFrames={frames(s)} name={`${s.id} (${s.type})`}>
-              <SceneView s={s} ep={ep} vertical={vertical} />
+              {s.instant ? (
+                <Sequence from={-45} layout="none">
+                  <SceneView s={s} ep={ep} vertical={vertical} />
+                </Sequence>
+              ) : (
+                <SceneView s={s} ep={ep} vertical={vertical} />
+              )}
             </TransitionSeries.Sequence>,
           );
           return out;
