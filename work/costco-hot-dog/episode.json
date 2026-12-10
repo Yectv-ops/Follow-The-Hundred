@@ -1,0 +1,745 @@
+{
+  "slug": "costco-hot-dog",
+  "title": "Follow $100 at Costco: It's Not the Groceries",
+  "placeholder": false,
+  "split": {
+    "slices": [
+      {
+        "label": "Cost of the goods",
+        "value": 88.91
+      },
+      {
+        "label": "Running the company",
+        "value": 9.15
+      },
+      {
+        "label": "Left over",
+        "value": 1.94,
+        "profit": true
+      }
+    ]
+  },
+  "thumbnail": {
+    "object": "hotdog",
+    "number": "$1.50",
+    "words": "Since 1985. How?"
+  },
+  "scenes": [
+    {
+      "id": "intro",
+      "type": "hero",
+      "seconds": 6,
+      "narration": "",
+      "title": "Follow the hundred"
+    },
+    {
+      "id": "hook1",
+      "type": "three-hotdog",
+      "seconds": 5.2,
+      "narration": "A hot dog. A soda. One dollar and fifty cents.",
+      "title": "$1.50"
+    },
+    {
+      "id": "hook2",
+      "type": "title",
+      "seconds": 6.0,
+      "narration": "That was the price in 1985. It is still the price today.",
+      "kicker": "THE PUZZLE",
+      "title": "Same price. Forty years.",
+      "source": {
+        "figure": "$1.50 hot dog + soda combo since 1985",
+        "ref": "Fox Business; NPR: \"mid-1980s\" (June 2024)"
+      }
+    },
+    {
+      "id": "hook3",
+      "type": "title",
+      "seconds": 8.9,
+      "narration": "Rent went up. Wages went up. Hot dogs went up everywhere else. So how does Costco keep doing this?",
+      "title": "How is this still $1.50?"
+    },
+    {
+      "id": "hook4",
+      "type": "three-bill",
+      "seconds": 8.1,
+      "narration": "To find out, we are going to follow one hundred dollars through Costco. Every cent of it.",
+      "title": "Follow $100"
+    },
+    {
+      "id": "ch1",
+      "type": "chapter",
+      "seconds": 3,
+      "narration": "",
+      "title": "The $100 cart"
+    },
+    {
+      "id": "cart1",
+      "type": "three-store",
+      "seconds": 11.4,
+      "narration": "Picture a normal Saturday. You park, you grab a cart, and you walk into a building the size of two and a half football fields.",
+      "title": "A normal Saturday",
+      "source": {
+        "figure": "Average warehouse ≈ 148,000 sq ft",
+        "ref": "Costco 10-K FY2026, Item 1"
+      }
+    },
+    {
+      "id": "cart2",
+      "type": "title",
+      "seconds": 7.7,
+      "narration": "Inside, there are fewer choices than you might think. Under four thousand different products per warehouse.",
+      "kicker": "FEWER CHOICES",
+      "title": "Under 4,000 products",
+      "source": {
+        "figure": "\"less than 4,000 active stock keeping units (SKUs) per warehouse\"",
+        "ref": "Costco 10-K FY2026, Item 1"
+      }
+    },
+    {
+      "id": "cart3",
+      "type": "title",
+      "seconds": 9.3,
+      "narration": "Fewer products means huge orders of each one. Huge orders mean suppliers fight for the deal. Keep that in mind.",
+      "title": "Fewer items, bigger orders"
+    },
+    {
+      "id": "cart4",
+      "type": "number",
+      "seconds": 6.4,
+      "narration": "Last year, shoppers spent almost three hundred billion dollars on goods at Costco.",
+      "title": "Spent on goods in one year",
+      "value": "$297B",
+      "comparison": "about $800 million every single day",
+      "source": {
+        "figure": "Net sales $297,247M (52 weeks)",
+        "ref": "Costco 10-K FY2026, Consolidated Statements of Income"
+      }
+    },
+    {
+      "id": "cart5",
+      "type": "title",
+      "seconds": 9.8,
+      "narration": "One in every nine of those dollars was gasoline. Yes, Costco is also a gas station. Almost eight hundred of them.",
+      "kicker": "SIDE NOTE",
+      "title": "1 in 9 dollars: gas",
+      "source": {
+        "figure": "Gasoline 11% of net sales; 774 gas stations",
+        "ref": "Costco 10-K FY2026, Item 1"
+      }
+    },
+    {
+      "id": "cart6",
+      "type": "title",
+      "seconds": 9.3,
+      "narration": "Now, one thing is missing from that huge number. The membership card in your wallet. Remember it. It comes back.",
+      "kicker": "REMEMBER THIS",
+      "title": "The card is not in the cart"
+    },
+    {
+      "id": "cart7",
+      "type": "bar",
+      "seconds": 6.0,
+      "narration": "So, your hundred dollars hits the register. Where does it go first?",
+      "title": "Your $100 at the register",
+      "upTo": 0
+    },
+    {
+      "id": "cart8",
+      "type": "bar",
+      "seconds": 10.2,
+      "narration": "Almost all of it leaves right away. About eighty-nine dollars pays for the goods themselves, and for getting them to the shelf.",
+      "title": "First stop: the goods",
+      "upTo": 1,
+      "highlight": 0,
+      "source": {
+        "figure": "Merchandise costs $264,279M = $88.91 per $100 of net sales",
+        "ref": "Costco 10-K FY2026, Income statement"
+      }
+    },
+    {
+      "id": "cart9",
+      "type": "number",
+      "seconds": 8.1,
+      "narration": "Think about that. After paying for the goods, Costco keeps only about eleven dollars of your hundred.",
+      "title": "Kept after paying for the goods",
+      "value": "$11.09",
+      "comparison": "per $100 you spend",
+      "source": {
+        "figure": "Gross margin 11.09% of net sales",
+        "ref": "Costco 10-K FY2026, Item 7"
+      }
+    },
+    {
+      "id": "cart10",
+      "type": "title",
+      "seconds": 9.3,
+      "narration": "Costco says its whole strategy is prices that are consistently lower than elsewhere. Eleven dollars is what that looks like.",
+      "kicker": "FROM THE 10-K",
+      "title": "“Consistently lower than elsewhere”",
+      "source": {
+        "figure": "\"prices we believe are consistently lower than elsewhere\"",
+        "ref": "Costco 10-K FY2026, Item 1"
+      }
+    },
+    {
+      "id": "ch2",
+      "type": "chapter",
+      "seconds": 3,
+      "narration": "",
+      "title": "Who runs the floor"
+    },
+    {
+      "id": "staff1",
+      "type": "three-store",
+      "seconds": 10.2,
+      "narration": "Now take those eleven dollars. Someone has to unload the trucks, stack the pallets, and scan your giant pack of paper towels.",
+      "title": "Eleven dollars to run a giant"
+    },
+    {
+      "id": "staff2",
+      "type": "number",
+      "seconds": 4.8,
+      "narration": "Costco has about three hundred and fifty-five thousand employees.",
+      "title": "People on the payroll",
+      "value": "355,000",
+      "comparison": "a small city's worth of people",
+      "source": {
+        "figure": "355,000 employees worldwide",
+        "ref": "Costco 10-K FY2026, Item 1, Human Capital"
+      }
+    },
+    {
+      "id": "staff3",
+      "type": "number",
+      "seconds": 8.9,
+      "narration": "And this is not minimum wage. The average hourly worker in the US makes about thirty-three dollars an hour.",
+      "title": "Average US hourly pay",
+      "value": "$33/hr",
+      "comparison": "at the end of fiscal 2026",
+      "source": {
+        "figure": "Average U.S. hourly rate ≈ $33.00",
+        "ref": "Costco 10-K FY2026, Item 1, Human Capital"
+      }
+    },
+    {
+      "id": "staff4",
+      "type": "title",
+      "seconds": 8.5,
+      "narration": "Costco also aims to keep at least half of its staff full time. In retail, that is unusual.",
+      "title": "At least half full-time",
+      "source": {
+        "figure": "\"target ratio of at least 50% of our base being full-time employees\"",
+        "ref": "Costco 10-K FY2026, Item 1"
+      }
+    },
+    {
+      "id": "staff5",
+      "type": "title",
+      "seconds": 8.5,
+      "narration": "In its own annual report, Costco says pay and benefits are its biggest cost after the products themselves.",
+      "kicker": "FROM THE 10-K",
+      "title": "People: the second-biggest cost",
+      "source": {
+        "figure": "\"Compensation and benefits for employees is our largest expense after the cost of merchandise\"",
+        "ref": "Costco 10-K FY2026, Item 1"
+      }
+    },
+    {
+      "id": "staff6",
+      "type": "bar",
+      "seconds": 9.3,
+      "narration": "Most of the wages, the buildings, the electricity, the card processing, the whole machine. About nine dollars of your hundred.",
+      "title": "Second stop: running the company",
+      "upTo": 2,
+      "highlight": 1,
+      "source": {
+        "figure": "SG&A $27,190M = $9.15 per $100 of net sales",
+        "ref": "Costco 10-K FY2026, Income statement; Item 7"
+      }
+    },
+    {
+      "id": "staff7",
+      "type": "number",
+      "seconds": 6.8,
+      "narration": "Those nine dollars keep almost nine hundred and forty warehouses running around the world.",
+      "title": "Warehouses",
+      "value": "939",
+      "comparison": "647 of them in the US and Puerto Rico",
+      "source": {
+        "figure": "939 warehouses at Aug 30, 2026; 647 U.S. & Puerto Rico",
+        "ref": "Costco 10-K FY2026, Item 2, Properties"
+      }
+    },
+    {
+      "id": "ch3",
+      "type": "chapter",
+      "seconds": 3,
+      "narration": "",
+      "title": "The thin middle"
+    },
+    {
+      "id": "thin1",
+      "type": "bar",
+      "seconds": 8.1,
+      "narration": "So what is left of your hundred dollars after the suppliers and the people? Here it is.",
+      "title": "What's left?",
+      "upTo": 3,
+      "highlight": 2
+    },
+    {
+      "id": "thin2",
+      "type": "number",
+      "seconds": 3.5,
+      "narration": "About two dollars. That is it.",
+      "title": "Left over from selling goods",
+      "value": "$1.94",
+      "comparison": "out of every $100",
+      "source": {
+        "figure": "Net sales − merchandise costs − SG&A = $5,778M = 1.94%",
+        "ref": "Computed from Costco 10-K FY2026"
+      }
+    },
+    {
+      "id": "thin3",
+      "type": "title",
+      "seconds": 8.5,
+      "narration": "Two dollars from a hundred. That is less than the coffee you might buy on the way home.",
+      "title": "Less than a coffee"
+    },
+    {
+      "id": "thin4",
+      "type": "title",
+      "seconds": 7.7,
+      "narration": "And this is a store that is growing fast. Same-store sales rose eight percent last year.",
+      "title": "Busy, and still thin",
+      "source": {
+        "figure": "Total company comparable sales +8% in 2026",
+        "ref": "Costco 10-K FY2026, Item 7"
+      }
+    },
+    {
+      "id": "thin5",
+      "type": "title",
+      "seconds": 7.7,
+      "narration": "Online orders are growing even faster. Digital sales jumped by about a fifth in one year.",
+      "title": "Online: growing faster",
+      "source": {
+        "figure": "Digitally-enabled comparable sales +21%; 11% of net sales",
+        "ref": "Costco 10-K FY2026, Item 1; Item 7"
+      }
+    },
+    {
+      "id": "thin6",
+      "type": "title",
+      "seconds": 8.1,
+      "narration": "But busy does not mean rich. On every hundred dollars of goods, the margin stays razor thin.",
+      "title": "Busy ≠ rich"
+    },
+    {
+      "id": "thin7",
+      "type": "title",
+      "seconds": 13.1,
+      "narration": "Out of those two dollars, Costco still has to pay tax. So how does a company on a slice this thin end up with nine billion dollars of profit?",
+      "kicker": "TWIST",
+      "title": "Then where do the billions come from?"
+    },
+    {
+      "id": "ch4",
+      "type": "chapter",
+      "seconds": 3,
+      "narration": "",
+      "title": "The twist: the card"
+    },
+    {
+      "id": "card1",
+      "type": "title",
+      "seconds": 6.0,
+      "narration": "Remember the membership card? The one that was not in your cart?",
+      "title": "Remember the card?"
+    },
+    {
+      "id": "card2",
+      "type": "number",
+      "seconds": 5.6,
+      "narration": "In the US, a basic membership costs sixty-five dollars a year.",
+      "title": "Basic membership, US",
+      "value": "$65",
+      "comparison": "per year, before you buy a thing",
+      "source": {
+        "figure": "Annual fee $65 in the U.S.",
+        "ref": "Costco 10-K FY2026, Item 1, Membership"
+      }
+    },
+    {
+      "id": "card3",
+      "type": "title",
+      "seconds": 7.2,
+      "narration": "It used to be sixty. Then Costco raised it. The first raise in seven years.",
+      "title": "$60 → $65 in 2024",
+      "source": {
+        "figure": "U.S./Canada fee increase effective Sept 1, 2024 (10-K); first since 2017, $60 → $65",
+        "ref": "Costco 10-K FY2026 Item 7; CBS News, July 2024"
+      }
+    },
+    {
+      "id": "card4",
+      "type": "number",
+      "seconds": 5.2,
+      "narration": "And around eighty-four million households and businesses pay for one.",
+      "title": "Paid members",
+      "value": "84.1M",
+      "comparison": "150 million cards in people's wallets",
+      "source": {
+        "figure": "84,100 thousand paid members; 150,400 thousand cardholders",
+        "ref": "Costco 10-K FY2026, Item 1, Membership"
+      }
+    },
+    {
+      "id": "card5",
+      "type": "title",
+      "seconds": 10.2,
+      "narration": "Half of them pay extra for an Executive card. They get two percent back, and they tend to be the biggest spenders.",
+      "title": "Executive: the big spenders",
+      "source": {
+        "figure": "42,300 thousand Executive members; reward generally 2% on qualified purchases",
+        "ref": "Costco 10-K FY2026, Item 1"
+      }
+    },
+    {
+      "id": "card6",
+      "type": "number",
+      "seconds": 6.8,
+      "narration": "How much more? Executive members make up about three quarters of all Costco sales.",
+      "title": "Share of sales from Executive members",
+      "value": "75%",
+      "comparison": "of worldwide net sales",
+      "source": {
+        "figure": "Executive members ≈ 75.2% of worldwide net sales",
+        "ref": "Costco 10-K FY2026, Item 1"
+      }
+    },
+    {
+      "id": "card7",
+      "type": "line",
+      "seconds": 6.8,
+      "narration": "The fee money climbs year after year. Altogether, it grew by about forty percent.",
+      "title": "Membership fees since 2022, $ billions",
+      "data": [
+        {
+          "label": "2022",
+          "value": 4.22
+        },
+        {
+          "label": "2023",
+          "value": 4.58
+        },
+        {
+          "label": "2024",
+          "value": 4.83
+        },
+        {
+          "label": "2025",
+          "value": 5.32
+        },
+        {
+          "label": "2026",
+          "value": 5.91
+        }
+      ],
+      "source": {
+        "figure": "Membership fees FY2022 $4,224M → FY2026 $5,907M",
+        "ref": "Costco 10-K FY2024 Item 7; 10-K FY2026 income statement"
+      }
+    },
+    {
+      "id": "card8",
+      "type": "number",
+      "seconds": 5.2,
+      "narration": "Last year, those fees came to almost six billion dollars.",
+      "title": "Membership fees in one year",
+      "value": "$5.9B",
+      "comparison": "paid just for the right to shop",
+      "source": {
+        "figure": "Membership fees $5,907M",
+        "ref": "Costco 10-K FY2026, Income statement"
+      }
+    },
+    {
+      "id": "card9",
+      "type": "bars",
+      "seconds": 9.8,
+      "narration": "Now put two numbers side by side. Everything left over from selling every product in every warehouse. And the membership fees.",
+      "title": "Left from selling goods vs. card fees ($B)",
+      "data": [
+        {
+          "label": "Selling goods",
+          "value": 5.78
+        },
+        {
+          "label": "Card fees",
+          "value": 5.91
+        }
+      ],
+      "unit": ""
+    },
+    {
+      "id": "card10",
+      "type": "title",
+      "seconds": 9.3,
+      "narration": "The card brings in slightly more than the entire store does, once the goods and the staff are paid for.",
+      "kicker": "THE TWIST",
+      "title": "The card beats the store",
+      "source": {
+        "figure": "Fees $5,907M vs. $5,778M left from goods",
+        "ref": "Computed from Costco 10-K FY2026"
+      }
+    },
+    {
+      "id": "card11",
+      "type": "title",
+      "seconds": 9.8,
+      "narration": "And the card does not come with a cost of goods. No pallets, no shelves, no hot dogs to buy first.",
+      "title": "A product with no product"
+    },
+    {
+      "id": "card12",
+      "type": "number",
+      "seconds": 7.7,
+      "narration": "Compare the fees with Costco's final profit after tax. They equal almost two thirds of it.",
+      "title": "Card fees vs. net profit",
+      "value": "64%",
+      "comparison": "of net income",
+      "source": {
+        "figure": "$5,907M fees / $9,226M net income = 64%",
+        "ref": "Computed from Costco 10-K FY2026"
+      }
+    },
+    {
+      "id": "whatif",
+      "type": "number",
+      "seconds": 8.9,
+      "narration": "Now a thought experiment. Take away every membership fee. Costco's profit before tax would be cut roughly in half.",
+      "title": "Profit before tax without card fees",
+      "value": "-48%",
+      "comparison": "from $12.3B to about $6.3B",
+      "source": {
+        "figure": "Pre-tax income $12,251M − fees $5,907M = $6,344M (−48%)",
+        "ref": "Computed from Costco 10-K FY2026"
+      }
+    },
+    {
+      "id": "card13",
+      "type": "title",
+      "seconds": 7.7,
+      "narration": "Costco says it plainly in its annual report. The membership format is integral to its profitability.",
+      "kicker": "FROM THE 10-K",
+      "title": "“Integral to our business and profitability”",
+      "source": {
+        "figure": "\"The membership format is integral to our business and profitability.\"",
+        "ref": "Costco 10-K FY2026, Item 7"
+      }
+    },
+    {
+      "id": "ch5",
+      "type": "chapter",
+      "seconds": 3,
+      "narration": "",
+      "title": "Why people keep paying"
+    },
+    {
+      "id": "renew1",
+      "type": "number",
+      "seconds": 10.6,
+      "narration": "Here is the part other stores dream about. In the US and Canada, about nine out of ten members renew every single year.",
+      "title": "Members who renew (US & Canada)",
+      "value": "92.3%",
+      "comparison": "come back and pay again",
+      "source": {
+        "figure": "Renewal rate 92.3% U.S. & Canada; 89.8% worldwide",
+        "ref": "Costco 10-K FY2026, Item 1, Membership"
+      }
+    },
+    {
+      "id": "renew2",
+      "type": "title",
+      "seconds": 6.0,
+      "narration": "Even after the price went up, almost all of them came back.",
+      "title": "Price up. Still renewing."
+    },
+    {
+      "id": "renew3",
+      "type": "title",
+      "seconds": 10.6,
+      "narration": "They renew because the prices feel low. And the prices can stay low because the card pays a big part of the bills.",
+      "title": "A loop that feeds itself"
+    },
+    {
+      "id": "renew4",
+      "type": "three-store",
+      "seconds": 7.2,
+      "narration": "Low prices bring members. Members pay fees. Fees keep prices low. And around it goes.",
+      "title": "Low prices → members → fees"
+    },
+    {
+      "id": "world1",
+      "type": "title",
+      "seconds": 10.6,
+      "narration": "This is not only an American habit. About three in ten Costco warehouses are outside the US, from Canada to Japan to Australia.",
+      "title": "3 in 10 warehouses abroad",
+      "source": {
+        "figure": "292 warehouses outside the U.S. (31% of locations)",
+        "ref": "Costco 10-K FY2026, Item 1A"
+      }
+    },
+    {
+      "id": "world2",
+      "type": "number",
+      "seconds": 4.8,
+      "narration": "And worldwide, almost nine in ten members still renew.",
+      "title": "Renewal rate, worldwide",
+      "value": "89.8%",
+      "comparison": "same habit, different countries",
+      "source": {
+        "figure": "Worldwide renewal rate 89.8%",
+        "ref": "Costco 10-K FY2026, Item 1, Membership"
+      }
+    },
+    {
+      "id": "world3",
+      "type": "title",
+      "seconds": 11.8,
+      "narration": "The gas pumps do the same job as the hot dog. Cheap fuel gets you into the parking lot. The card gets you through the door.",
+      "title": "Gas, hot dogs, and the door"
+    },
+    {
+      "id": "ch6",
+      "type": "chapter",
+      "seconds": 3,
+      "narration": "",
+      "title": "Where the profit goes"
+    },
+    {
+      "id": "profit1",
+      "type": "number",
+      "seconds": 8.1,
+      "narration": "Put everything together, goods and cards, and Costco made about nine billion dollars in profit last year.",
+      "title": "Net income, one year",
+      "value": "$9.2B",
+      "comparison": "about $3 of every $100 that came in",
+      "source": {
+        "figure": "Net income $9,226M; total revenue $303,154M",
+        "ref": "Costco 10-K FY2026, Income statement"
+      }
+    },
+    {
+      "id": "profit2",
+      "type": "number",
+      "seconds": 7.7,
+      "narration": "The government took its share first. About a quarter of the pre-tax profit went to taxes.",
+      "title": "Effective tax rate",
+      "value": "24.7%",
+      "comparison": "about $3 billion",
+      "source": {
+        "figure": "Provision for income taxes $3,025M; effective rate 24.7%",
+        "ref": "Costco 10-K FY2026, Income statement; Item 7"
+      }
+    },
+    {
+      "id": "profit3",
+      "type": "title",
+      "seconds": 10.2,
+      "narration": "Of what was left, about a quarter was set aside for shareholders as dividends. Most of the rest stays in the business.",
+      "title": "Dividends, then the business",
+      "source": {
+        "figure": "Cash dividends declared $2,458M; share repurchases $847M",
+        "ref": "Costco 10-K FY2026, Consolidated Statements of Equity"
+      }
+    },
+    {
+      "id": "profit4",
+      "type": "number",
+      "seconds": 10.2,
+      "narration": "Here is a strange way to see it. Costco earns about one hundred and ten dollars of profit for every paying member.",
+      "title": "Profit per paid member",
+      "value": "~$110",
+      "comparison": "per year",
+      "source": {
+        "figure": "$9,226M net income / 84.1M paid members",
+        "ref": "Computed from Costco 10-K FY2026"
+      }
+    },
+    {
+      "id": "profit5",
+      "type": "title",
+      "seconds": 9.8,
+      "narration": "So your yearly fee covers a big chunk of the profit Costco makes on you. The shopping mostly covers the costs.",
+      "title": "The fee pays. The shopping covers."
+    },
+    {
+      "id": "ch7",
+      "type": "chapter",
+      "seconds": 3,
+      "narration": "",
+      "title": "The answer"
+    },
+    {
+      "id": "ans1",
+      "type": "three-hotdog",
+      "seconds": 14.3,
+      "narration": "Which brings us back to the hot dog. Costco does not need to make money on it. It needs you to walk in, and to feel that the card was worth it.",
+      "title": "The hot dog's real job"
+    },
+    {
+      "id": "ans2",
+      "type": "number",
+      "seconds": 7.2,
+      "narration": "Costco said it sold nearly two hundred million of these combos in a single year.",
+      "title": "Hot dog combos sold (FY2023)",
+      "value": "~200M",
+      "comparison": "one price tag everyone remembers",
+      "source": {
+        "figure": "\"Nearly 200 million\" combos in fiscal 2023, per Costco",
+        "ref": "NPR, June 3, 2024"
+      }
+    },
+    {
+      "id": "ans3",
+      "type": "title",
+      "seconds": 10.6,
+      "narration": "When people worried the price might rise, Costco's finance chief answered on an earnings call. The dollar fifty hot dog price is safe.",
+      "kicker": "ON THE RECORD",
+      "title": "“The $1.50 hot dog price is safe”",
+      "source": {
+        "figure": "CFO Gary Millerchip, first earnings call, May 2024",
+        "ref": "NPR, June 3, 2024"
+      }
+    },
+    {
+      "id": "ans4",
+      "type": "title",
+      "seconds": 11.0,
+      "narration": "A hot dog that never changes price is a promise you can taste. It tells you the whole store plays by the same rule.",
+      "title": "A promise you can taste"
+    },
+    {
+      "id": "ans5",
+      "type": "title",
+      "seconds": 11.0,
+      "narration": "So the puzzle was never really about hot dogs. Costco sells you the goods at a razor-thin margin. And it sells you the door.",
+      "title": "It sells you the door"
+    },
+    {
+      "id": "summary",
+      "type": "summary",
+      "seconds": 15.2,
+      "narration": "Here is where your hundred dollars went. About eighty-nine for the goods. About nine to run the company. About two left over. And the card in your pocket brought in about as much again."
+    },
+    {
+      "id": "next",
+      "type": "teaser",
+      "seconds": 8.5,
+      "narration": "Next time: a fifteen dollar movie ticket. You will not believe how little of it the cinema keeps.",
+      "title": "Next: where your $15 movie ticket goes"
+    }
+  ]
+}
