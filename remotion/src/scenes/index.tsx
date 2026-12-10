@@ -126,26 +126,26 @@ const Bars: React.FC<P> = ({s, vertical}) => {
   const {fps} = useVideoConfig();
   const d = s.data ?? [];
   const max = Math.max(...d.map((x) => x.value), 1);
-  const W = vertical ? 700 : 1100;
+  const W = vertical ? 700 : 1000;
   return (
     <Frame>
       <div style={{position: 'absolute', top: vertical ? 280 : 90, width: '100%'}}>{s.title && <Big size={56}>{s.title}</Big>}</div>
-      <div style={{position: 'absolute', left: vertical ? 60 : 300, top: vertical ? 560 : 260, display: 'flex', flexDirection: 'column', gap: 26}}>
+      <div style={{position: 'absolute', left: vertical ? 60 : 260, top: vertical ? 560 : 560 - (d.length * 112) / 2, display: 'flex', flexDirection: 'column', gap: 40}}>
         {d.map((x, i) => {
           const p = spring({frame: f - 6 - i * 8, fps, config: {damping: 18}});
           return (
             <div key={i} style={{display: 'flex', alignItems: 'center', gap: 20}}>
-              <div style={{width: vertical ? 260 : 300, fontSize: 32, textAlign: 'right'}}>{x.label}</div>
+              <div style={{width: vertical ? 260 : 340, fontSize: vertical ? 34 : 40, textAlign: 'right'}}>{x.label}</div>
               <div
                 style={{
-                  height: 64,
+                  height: vertical ? 64 : 76,
                   width: (x.value / max) * W * p,
                   background: `linear-gradient(90deg, ${SLICE_COLORS[i % SLICE_COLORS.length]}, ${SLICE_COLORS[(i + 1) % SLICE_COLORS.length]})`,
                   borderRadius: 12,
                   boxShadow: '0 10px 24px rgba(20,38,28,0.18), inset 0 2px 0 rgba(255,255,255,0.25)',
                 }}
               />
-              <div style={{fontFamily: MONO, fontSize: 32, fontWeight: 700, opacity: p}}>
+              <div style={{fontFamily: MONO, fontSize: vertical ? 34 : 42, fontWeight: 700, opacity: p}}>
                 {s.unit === '$' ? '$' : ''}
                 {Math.round(x.value * p * (Number.isInteger(x.value) ? 1 : 100)) / (Number.isInteger(x.value) ? 1 : 100)}
                 {s.unit && s.unit !== '$' ? s.unit : ''}
@@ -197,6 +197,52 @@ const Line: React.FC<P> = ({s, vertical}) => {
           )}
         </g>
       </svg>
+    </Frame>
+  );
+};
+
+// 100 squares = your $100. Squares drop in category by category; legend counts up beside them.
+const Waffle: React.FC<P> = ({s, vertical}) => {
+  const f = useCurrentFrame();
+  const {fps} = useVideoConfig();
+  const d = s.data ?? [];
+  // largest-remainder rounding so the grid always has exactly 100 squares
+  const floors = d.map((x) => Math.floor(x.value));
+  let left = 100 - floors.reduce((a, b) => a + b, 0);
+  d.map((x, i) => ({i, r: x.value - floors[i]})).sort((a, b) => b.r - a.r).forEach(({i}) => { if (left > 0) { floors[i]++; left--; } });
+  const cells: number[] = [];
+  floors.forEach((n, i) => { for (let k = 0; k < n; k++) cells.push(i); });
+  const colors = [C.green, C.slice1, C.slice2, C.gold, C.slice3];
+  const cell = vertical ? 78 : 72;
+  const gap = vertical ? 10 : 8;
+  const hl = s.highlight;
+  return (
+    <Frame>
+      <div style={{position: 'absolute', top: vertical ? 220 : 80, width: '100%'}}>{s.title && <Big size={vertical ? 58 : 54}>{s.title}</Big>}</div>
+      <div style={{position: 'absolute', left: vertical ? (1080 - (cell * 10 + gap * 9)) / 2 : 180, top: vertical ? 420 : 200, display: 'grid', gridTemplateColumns: `repeat(10, ${cell}px)`, gap}}>
+        {cells.map((c, k) => {
+          const p = spring({frame: f - 8 - c * 10 - (k % 10) * 0.6 - Math.floor(k / 10) * 0.4, fps, config: {damping: 14, stiffness: 160}});
+          const dim = hl !== undefined && hl !== c ? 0.35 : 1;
+          return (
+            <div key={k} style={{width: cell, height: cell, borderRadius: cell * 0.18, background: colors[c % colors.length], opacity: p * dim,
+              transform: `translateY(${(1 - p) * -40}px) scale(${0.6 + 0.4 * p})`,
+              boxShadow: '0 6px 14px rgba(20,38,28,0.16), inset 0 2px 0 rgba(255,255,255,0.28)'}} />
+          );
+        })}
+      </div>
+      <div style={{position: 'absolute', left: vertical ? 80 : 1060, top: vertical ? 1340 : 390, display: 'flex', flexDirection: 'column', gap: vertical ? 22 : 34}}>
+        {d.map((x, i) => {
+          const p = spring({frame: f - 14 - i * 10, fps, config: {damping: 18}});
+          const dim = hl !== undefined && hl !== i ? 0.4 : 1;
+          return (
+            <div key={i} style={{display: 'flex', alignItems: 'center', gap: 22, opacity: p * dim, transform: `translateX(${(1 - p) * 40}px)`}}>
+              <div style={{width: 34, height: 34, borderRadius: 8, background: colors[i % colors.length]}} />
+              <div style={{fontFamily: MONO, fontWeight: 700, fontSize: vertical ? 40 : 46, color: C.ink, width: vertical ? 170 : 190}}>${(x.value * p).toFixed(0)}</div>
+              <div style={{fontFamily: TITLE, fontSize: vertical ? 36 : 38, color: C.ink}}>{x.label}</div>
+            </div>
+          );
+        })}
+      </div>
     </Frame>
   );
 };
@@ -287,6 +333,7 @@ export const SceneView: React.FC<P> = (p) => {
     case 'number': body = <NumberScene {...p} />; break;
     case 'bars': body = <Bars {...p} />; break;
     case 'line': body = <Line {...p} />; break;
+    case 'waffle': body = <Waffle {...p} />; break;
     case 'photo': body = <Photo {...p} />; break;
     case 'three-bill': body = <ThreeWrap {...p}><Bill3D pieces={p.ep.split.slices.map((x) => x.value)} /></ThreeWrap>; break;
     case 'three-store': body = <ThreeWrap {...p} camera={[10, 8, 19]} cameraTo={[-6, 4.5, 16]} target={[0, -0.5, -2]}><Store3D /></ThreeWrap>; break;

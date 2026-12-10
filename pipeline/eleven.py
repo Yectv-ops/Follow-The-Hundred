@@ -56,7 +56,8 @@ def voice_id() -> str:
     r = requests.get(f"{API}/voices", headers=h(), timeout=30)
     r.raise_for_status()
     for v in r.json()["voices"]:
-        if v["name"].split(" ")[0].lower() == VOICE_NAME.lower():
+        # matches "Brad" and the account's own copy "VM Brad" (saved by the Verified Markets pipeline)
+        if VOICE_NAME.lower() in [w.lower() for w in v["name"].replace("-", " ").split()[:2]]:
             return v["voice_id"]
     sys.exit(f"Voice '{VOICE_NAME}' not found in this ElevenLabs account (add it from the Voice Library).")
 

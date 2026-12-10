@@ -1,1 +1,58 @@
-[]
+[
+  {
+    "date": "2026-12-13",
+    "format": "long",
+    "slug": "costco-hot-dog",
+    "topic": "Costco $1.50 hot dog: follow $100 through Costco (FY2026 10-K)",
+    "look": {
+      "scene_types": [
+        "hero",
+        "title",
+        "chapter",
+        "bar",
+        "number",
+        "bars",
+        "line",
+        "waffle",
+        "three-store",
+        "three-hotdog",
+        "three-bill",
+        "summary",
+        "teaser"
+      ],
+      "3d_models": [
+        "warehouse store",
+        "hot dog combo",
+        "$100 bill"
+      ],
+      "charts": [
+        "$100 slice bar",
+        "waffle 10x10",
+        "horizontal bars",
+        "line area"
+      ],
+      "chapters": [
+        "The $100 cart",
+        "What is really in the cart",
+        "Who runs the floor",
+        "The thin middle",
+        "Sold before it is paid for",
+        "The twist: the card",
+        "Why people keep paying",
+        "Around the world",
+        "Where the profit goes",
+        "The answer"
+      ],
+      "voice": "ElevenLabs VM Brad",
+      "length_s": 624
+    },
+    "sources": [
+      "https://www.sec.gov/Archives/edgar/data/909832/000090983226000093/cost-20260830.htm",
+      "https://www.sec.gov/Archives/edgar/data/909832/000090983224000049/cost-20240901.htm",
+      "https://www.npr.org/2024/06/03/nx-s1-4990206/costco-hot-dog-price"
+    ],
+    "buffer_post_id": "6b1aaf2405aece22e387a266",
+    "video_url": "https://raw.githubusercontent.com/Yectv-ops/Follow-The-Hundred/media/2026-12-10/costco-hot-dog/long.mp4",
+    "scheduled": "2026-12-13T10:00:00-05:00"
+  }
+]

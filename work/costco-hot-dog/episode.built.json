@@ -1,0 +1,3599 @@
+{
+  "slug": "costco-hot-dog",
+  "title": "Follow $100 at Costco: It's Not the Groceries",
+  "placeholder": false,
+  "split": {
+    "slices": [
+      {
+        "label": "Cost of the goods",
+        "value": 88.91
+      },
+      {
+        "label": "Running the company",
+        "value": 9.15
+      },
+      {
+        "label": "Left over",
+        "value": 1.94,
+        "profit": true
+      }
+    ]
+  },
+  "thumbnail": {
+    "object": "hotdog",
+    "number": "$1.50",
+    "words": "Since 1985. How?"
+  },
+  "scenes": [
+    {
+      "id": "intro",
+      "type": "hero",
+      "seconds": 6,
+      "narration": "",
+      "title": "Follow the hundred"
+    },
+    {
+      "id": "hook1",
+      "type": "three-hotdog",
+      "seconds": 4.64,
+      "narration": "A hot dog. A soda. One dollar and fifty cents.",
+      "title": "$1.50"
+    },
+    {
+      "id": "hook2",
+      "type": "title",
+      "seconds": 4.28,
+      "narration": "That was the price in 1985. It is still the price today.",
+      "kicker": "THE PUZZLE",
+      "title": "Same price. Forty years.",
+      "source": {
+        "figure": "$1.50 hot dog + soda combo since 1985",
+        "ref": "Fox Business; NPR: \"mid-1980s\" (June 2024)"
+      }
+    },
+    {
+      "id": "hook3",
+      "type": "title",
+      "seconds": 6.97,
+      "narration": "Rent went up. Wages went up. Hot dogs went up everywhere else. So how does Costco keep doing this?",
+      "title": "How is this still $1.50?"
+    },
+    {
+      "id": "hook4",
+      "type": "three-bill",
+      "seconds": 6.37,
+      "narration": "To find out, we are going to follow one hundred dollars through Costco. Every cent of it.",
+      "title": "Follow $100"
+    },
+    {
+      "id": "ch1",
+      "type": "chapter",
+      "seconds": 3,
+      "narration": "",
+      "title": "The $100 cart"
+    },
+    {
+      "id": "cart1",
+      "type": "three-store",
+      "seconds": 8.64,
+      "narration": "Picture a normal Saturday. You park, you grab a cart, and you walk into a building the size of two and a half football fields.",
+      "title": "A normal Saturday",
+      "source": {
+        "figure": "Average warehouse ≈ 148,000 sq ft",
+        "ref": "Costco 10-K FY2026, Item 1"
+      }
+    },
+    {
+      "id": "cart2",
+      "type": "title",
+      "seconds": 8.53,
+      "narration": "Inside, there are fewer choices than you might think. Under four thousand different products per warehouse.",
+      "kicker": "FEWER CHOICES",
+      "title": "Under 4,000 products",
+      "source": {
+        "figure": "\"less than 4,000 active stock keeping units (SKUs) per warehouse\"",
+        "ref": "Costco 10-K FY2026, Item 1"
+      }
+    },
+    {
+      "id": "cart3",
+      "type": "title",
+      "seconds": 8.04,
+      "narration": "Fewer products means huge orders of each one. Huge orders mean suppliers fight for the deal. Keep that in mind.",
+      "title": "Fewer items, bigger orders"
+    },
+    {
+      "id": "cart4",
+      "type": "number",
+      "seconds": 6.0,
+      "narration": "Last year, shoppers spent almost three hundred billion dollars on goods at Costco.",
+      "title": "Spent on goods in one year",
+      "value": "$297B",
+      "comparison": "about $800 million every single day",
+      "source": {
+        "figure": "Net sales $297,247M (52 weeks)",
+        "ref": "Costco 10-K FY2026, Consolidated Statements of Income"
+      }
+    },
+    {
+      "id": "cart5",
+      "type": "title",
+      "seconds": 8.35,
+      "narration": "One in every nine of those dollars was gasoline. Yes, Costco is also a gas station. Almost eight hundred of them.",
+      "kicker": "SIDE NOTE",
+      "title": "1 in 9 dollars: gas",
+      "source": {
+        "figure": "Gasoline 11% of net sales; 774 gas stations",
+        "ref": "Costco 10-K FY2026, Item 1"
+      }
+    },
+    {
+      "id": "cart6",
+      "type": "title",
+      "seconds": 7.52,
+      "narration": "Now, one thing is missing from that huge number. The membership card in your wallet. Remember it. It comes back.",
+      "kicker": "REMEMBER THIS",
+      "title": "The card is not in the cart"
+    },
+    {
+      "id": "cart7",
+      "type": "bar",
+      "seconds": 4.33,
+      "narration": "So, your hundred dollars hits the register. Where does it go first?",
+      "title": "Your $100 at the register",
+      "upTo": 0
+    },
+    {
+      "id": "cart8",
+      "type": "bar",
+      "seconds": 8.69,
+      "narration": "Almost all of it leaves right away. About eighty-nine dollars pays for the goods themselves, and for getting them to the shelf.",
+      "title": "First stop: the goods",
+      "upTo": 1,
+      "highlight": 0,
+      "source": {
+        "figure": "Merchandise costs $264,279M = $88.91 per $100 of net sales",
+        "ref": "Costco 10-K FY2026, Income statement"
+      }
+    },
+    {
+      "id": "cart9",
+      "type": "number",
+      "seconds": 7.15,
+      "narration": "Think about that. After paying for the goods, Costco keeps only about eleven dollars of your hundred.",
+      "title": "Kept after paying for the goods",
+      "value": "$11.09",
+      "comparison": "per $100 you spend",
+      "source": {
+        "figure": "Gross margin 11.09% of net sales",
+        "ref": "Costco 10-K FY2026, Item 7"
+      }
+    },
+    {
+      "id": "cart10",
+      "type": "title",
+      "seconds": 9.11,
+      "narration": "Costco says its whole strategy is prices that are consistently lower than elsewhere. Eleven dollars is what that looks like.",
+      "kicker": "FROM THE 10-K",
+      "title": "“Consistently lower than elsewhere”",
+      "source": {
+        "figure": "\"prices we believe are consistently lower than elsewhere\"",
+        "ref": "Costco 10-K FY2026, Item 1"
+      }
+    },
+    {
+      "id": "ch1b",
+      "type": "chapter",
+      "seconds": 3,
+      "narration": "",
+      "title": "What's really in the cart"
+    },
+    {
+      "id": "mix1",
+      "type": "waffle",
+      "seconds": 6.44,
+      "narration": "Let's open the cart. Picture your hundred dollars as one hundred little squares.",
+      "title": "Your $100, by aisle",
+      "data": [
+        {
+          "label": "Food & sundries",
+          "value": 39.29
+        },
+        {
+          "label": "Non-foods",
+          "value": 26.03
+        },
+        {
+          "label": "Fresh foods",
+          "value": 14.03
+        },
+        {
+          "label": "Outside the aisles",
+          "value": 20.65
+        }
+      ],
+      "source": {
+        "figure": "Net sales by category: foods & sundries $116,788M; non-foods $77,375M; fresh foods $41,715M; warehouse ancillary & other $61,369M",
+        "ref": "Costco 10-K FY2026, Note 11, Segment Reporting"
+      }
+    },
+    {
+      "id": "mix2",
+      "type": "waffle",
+      "seconds": 8.87,
+      "narration": "The biggest pile is packaged food and household basics. Snacks, drinks, paper towels. About thirty-nine dollars.",
+      "title": "Food & sundries: ~$39",
+      "data": [
+        {
+          "label": "Food & sundries",
+          "value": 39.29
+        },
+        {
+          "label": "Non-foods",
+          "value": 26.03
+        },
+        {
+          "label": "Fresh foods",
+          "value": 14.03
+        },
+        {
+          "label": "Outside the aisles",
+          "value": 20.65
+        }
+      ],
+      "highlight": 0,
+      "source": {
+        "figure": "Foods & sundries $116,788M = 39.3% of net sales",
+        "ref": "Costco 10-K FY2026, Note 11"
+      }
+    },
+    {
+      "id": "mix3",
+      "type": "waffle",
+      "seconds": 6.37,
+      "narration": "Next come the TVs, the tires, the clothes and the furniture. About twenty-six dollars.",
+      "title": "Non-foods: ~$26",
+      "data": [
+        {
+          "label": "Food & sundries",
+          "value": 39.29
+        },
+        {
+          "label": "Non-foods",
+          "value": 26.03
+        },
+        {
+          "label": "Fresh foods",
+          "value": 14.03
+        },
+        {
+          "label": "Outside the aisles",
+          "value": 20.65
+        }
+      ],
+      "highlight": 1,
+      "source": {
+        "figure": "Non-foods $77,375M = 26.0% of net sales",
+        "ref": "Costco 10-K FY2026, Note 11"
+      }
+    },
+    {
+      "id": "mix4",
+      "type": "waffle",
+      "seconds": 5.58,
+      "narration": "Fresh food, the meat, the fruit and the bakery, takes about fourteen.",
+      "title": "Fresh foods: ~$14",
+      "data": [
+        {
+          "label": "Food & sundries",
+          "value": 39.29
+        },
+        {
+          "label": "Non-foods",
+          "value": 26.03
+        },
+        {
+          "label": "Fresh foods",
+          "value": 14.03
+        },
+        {
+          "label": "Outside the aisles",
+          "value": 20.65
+        }
+      ],
+      "highlight": 2,
+      "source": {
+        "figure": "Fresh foods $41,715M = 14.0% of net sales",
+        "ref": "Costco 10-K FY2026, Note 11"
+      }
+    },
+    {
+      "id": "mix5",
+      "type": "waffle",
+      "seconds": 7.02,
+      "narration": "And then there is the surprising pile. About twenty-one dollars goes to things outside the aisles.",
+      "title": "Outside the aisles: ~$21",
+      "data": [
+        {
+          "label": "Food & sundries",
+          "value": 39.29
+        },
+        {
+          "label": "Non-foods",
+          "value": 26.03
+        },
+        {
+          "label": "Fresh foods",
+          "value": 14.03
+        },
+        {
+          "label": "Outside the aisles",
+          "value": 20.65
+        }
+      ],
+      "highlight": 3,
+      "source": {
+        "figure": "Warehouse ancillary & other businesses $61,369M = 20.6% of net sales",
+        "ref": "Costco 10-K FY2026, Note 11"
+      }
+    },
+    {
+      "id": "mix6",
+      "type": "title",
+      "seconds": 12.45,
+      "narration": "Gas pumps. The pharmacy. Glasses and hearing aids. Tire fitting. Online orders and travel. And the food court, where our hot dog lives.",
+      "kicker": "THE OTHER CART",
+      "title": "Gas, glasses, tires… and hot dogs",
+      "source": {
+        "figure": "Ancillary: gasoline, pharmacy, food court, optical, hearing aids, tire installation; other: e-commerce, business centers, travel",
+        "ref": "Costco 10-K FY2026, Item 7"
+      }
+    },
+    {
+      "id": "mix6b",
+      "type": "number",
+      "seconds": 10.81,
+      "narration": "The biggest piece of that pile is fuel. Gasoline alone is about eleven dollars of your hundred. That is more than half of everything outside the aisles.",
+      "title": "Gasoline, per $100",
+      "value": "~$11",
+      "comparison": "of the ~$21 outside the aisles",
+      "source": {
+        "figure": "Gasoline ≈ 11% of net sales; ancillary & other 20.6%",
+        "ref": "Costco 10-K FY2026, Item 1; Note 11"
+      }
+    },
+    {
+      "id": "mix7",
+      "type": "bars",
+      "seconds": 8.72,
+      "narration": "That outside pile is also growing fastest. It grew about twenty percent in one year. The aisles grew about eight.",
+      "title": "Sales growth in one year",
+      "data": [
+        {
+          "label": "The aisles",
+          "value": 8
+        },
+        {
+          "label": "Outside the aisles",
+          "value": 20
+        }
+      ],
+      "unit": "%",
+      "source": {
+        "figure": "Core merchandise categories +$17,136M (8%); warehouse ancillary & other +$10,199M (20%)",
+        "ref": "Costco 10-K FY2026, Item 7"
+      }
+    },
+    {
+      "id": "mix8",
+      "type": "title",
+      "seconds": 10.26,
+      "narration": "And a lot of what is in that cart carries Costco's own label, Kirkland Signature. Costco says that brand is a growing part of its sales.",
+      "kicker": "FROM THE 10-K",
+      "title": "Kirkland Signature: “a growing portion”",
+      "source": {
+        "figure": "Kirkland Signature products \"represent a growing portion of our overall sales\"",
+        "ref": "Costco 10-K FY2026, Item 1A, Risk Factors"
+      }
+    },
+    {
+      "id": "ch2",
+      "type": "chapter",
+      "seconds": 3,
+      "narration": "",
+      "title": "Who runs the floor"
+    },
+    {
+      "id": "staff1",
+      "type": "three-store",
+      "seconds": 8.64,
+      "narration": "Now take those eleven dollars. Someone has to unload the trucks, stack the pallets, and scan your giant pack of paper towels.",
+      "title": "Eleven dollars to run a giant"
+    },
+    {
+      "id": "staff2",
+      "type": "number",
+      "seconds": 4.51,
+      "narration": "Costco has about three hundred and fifty-five thousand employees.",
+      "title": "People on the payroll",
+      "value": "355,000",
+      "comparison": "a small city's worth of people",
+      "source": {
+        "figure": "355,000 employees worldwide",
+        "ref": "Costco 10-K FY2026, Item 1, Human Capital"
+      }
+    },
+    {
+      "id": "staff3",
+      "type": "number",
+      "seconds": 6.84,
+      "narration": "And this is not minimum wage. The average hourly worker in the US makes about thirty-three dollars an hour.",
+      "title": "Average US hourly pay",
+      "value": "$33/hr",
+      "comparison": "at the end of fiscal 2026",
+      "source": {
+        "figure": "Average U.S. hourly rate ≈ $33.00",
+        "ref": "Costco 10-K FY2026, Item 1, Human Capital"
+      }
+    },
+    {
+      "id": "staff4",
+      "type": "title",
+      "seconds": 7.15,
+      "narration": "Costco also aims to keep at least half of its staff full time. In retail, that is unusual.",
+      "title": "At least half full-time",
+      "source": {
+        "figure": "\"target ratio of at least 50% of our base being full-time employees\"",
+        "ref": "Costco 10-K FY2026, Item 1"
+      }
+    },
+    {
+      "id": "staff5",
+      "type": "title",
+      "seconds": 7.7,
+      "narration": "In its own annual report, Costco says pay and benefits are its biggest cost after the products themselves.",
+      "kicker": "FROM THE 10-K",
+      "title": "People: the second-biggest cost",
+      "source": {
+        "figure": "\"Compensation and benefits for employees is our largest expense after the cost of merchandise\"",
+        "ref": "Costco 10-K FY2026, Item 1"
+      }
+    },
+    {
+      "id": "staff6",
+      "type": "bar",
+      "seconds": 10.68,
+      "narration": "Most of the wages, the buildings, the electricity, the card processing, the whole machine. About nine dollars of your hundred.",
+      "title": "Second stop: running the company",
+      "upTo": 2,
+      "highlight": 1,
+      "source": {
+        "figure": "SG&A $27,190M = $9.15 per $100 of net sales",
+        "ref": "Costco 10-K FY2026, Income statement; Item 7"
+      }
+    },
+    {
+      "id": "staff7",
+      "type": "number",
+      "seconds": 5.37,
+      "narration": "Those nine dollars keep almost nine hundred and forty warehouses running around the world.",
+      "title": "Warehouses",
+      "value": "939",
+      "comparison": "647 of them in the US and Puerto Rico",
+      "source": {
+        "figure": "939 warehouses at Aug 30, 2026; 647 U.S. & Puerto Rico",
+        "ref": "Costco 10-K FY2026, Item 2, Properties"
+      }
+    },
+    {
+      "id": "ch3",
+      "type": "chapter",
+      "seconds": 3,
+      "narration": "",
+      "title": "The thin middle"
+    },
+    {
+      "id": "thin1",
+      "type": "bar",
+      "seconds": 6.55,
+      "narration": "So what is left of your hundred dollars after the suppliers and the people? Here it is.",
+      "title": "What's left?",
+      "upTo": 3,
+      "highlight": 2
+    },
+    {
+      "id": "thin2",
+      "type": "number",
+      "seconds": 2.42,
+      "narration": "About two dollars. That is it.",
+      "title": "Left over from selling goods",
+      "value": "$1.94",
+      "comparison": "out of every $100",
+      "source": {
+        "figure": "Net sales − merchandise costs − SG&A = $5,778M = 1.94%",
+        "ref": "Computed from Costco 10-K FY2026"
+      }
+    },
+    {
+      "id": "thin3",
+      "type": "title",
+      "seconds": 4.96,
+      "narration": "Two dollars from a hundred. That is less than the coffee you might buy on the way home.",
+      "title": "Less than a coffee"
+    },
+    {
+      "id": "thin4",
+      "type": "title",
+      "seconds": 6.26,
+      "narration": "And this is a store that is growing fast. Same-store sales rose eight percent last year.",
+      "title": "Busy, and still thin",
+      "source": {
+        "figure": "Total company comparable sales +8% in 2026",
+        "ref": "Costco 10-K FY2026, Item 7"
+      }
+    },
+    {
+      "id": "thin5",
+      "type": "title",
+      "seconds": 6.42,
+      "narration": "Online orders are growing even faster. Digital sales jumped by about a fifth in one year.",
+      "title": "Online: growing faster",
+      "source": {
+        "figure": "Digitally-enabled comparable sales +21%; 11% of net sales",
+        "ref": "Costco 10-K FY2026, Item 1; Item 7"
+      }
+    },
+    {
+      "id": "thin6",
+      "type": "title",
+      "seconds": 7.05,
+      "narration": "But busy does not mean rich. On every hundred dollars of goods, the margin stays razor thin.",
+      "title": "Busy ≠ rich"
+    },
+    {
+      "id": "ch3b",
+      "type": "chapter",
+      "seconds": 3,
+      "narration": "",
+      "title": "Sold before it's paid for"
+    },
+    {
+      "id": "float1",
+      "type": "three-store",
+      "seconds": 7.86,
+      "narration": "There is one more trick, hidden in the balance sheet. Think about everything sitting on Costco's shelves right now.",
+      "title": "Everything on the shelves"
+    },
+    {
+      "id": "float2",
+      "type": "number",
+      "seconds": 6.55,
+      "narration": "At the end of the year, all those goods were worth about nineteen billion dollars.",
+      "title": "Goods on the shelves (year end)",
+      "value": "$19.3B",
+      "comparison": "merchandise inventories",
+      "source": {
+        "figure": "Merchandise inventories $19,324M at Aug 30, 2026",
+        "ref": "Costco 10-K FY2026, Consolidated Balance Sheets"
+      }
+    },
+    {
+      "id": "float3",
+      "type": "number",
+      "seconds": 6.73,
+      "narration": "On the same day, Costco's unpaid bills were even bigger. About twenty-three billion dollars.",
+      "title": "Bills not yet paid (year end)",
+      "value": "$22.6B",
+      "comparison": "accounts payable",
+      "source": {
+        "figure": "Accounts payable $22,591M at Aug 30, 2026",
+        "ref": "Costco 10-K FY2026, Consolidated Balance Sheets"
+      }
+    },
+    {
+      "id": "float4",
+      "type": "bars",
+      "seconds": 5.66,
+      "narration": "Put them side by side. The bills are bigger than the whole stockroom.",
+      "title": "At year end, $ billions",
+      "data": [
+        {
+          "label": "Goods on shelves",
+          "value": 19.3
+        },
+        {
+          "label": "Unpaid bills",
+          "value": 22.6
+        }
+      ],
+      "unit": ""
+    },
+    {
+      "id": "float5",
+      "type": "title",
+      "seconds": 6.97,
+      "narration": "Costco explains it in its own words. It often sells the goods before it even has to pay for them.",
+      "kicker": "FROM THE 10-K",
+      "title": "“We often sell inventory before we are required to pay for it”",
+      "source": {
+        "figure": "\"We often sell inventory before we are required to pay for it, even while taking advantage of early payment discounts.\"",
+        "ref": "Costco 10-K FY2026, Item 1"
+      }
+    },
+    {
+      "id": "float6",
+      "type": "number",
+      "seconds": 4.54,
+      "narration": "On average, the goods sit on the shelves for only about four weeks.",
+      "title": "Average time on the shelf",
+      "value": "~4 weeks",
+      "comparison": "rough estimate from year-end numbers",
+      "source": {
+        "figure": "Inventories $19,324M / merchandise costs $264,279M × 364 days ≈ 27 days",
+        "ref": "Computed from Costco 10-K FY2026"
+      }
+    },
+    {
+      "id": "float7",
+      "type": "title",
+      "seconds": 8.17,
+      "narration": "So shoppers often pay first, and suppliers get paid later. A thin margin feels a lot less thin when the cash shows up early.",
+      "title": "Shoppers pay first"
+    },
+    {
+      "id": "float8",
+      "type": "number",
+      "seconds": 7.8,
+      "narration": "And Costco's cash earns something too. Its interest and other income was about five times its interest bill.",
+      "title": "Interest & other income vs. interest paid",
+      "value": "~5x",
+      "comparison": "$711M in, $145M out",
+      "source": {
+        "figure": "Interest income and other, net $711M; interest expense $145M",
+        "ref": "Costco 10-K FY2026, Income statement"
+      }
+    },
+    {
+      "id": "thin7",
+      "type": "title",
+      "seconds": 10.49,
+      "narration": "Out of those two dollars, Costco still has to pay tax. So how does a company on a slice this thin end up with nine billion dollars of profit?",
+      "kicker": "TWIST",
+      "title": "Then where do the billions come from?"
+    },
+    {
+      "id": "ch4",
+      "type": "chapter",
+      "seconds": 3,
+      "narration": "",
+      "title": "The twist: the card"
+    },
+    {
+      "id": "card1",
+      "type": "title",
+      "seconds": 4.12,
+      "narration": "Remember the membership card? The one that was not in your cart?",
+      "title": "Remember the card?"
+    },
+    {
+      "id": "card2",
+      "type": "number",
+      "seconds": 4.88,
+      "narration": "In the US, a basic membership costs sixty-five dollars a year.",
+      "title": "Basic membership, US",
+      "value": "$65",
+      "comparison": "per year, before you buy a thing",
+      "source": {
+        "figure": "Annual fee $65 in the U.S.",
+        "ref": "Costco 10-K FY2026, Item 1, Membership"
+      }
+    },
+    {
+      "id": "card3",
+      "type": "title",
+      "seconds": 6.08,
+      "narration": "It used to be sixty. Then Costco raised it. The first raise in seven years.",
+      "title": "$60 → $65 in 2024",
+      "source": {
+        "figure": "U.S./Canada fee increase effective Sept 1, 2024 (10-K); first since 2017, $60 → $65",
+        "ref": "Costco 10-K FY2026 Item 7; CBS News, July 2024"
+      }
+    },
+    {
+      "id": "card4",
+      "type": "number",
+      "seconds": 5.3,
+      "narration": "And around eighty-four million households and businesses pay for one.",
+      "title": "Paid members",
+      "value": "84.1M",
+      "comparison": "150 million cards in people's wallets",
+      "source": {
+        "figure": "84,100 thousand paid members; 150,400 thousand cardholders",
+        "ref": "Costco 10-K FY2026, Item 1, Membership"
+      }
+    },
+    {
+      "id": "card5",
+      "type": "title",
+      "seconds": 7.46,
+      "narration": "Half of them pay extra for an Executive card. They get two percent back, and they tend to be the biggest spenders.",
+      "title": "Executive: the big spenders",
+      "source": {
+        "figure": "42,300 thousand Executive members; reward generally 2% on qualified purchases",
+        "ref": "Costco 10-K FY2026, Item 1"
+      }
+    },
+    {
+      "id": "card6",
+      "type": "number",
+      "seconds": 5.84,
+      "narration": "How much more? Executive members make up about three quarters of all Costco sales.",
+      "title": "Share of sales from Executive members",
+      "value": "75%",
+      "comparison": "of worldwide net sales",
+      "source": {
+        "figure": "Executive members ≈ 75.2% of worldwide net sales",
+        "ref": "Costco 10-K FY2026, Item 1"
+      }
+    },
+    {
+      "id": "card7",
+      "type": "line",
+      "seconds": 6.73,
+      "narration": "The fee money climbs year after year. Altogether, it grew by about forty percent.",
+      "title": "Membership fees since 2022, $ billions",
+      "data": [
+        {
+          "label": "2022",
+          "value": 4.22
+        },
+        {
+          "label": "2023",
+          "value": 4.58
+        },
+        {
+          "label": "2024",
+          "value": 4.83
+        },
+        {
+          "label": "2025",
+          "value": 5.32
+        },
+        {
+          "label": "2026",
+          "value": 5.91
+        }
+      ],
+      "source": {
+        "figure": "Membership fees FY2022 $4,224M → FY2026 $5,907M",
+        "ref": "Costco 10-K FY2024 Item 7; 10-K FY2026 income statement"
+      }
+    },
+    {
+      "id": "card8",
+      "type": "number",
+      "seconds": 3.81,
+      "narration": "Last year, those fees came to almost six billion dollars.",
+      "title": "Membership fees in one year",
+      "value": "$5.9B",
+      "comparison": "paid just for the right to shop",
+      "source": {
+        "figure": "Membership fees $5,907M",
+        "ref": "Costco 10-K FY2026, Income statement"
+      }
+    },
+    {
+      "id": "card9",
+      "type": "bars",
+      "seconds": 8.46,
+      "narration": "Now put two numbers side by side. Everything left over from selling every product in every warehouse. And the membership fees.",
+      "title": "Left from selling goods vs. card fees ($B)",
+      "data": [
+        {
+          "label": "Selling goods",
+          "value": 5.78
+        },
+        {
+          "label": "Card fees",
+          "value": 5.91
+        }
+      ],
+      "unit": ""
+    },
+    {
+      "id": "card10",
+      "type": "title",
+      "seconds": 6.78,
+      "narration": "The card brings in slightly more than the entire store does, once the goods and the staff are paid for.",
+      "kicker": "THE TWIST",
+      "title": "The card beats the store",
+      "source": {
+        "figure": "Fees $5,907M vs. $5,778M left from goods",
+        "ref": "Computed from Costco 10-K FY2026"
+      }
+    },
+    {
+      "id": "card11",
+      "type": "title",
+      "seconds": 7.57,
+      "narration": "And the card does not come with a cost of goods. No pallets, no shelves, no hot dogs to buy first.",
+      "title": "A product with no product"
+    },
+    {
+      "id": "card12",
+      "type": "number",
+      "seconds": 6.63,
+      "narration": "Compare the fees with Costco's final profit after tax. They equal almost two thirds of it.",
+      "title": "Card fees vs. net profit",
+      "value": "64%",
+      "comparison": "of net income",
+      "source": {
+        "figure": "$5,907M fees / $9,226M net income = 64%",
+        "ref": "Computed from Costco 10-K FY2026"
+      }
+    },
+    {
+      "id": "whatif",
+      "type": "number",
+      "seconds": 8.35,
+      "narration": "Now a thought experiment. Take away every membership fee. Costco's profit before tax would be cut roughly in half.",
+      "title": "Profit before tax without card fees",
+      "value": "-48%",
+      "comparison": "from $12.3B to about $6.3B",
+      "source": {
+        "figure": "Pre-tax income $12,251M − fees $5,907M = $6,344M (−48%)",
+        "ref": "Computed from Costco 10-K FY2026"
+      }
+    },
+    {
+      "id": "card13",
+      "type": "title",
+      "seconds": 7.28,
+      "narration": "Costco says it plainly in its annual report. The membership format is integral to its profitability.",
+      "kicker": "FROM THE 10-K",
+      "title": "“Integral to our business and profitability”",
+      "source": {
+        "figure": "\"The membership format is integral to our business and profitability.\"",
+        "ref": "Costco 10-K FY2026, Item 7"
+      }
+    },
+    {
+      "id": "recap",
+      "type": "bar",
+      "seconds": 11.62,
+      "narration": "Quick check on your hundred dollars. Most of it paid for the goods. A slice ran the company. A sliver was left over. And on top of all that, sits the card.",
+      "title": "So far",
+      "upTo": 3,
+      "transition": "fade"
+    },
+    {
+      "id": "ch5",
+      "type": "chapter",
+      "seconds": 3,
+      "narration": "",
+      "title": "Why people keep paying"
+    },
+    {
+      "id": "renew1",
+      "type": "number",
+      "seconds": 8.53,
+      "narration": "Here is the part other stores dream about. In the US and Canada, about nine out of ten members renew every single year.",
+      "title": "Members who renew (US & Canada)",
+      "value": "92.3%",
+      "comparison": "come back and pay again",
+      "source": {
+        "figure": "Renewal rate 92.3% U.S. & Canada; 89.8% worldwide",
+        "ref": "Costco 10-K FY2026, Item 1, Membership"
+      }
+    },
+    {
+      "id": "renew2",
+      "type": "title",
+      "seconds": 4.04,
+      "narration": "Even after the price went up, almost all of them came back.",
+      "title": "Price up. Still renewing."
+    },
+    {
+      "id": "renew3",
+      "type": "title",
+      "seconds": 8.12,
+      "narration": "They renew because the prices feel low. And the prices can stay low because the card pays a big part of the bills.",
+      "title": "A loop that feeds itself"
+    },
+    {
+      "id": "renew4",
+      "type": "three-store",
+      "seconds": 7.57,
+      "narration": "Low prices bring members. Members pay fees. Fees keep prices low. And around it goes.",
+      "title": "Low prices → members → fees"
+    },
+    {
+      "id": "ch5b",
+      "type": "chapter",
+      "seconds": 3,
+      "narration": "",
+      "title": "Around the world"
+    },
+    {
+      "id": "world1",
+      "type": "title",
+      "seconds": 9.61,
+      "narration": "This is not only an American habit. About three in ten Costco warehouses are outside the US, from Canada to Japan to Australia.",
+      "title": "3 in 10 warehouses abroad",
+      "source": {
+        "figure": "292 warehouses outside the U.S. (31% of locations)",
+        "ref": "Costco 10-K FY2026, Item 1A"
+      }
+    },
+    {
+      "id": "world2",
+      "type": "number",
+      "seconds": 4.12,
+      "narration": "And worldwide, almost nine in ten members still renew.",
+      "title": "Renewal rate, worldwide",
+      "value": "89.8%",
+      "comparison": "same habit, different countries",
+      "source": {
+        "figure": "Worldwide renewal rate 89.8%",
+        "ref": "Costco 10-K FY2026, Item 1, Membership"
+      }
+    },
+    {
+      "id": "seg0",
+      "type": "number",
+      "seconds": 6.08,
+      "narration": "The United States is still the giant. Nearly three of every four dollars come from the US.",
+      "title": "US share of Costco's revenue",
+      "value": "73%",
+      "comparison": "Canada 13%, other countries 14%",
+      "source": {
+        "figure": "Revenue: US $219,823M; Canada $40,561M; Other $42,770M of $303,154M (Note 11)",
+        "ref": "Computed from Costco 10-K FY2026"
+      }
+    },
+    {
+      "id": "seg1",
+      "type": "bars",
+      "seconds": 6.84,
+      "narration": "Now look at how much each region keeps as operating profit, for every hundred dollars that comes in.",
+      "title": "Operating profit per $100 of revenue",
+      "data": [
+        {
+          "label": "United States",
+          "value": 3.48
+        },
+        {
+          "label": "Canada",
+          "value": 5.19
+        },
+        {
+          "label": "Other countries",
+          "value": 4.51
+        }
+      ],
+      "unit": "$",
+      "source": {
+        "figure": "Operating income / total revenue by segment: US $7,647M / $219,823M; Canada $2,107M / $40,561M; Other $1,931M / $42,770M (Note 11)",
+        "ref": "Computed from Costco 10-K FY2026"
+      }
+    },
+    {
+      "id": "seg2",
+      "type": "number",
+      "seconds": 10.96,
+      "narration": "The surprise is Canada. It brings in less than one in seven of Costco's dollars. Yet it earns close to one in five of its operating profit.",
+      "title": "Canada's share of operating profit",
+      "value": "18%",
+      "comparison": "from about 13% of the revenue",
+      "source": {
+        "figure": "Canada: revenue $40,561M / $303,154M = 13.4%; operating income $2,107M / $11,685M = 18.0% (Note 11)",
+        "ref": "Computed from Costco 10-K FY2026"
+      }
+    },
+    {
+      "id": "seg3",
+      "type": "title",
+      "seconds": 6.03,
+      "narration": "And the machine keeps growing. Last year, Costco opened twenty-eight new warehouses.",
+      "title": "28 new warehouses in a year",
+      "source": {
+        "figure": "\"We opened 28 new warehouses, including three relocations, for a total of 25 net new warehouses\"",
+        "ref": "Costco 10-K FY2026, Item 7"
+      }
+    },
+    {
+      "id": "world3",
+      "type": "title",
+      "seconds": 8.27,
+      "narration": "The gas pumps do the same job as the hot dog. Cheap fuel gets you into the parking lot. The card gets you through the door.",
+      "title": "Gas, hot dogs, and the door"
+    },
+    {
+      "id": "ch6",
+      "type": "chapter",
+      "seconds": 3,
+      "narration": "",
+      "title": "Where the profit goes"
+    },
+    {
+      "id": "profit1",
+      "type": "number",
+      "seconds": 7.8,
+      "narration": "Put everything together, goods and cards, and Costco made about nine billion dollars in profit last year.",
+      "title": "Net income, one year",
+      "value": "$9.2B",
+      "comparison": "about $3 of every $100 that came in",
+      "source": {
+        "figure": "Net income $9,226M; total revenue $303,154M",
+        "ref": "Costco 10-K FY2026, Income statement"
+      }
+    },
+    {
+      "id": "profit2",
+      "type": "number",
+      "seconds": 6.97,
+      "narration": "The government took its share first. About a quarter of the pre-tax profit went to taxes.",
+      "title": "Effective tax rate",
+      "value": "24.7%",
+      "comparison": "about $3 billion",
+      "source": {
+        "figure": "Provision for income taxes $3,025M; effective rate 24.7%",
+        "ref": "Costco 10-K FY2026, Income statement; Item 7"
+      }
+    },
+    {
+      "id": "profit3",
+      "type": "title",
+      "seconds": 7.67,
+      "narration": "Of what was left, about a quarter was set aside for shareholders as dividends. Most of the rest stays in the business.",
+      "title": "Dividends, then the business",
+      "source": {
+        "figure": "Cash dividends declared $2,458M; share repurchases $847M",
+        "ref": "Costco 10-K FY2026, Consolidated Statements of Equity"
+      }
+    },
+    {
+      "id": "profit4",
+      "type": "number",
+      "seconds": 6.91,
+      "narration": "Here is a strange way to see it. Costco earns about one hundred and ten dollars of profit for every paying member.",
+      "title": "Profit per paid member",
+      "value": "~$110",
+      "comparison": "per year",
+      "source": {
+        "figure": "$9,226M net income / 84.1M paid members",
+        "ref": "Computed from Costco 10-K FY2026"
+      }
+    },
+    {
+      "id": "profit5",
+      "type": "title",
+      "seconds": 8.22,
+      "narration": "So your yearly fee covers a big chunk of the profit Costco makes on you. The shopping mostly covers the costs.",
+      "title": "The fee pays. The shopping covers."
+    },
+    {
+      "id": "ch7",
+      "type": "chapter",
+      "seconds": 3,
+      "narration": "",
+      "title": "The answer"
+    },
+    {
+      "id": "ans1",
+      "type": "three-hotdog",
+      "seconds": 10.39,
+      "narration": "Which brings us back to the hot dog. Costco does not need to make money on it. It needs you to walk in, and to feel that the card was worth it.",
+      "title": "The hot dog's real job"
+    },
+    {
+      "id": "ans2",
+      "type": "number",
+      "seconds": 5.11,
+      "narration": "Costco said it sold nearly two hundred million of these combos in a single year.",
+      "title": "Hot dog combos sold (FY2023)",
+      "value": "~200M",
+      "comparison": "one price tag everyone remembers",
+      "source": {
+        "figure": "\"Nearly 200 million\" combos in fiscal 2023, per Costco",
+        "ref": "NPR, June 3, 2024"
+      }
+    },
+    {
+      "id": "ans2b",
+      "type": "number",
+      "seconds": 10.13,
+      "narration": "Do the math. Each combo costs a dollar fifty. Multiply that by all those combos, and you get roughly three hundred million dollars.",
+      "title": "Hot dog combo sales, roughly",
+      "value": "~$300M",
+      "comparison": "200 million × $1.50",
+      "source": {
+        "figure": "~200M combos × $1.50 ≈ $300M (rough; FY2023)",
+        "ref": "NPR, June 2024; computed"
+      }
+    },
+    {
+      "id": "ans2c",
+      "type": "title",
+      "seconds": 10.68,
+      "narration": "Sounds big. But it is only about one dollar out of every eight hundred Costco sold that year. Even if every combo lost a little money, you would barely see it.",
+      "title": "$1 of every $800 (FY2023)",
+      "source": {
+        "figure": "$300M / FY2023 net sales $237,710M ≈ 0.13%",
+        "ref": "Costco 10-K FY2024, Item 7; computed"
+      }
+    },
+    {
+      "id": "ans3",
+      "type": "title",
+      "seconds": 9.53,
+      "narration": "When people worried the price might rise, Costco's finance chief answered on an earnings call. The dollar fifty hot dog price is safe.",
+      "kicker": "ON THE RECORD",
+      "title": "“The $1.50 hot dog price is safe”",
+      "source": {
+        "figure": "CFO Gary Millerchip, first earnings call, May 2024",
+        "ref": "NPR, June 3, 2024"
+      }
+    },
+    {
+      "id": "ans4",
+      "type": "title",
+      "seconds": 7.7,
+      "narration": "A hot dog that never changes price is a promise you can taste. It tells you the whole store plays by the same rule.",
+      "title": "A promise you can taste"
+    },
+    {
+      "id": "ans5",
+      "type": "title",
+      "seconds": 9.53,
+      "narration": "So the puzzle was never really about hot dogs. Costco sells you the goods at a razor-thin margin. And it sells you the door.",
+      "title": "It sells you the door"
+    },
+    {
+      "id": "summary",
+      "type": "summary",
+      "seconds": 12.22,
+      "narration": "Here is where your hundred dollars went. About eighty-nine for the goods. About nine to run the company. About two left over. And the card in your pocket brought in about as much again."
+    },
+    {
+      "id": "next",
+      "type": "teaser",
+      "seconds": 7.52,
+      "narration": "Next time: a fifteen dollar movie ticket. You will not believe how little of it the cinema keeps.",
+      "title": "Next: where your $15 movie ticket goes"
+    }
+  ],
+  "audio": "episodes/costco-hot-dog/narration.mp3",
+  "captions": [
+    {
+      "start": 5.6,
+      "end": 6.48,
+      "text": "A hot dog."
+    },
+    {
+      "start": 6.7,
+      "end": 7.44,
+      "text": "A soda."
+    },
+    {
+      "start": 7.72,
+      "end": 8.76,
+      "text": "One dollar and fifty"
+    },
+    {
+      "start": 8.72,
+      "end": 9.55,
+      "text": "cents."
+    },
+    {
+      "start": 9.83,
+      "end": 10.69,
+      "text": "That was the price"
+    },
+    {
+      "start": 10.62,
+      "end": 11.86,
+      "text": "in 1985."
+    },
+    {
+      "start": 11.78,
+      "end": 12.49,
+      "text": "It is still the"
+    },
+    {
+      "start": 12.42,
+      "end": 13.42,
+      "text": "price today."
+    },
+    {
+      "start": 13.7,
+      "end": 14.62,
+      "text": "Rent went up."
+    },
+    {
+      "start": 14.67,
+      "end": 15.67,
+      "text": "Wages went up."
+    },
+    {
+      "start": 15.6,
+      "end": 16.52,
+      "text": "Hot dogs went up"
+    },
+    {
+      "start": 16.47,
+      "end": 17.34,
+      "text": "everywhere else."
+    },
+    {
+      "start": 17.84,
+      "end": 18.9,
+      "text": "So how does Costco"
+    },
+    {
+      "start": 18.87,
+      "end": 19.98,
+      "text": "keep doing this?"
+    },
+    {
+      "start": 20.27,
+      "end": 21.14,
+      "text": "To find out,"
+    },
+    {
+      "start": 21.14,
+      "end": 21.78,
+      "text": "we are going to"
+    },
+    {
+      "start": 21.73,
+      "end": 23.22,
+      "text": "follow one hundred dollars"
+    },
+    {
+      "start": 23.27,
+      "end": 24.38,
+      "text": "through Costco."
+    },
+    {
+      "start": 24.79,
+      "end": 25.94,
+      "text": "Every cent of it."
+    },
+    {
+      "start": 28.83,
+      "end": 30.41,
+      "text": "Picture a normal Saturday."
+    },
+    {
+      "start": 30.63,
+      "end": 31.34,
+      "text": "You park,"
+    },
+    {
+      "start": 31.52,
+      "end": 32.64,
+      "text": "you grab a cart,"
+    },
+    {
+      "start": 32.78,
+      "end": 33.66,
+      "text": "and you walk into"
+    },
+    {
+      "start": 33.64,
+      "end": 34.67,
+      "text": "a building the size"
+    },
+    {
+      "start": 34.6,
+      "end": 35.32,
+      "text": "of two and a"
+    },
+    {
+      "start": 35.28,
+      "end": 36.78,
+      "text": "half football fields."
+    },
+    {
+      "start": 37.07,
+      "end": 37.91,
+      "text": "Inside,"
+    },
+    {
+      "start": 37.98,
+      "end": 39.3,
+      "text": "there are fewer choices"
+    },
+    {
+      "start": 39.25,
+      "end": 40.31,
+      "text": "than you might think."
+    },
+    {
+      "start": 41.33,
+      "end": 43.32,
+      "text": "Under four thousand different"
+    },
+    {
+      "start": 43.25,
+      "end": 44.92,
+      "text": "products per warehouse."
+    },
+    {
+      "start": 45.2,
+      "end": 46.77,
+      "text": "Fewer products means huge"
+    },
+    {
+      "start": 46.72,
+      "end": 47.95,
+      "text": "orders of each one."
+    },
+    {
+      "start": 48.29,
+      "end": 49.85,
+      "text": "Huge orders mean suppliers"
+    },
+    {
+      "start": 49.83,
+      "end": 50.94,
+      "text": "fight for the deal."
+    },
+    {
+      "start": 51.28,
+      "end": 52.55,
+      "text": "Keep that in mind."
+    },
+    {
+      "start": 52.83,
+      "end": 53.7,
+      "text": "Last year,"
+    },
+    {
+      "start": 53.98,
+      "end": 55.53,
+      "text": "shoppers spent almost three"
+    },
+    {
+      "start": 55.49,
+      "end": 56.89,
+      "text": "hundred billion dollars on"
+    },
+    {
+      "start": 56.87,
+      "end": 58.13,
+      "text": "goods at Costco."
+    },
+    {
+      "start": 58.43,
+      "end": 59.38,
+      "text": "One in every nine"
+    },
+    {
+      "start": 59.32,
+      "end": 60.25,
+      "text": "of those dollars was"
+    },
+    {
+      "start": 60.22,
+      "end": 61.03,
+      "text": "gasoline."
+    },
+    {
+      "start": 60.96,
+      "end": 61.6,
+      "text": "Yes,"
+    },
+    {
+      "start": 61.74,
+      "end": 63.13,
+      "text": "Costco is also a"
+    },
+    {
+      "start": 63.09,
+      "end": 63.99,
+      "text": "gas station."
+    },
+    {
+      "start": 64.22,
+      "end": 65.6,
+      "text": "Almost eight hundred of"
+    },
+    {
+      "start": 65.56,
+      "end": 66.1,
+      "text": "them."
+    },
+    {
+      "start": 66.37,
+      "end": 66.72,
+      "text": "Now,"
+    },
+    {
+      "start": 66.65,
+      "end": 67.55,
+      "text": "one thing is missing"
+    },
+    {
+      "start": 67.5,
+      "end": 68.72,
+      "text": "from that huge number."
+    },
+    {
+      "start": 68.94,
+      "end": 70.01,
+      "text": "The membership card in"
+    },
+    {
+      "start": 69.95,
+      "end": 70.69,
+      "text": "your wallet."
+    },
+    {
+      "start": 71.03,
+      "end": 71.84,
+      "text": "Remember it."
+    },
+    {
+      "start": 72.07,
+      "end": 73.2,
+      "text": "It comes back."
+    },
+    {
+      "start": 73.5,
+      "end": 73.9,
+      "text": "So,"
+    },
+    {
+      "start": 73.84,
+      "end": 74.86,
+      "text": "your hundred dollars hits"
+    },
+    {
+      "start": 74.8,
+      "end": 75.53,
+      "text": "the register."
+    },
+    {
+      "start": 75.81,
+      "end": 76.49,
+      "text": "Where does it go"
+    },
+    {
+      "start": 76.46,
+      "end": 77.13,
+      "text": "first?"
+    },
+    {
+      "start": 77.43,
+      "end": 78.43,
+      "text": "Almost all of it"
+    },
+    {
+      "start": 78.37,
+      "end": 79.45,
+      "text": "leaves right away."
+    },
+    {
+      "start": 80.16,
+      "end": 82.25,
+      "text": "About eighty-nine dollars pays"
+    },
+    {
+      "start": 82.19,
+      "end": 83.58,
+      "text": "for the goods themselves,"
+    },
+    {
+      "start": 83.69,
+      "end": 84.57,
+      "text": "and for getting them"
+    },
+    {
+      "start": 84.53,
+      "end": 85.43,
+      "text": "to the shelf."
+    },
+    {
+      "start": 85.73,
+      "end": 86.79,
+      "text": "Think about that."
+    },
+    {
+      "start": 87.13,
+      "end": 88.0,
+      "text": "After paying for the"
+    },
+    {
+      "start": 87.96,
+      "end": 88.46,
+      "text": "goods,"
+    },
+    {
+      "start": 88.43,
+      "end": 90.08,
+      "text": "Costco keeps only about"
+    },
+    {
+      "start": 90.1,
+      "end": 91.53,
+      "text": "eleven dollars of your"
+    },
+    {
+      "start": 91.5,
+      "end": 92.2,
+      "text": "hundred."
+    },
+    {
+      "start": 92.47,
+      "end": 93.91,
+      "text": "Costco says its whole"
+    },
+    {
+      "start": 93.85,
+      "end": 95.39,
+      "text": "strategy is prices that"
+    },
+    {
+      "start": 95.31,
+      "end": 97.0,
+      "text": "are consistently lower than"
+    },
+    {
+      "start": 96.99,
+      "end": 97.85,
+      "text": "elsewhere."
+    },
+    {
+      "start": 98.35,
+      "end": 99.92,
+      "text": "Eleven dollars is what"
+    },
+    {
+      "start": 99.85,
+      "end": 100.88,
+      "text": "that looks like."
+    },
+    {
+      "start": 103.77,
+      "end": 104.84,
+      "text": "Let's open the cart."
+    },
+    {
+      "start": 105.69,
+      "end": 107.08,
+      "text": "Picture your hundred dollars"
+    },
+    {
+      "start": 107.1,
+      "end": 108.68,
+      "text": "as one hundred little"
+    },
+    {
+      "start": 108.62,
+      "end": 109.53,
+      "text": "squares."
+    },
+    {
+      "start": 109.8,
+      "end": 110.84,
+      "text": "The biggest pile is"
+    },
+    {
+      "start": 110.81,
+      "end": 112.37,
+      "text": "packaged food and household"
+    },
+    {
+      "start": 112.33,
+      "end": 113.06,
+      "text": "basics."
+    },
+    {
+      "start": 113.4,
+      "end": 114.18,
+      "text": "Snacks,"
+    },
+    {
+      "start": 114.16,
+      "end": 114.8,
+      "text": "drinks,"
+    },
+    {
+      "start": 114.76,
+      "end": 115.84,
+      "text": "paper towels."
+    },
+    {
+      "start": 116.25,
+      "end": 117.98,
+      "text": "About thirty-nine dollars."
+    },
+    {
+      "start": 118.27,
+      "end": 119.77,
+      "text": "Next come the TVs,"
+    },
+    {
+      "start": 119.71,
+      "end": 120.42,
+      "text": "the tires,"
+    },
+    {
+      "start": 120.38,
+      "end": 121.43,
+      "text": "the clothes and the"
+    },
+    {
+      "start": 121.37,
+      "end": 122.05,
+      "text": "furniture."
+    },
+    {
+      "start": 122.27,
+      "end": 123.94,
+      "text": "About twenty-six dollars."
+    },
+    {
+      "start": 124.23,
+      "end": 125.11,
+      "text": "Fresh food,"
+    },
+    {
+      "start": 125.19,
+      "end": 125.89,
+      "text": "the meat,"
+    },
+    {
+      "start": 125.91,
+      "end": 126.75,
+      "text": "the fruit and the"
+    },
+    {
+      "start": 126.68,
+      "end": 127.44,
+      "text": "bakery,"
+    },
+    {
+      "start": 127.62,
+      "end": 129.12,
+      "text": "takes about fourteen."
+    },
+    {
+      "start": 129.4,
+      "end": 130.19,
+      "text": "And then there is"
+    },
+    {
+      "start": 130.14,
+      "end": 131.49,
+      "text": "the surprising pile."
+    },
+    {
+      "start": 132.2,
+      "end": 133.83,
+      "text": "About twenty-one dollars goes"
+    },
+    {
+      "start": 133.79,
+      "end": 134.96,
+      "text": "to things outside the"
+    },
+    {
+      "start": 134.93,
+      "end": 135.72,
+      "text": "aisles."
+    },
+    {
+      "start": 136.03,
+      "end": 137.07,
+      "text": "Gas pumps."
+    },
+    {
+      "start": 137.36,
+      "end": 138.41,
+      "text": "The pharmacy."
+    },
+    {
+      "start": 138.69,
+      "end": 140.68,
+      "text": "Glasses and hearing aids."
+    },
+    {
+      "start": 141.03,
+      "end": 141.98,
+      "text": "Tire fitting."
+    },
+    {
+      "start": 142.33,
+      "end": 144.13,
+      "text": "Online orders and travel."
+    },
+    {
+      "start": 144.73,
+      "end": 146.05,
+      "text": "And the food court,"
+    },
+    {
+      "start": 146.08,
+      "end": 147.09,
+      "text": "where our hot dog"
+    },
+    {
+      "start": 147.06,
+      "end": 147.79,
+      "text": "lives."
+    },
+    {
+      "start": 148.1,
+      "end": 149.05,
+      "text": "The biggest piece of"
+    },
+    {
+      "start": 148.98,
+      "end": 150.51,
+      "text": "that pile is fuel."
+    },
+    {
+      "start": 151.11,
+      "end": 152.9,
+      "text": "Gasoline alone is about"
+    },
+    {
+      "start": 152.86,
+      "end": 154.05,
+      "text": "eleven dollars of your"
+    },
+    {
+      "start": 154.02,
+      "end": 154.62,
+      "text": "hundred."
+    },
+    {
+      "start": 155.03,
+      "end": 155.91,
+      "text": "That is more than"
+    },
+    {
+      "start": 155.94,
+      "end": 157.38,
+      "text": "half of everything outside"
+    },
+    {
+      "start": 157.31,
+      "end": 158.23,
+      "text": "the aisles."
+    },
+    {
+      "start": 158.5,
+      "end": 159.97,
+      "text": "That outside pile is"
+    },
+    {
+      "start": 159.95,
+      "end": 161.57,
+      "text": "also growing fastest."
+    },
+    {
+      "start": 161.98,
+      "end": 163.13,
+      "text": "It grew about twenty"
+    },
+    {
+      "start": 163.1,
+      "end": 164.43,
+      "text": "percent in one year."
+    },
+    {
+      "start": 164.65,
+      "end": 165.84,
+      "text": "The aisles grew about"
+    },
+    {
+      "start": 165.86,
+      "end": 166.54,
+      "text": "eight."
+    },
+    {
+      "start": 166.83,
+      "end": 167.48,
+      "text": "And a lot of"
+    },
+    {
+      "start": 167.43,
+      "end": 168.12,
+      "text": "what is in that"
+    },
+    {
+      "start": 168.09,
+      "end": 169.71,
+      "text": "cart carries Costco's own"
+    },
+    {
+      "start": 169.69,
+      "end": 170.24,
+      "text": "label,"
+    },
+    {
+      "start": 170.26,
+      "end": 171.88,
+      "text": "Kirkland Signature."
+    },
+    {
+      "start": 172.59,
+      "end": 174.19,
+      "text": "Costco says that brand"
+    },
+    {
+      "start": 174.17,
+      "end": 175.36,
+      "text": "is a growing part"
+    },
+    {
+      "start": 175.31,
+      "end": 176.41,
+      "text": "of its sales."
+    },
+    {
+      "start": 179.3,
+      "end": 180.54,
+      "text": "Now take those eleven"
+    },
+    {
+      "start": 180.5,
+      "end": 181.18,
+      "text": "dollars."
+    },
+    {
+      "start": 181.46,
+      "end": 182.69,
+      "text": "Someone has to unload"
+    },
+    {
+      "start": 182.62,
+      "end": 183.39,
+      "text": "the trucks,"
+    },
+    {
+      "start": 183.42,
+      "end": 184.51,
+      "text": "stack the pallets,"
+    },
+    {
+      "start": 184.46,
+      "end": 185.72,
+      "text": "and scan your giant"
+    },
+    {
+      "start": 185.67,
+      "end": 187.25,
+      "text": "pack of paper towels."
+    },
+    {
+      "start": 187.53,
+      "end": 188.91,
+      "text": "Costco has about three"
+    },
+    {
+      "start": 188.87,
+      "end": 190.41,
+      "text": "hundred and fifty-five thousand"
+    },
+    {
+      "start": 190.35,
+      "end": 191.35,
+      "text": "employees."
+    },
+    {
+      "start": 191.63,
+      "end": 192.35,
+      "text": "And this is not"
+    },
+    {
+      "start": 192.3,
+      "end": 193.23,
+      "text": "minimum wage."
+    },
+    {
+      "start": 193.64,
+      "end": 195.0,
+      "text": "The average hourly worker"
+    },
+    {
+      "start": 194.94,
+      "end": 195.81,
+      "text": "in the US makes"
+    },
+    {
+      "start": 195.74,
+      "end": 197.18,
+      "text": "about thirty-three dollars an"
+    },
+    {
+      "start": 197.13,
+      "end": 197.77,
+      "text": "hour."
+    },
+    {
+      "start": 198.07,
+      "end": 199.47,
+      "text": "Costco also aims to"
+    },
+    {
+      "start": 199.44,
+      "end": 200.57,
+      "text": "keep at least half"
+    },
+    {
+      "start": 200.53,
+      "end": 201.44,
+      "text": "of its staff full"
+    },
+    {
+      "start": 201.4,
+      "end": 201.94,
+      "text": "time."
+    },
+    {
+      "start": 202.12,
+      "end": 203.05,
+      "text": "In retail,"
+    },
+    {
+      "start": 203.16,
+      "end": 204.53,
+      "text": "that is unusual."
+    },
+    {
+      "start": 204.8,
+      "end": 205.91,
+      "text": "In its own annual"
+    },
+    {
+      "start": 205.89,
+      "end": 206.59,
+      "text": "report,"
+    },
+    {
+      "start": 206.74,
+      "end": 208.05,
+      "text": "Costco says pay and"
+    },
+    {
+      "start": 208.0,
+      "end": 209.27,
+      "text": "benefits are its biggest"
+    },
+    {
+      "start": 209.21,
+      "end": 210.83,
+      "text": "cost after the products"
+    },
+    {
+      "start": 210.77,
+      "end": 211.82,
+      "text": "themselves."
+    },
+    {
+      "start": 212.1,
+      "end": 213.27,
+      "text": "Most of the wages,"
+    },
+    {
+      "start": 213.38,
+      "end": 214.35,
+      "text": "the buildings,"
+    },
+    {
+      "start": 214.69,
+      "end": 215.82,
+      "text": "the electricity,"
+    },
+    {
+      "start": 216.05,
+      "end": 217.41,
+      "text": "the card processing,"
+    },
+    {
+      "start": 217.75,
+      "end": 219.14,
+      "text": "the whole machine."
+    },
+    {
+      "start": 219.85,
+      "end": 221.22,
+      "text": "About nine dollars of"
+    },
+    {
+      "start": 221.18,
+      "end": 222.09,
+      "text": "your hundred."
+    },
+    {
+      "start": 222.37,
+      "end": 223.64,
+      "text": "Those nine dollars keep"
+    },
+    {
+      "start": 223.59,
+      "end": 224.73,
+      "text": "almost nine hundred and"
+    },
+    {
+      "start": 224.7,
+      "end": 226.29,
+      "text": "forty warehouses running around"
+    },
+    {
+      "start": 226.22,
+      "end": 227.06,
+      "text": "the world."
+    },
+    {
+      "start": 229.93,
+      "end": 230.81,
+      "text": "So what is left"
+    },
+    {
+      "start": 230.76,
+      "end": 231.87,
+      "text": "of your hundred dollars"
+    },
+    {
+      "start": 231.81,
+      "end": 232.99,
+      "text": "after the suppliers and"
+    },
+    {
+      "start": 232.93,
+      "end": 233.66,
+      "text": "the people?"
+    },
+    {
+      "start": 234.86,
+      "end": 235.79,
+      "text": "Here it is."
+    },
+    {
+      "start": 236.07,
+      "end": 237.11,
+      "text": "About two dollars."
+    },
+    {
+      "start": 237.03,
+      "end": 237.79,
+      "text": "That is it."
+    },
+    {
+      "start": 238.1,
+      "end": 238.97,
+      "text": "Two dollars from a"
+    },
+    {
+      "start": 238.92,
+      "end": 239.38,
+      "text": "hundred."
+    },
+    {
+      "start": 239.61,
+      "end": 240.39,
+      "text": "That is less than"
+    },
+    {
+      "start": 240.33,
+      "end": 241.18,
+      "text": "the coffee you might"
+    },
+    {
+      "start": 241.12,
+      "end": 241.76,
+      "text": "buy on the way"
+    },
+    {
+      "start": 241.72,
+      "end": 242.38,
+      "text": "home."
+    },
+    {
+      "start": 242.67,
+      "end": 243.32,
+      "text": "And this is a"
+    },
+    {
+      "start": 243.26,
+      "end": 244.11,
+      "text": "store that is growing"
+    },
+    {
+      "start": 244.07,
+      "end": 244.73,
+      "text": "fast."
+    },
+    {
+      "start": 244.95,
+      "end": 246.89,
+      "text": "Same-store sales rose eight"
+    },
+    {
+      "start": 246.85,
+      "end": 248.25,
+      "text": "percent last year."
+    },
+    {
+      "start": 248.53,
+      "end": 249.89,
+      "text": "Online orders are growing"
+    },
+    {
+      "start": 249.85,
+      "end": 250.82,
+      "text": "even faster."
+    },
+    {
+      "start": 251.04,
+      "end": 252.51,
+      "text": "Digital sales jumped by"
+    },
+    {
+      "start": 252.48,
+      "end": 253.38,
+      "text": "about a fifth in"
+    },
+    {
+      "start": 253.36,
+      "end": 254.25,
+      "text": "one year."
+    },
+    {
+      "start": 254.57,
+      "end": 255.58,
+      "text": "But busy does not"
+    },
+    {
+      "start": 255.54,
+      "end": 256.44,
+      "text": "mean rich."
+    },
+    {
+      "start": 256.67,
+      "end": 258.22,
+      "text": "On every hundred dollars"
+    },
+    {
+      "start": 258.17,
+      "end": 258.78,
+      "text": "of goods,"
+    },
+    {
+      "start": 258.71,
+      "end": 260.23,
+      "text": "the margin stays razor"
+    },
+    {
+      "start": 260.21,
+      "end": 260.94,
+      "text": "thin."
+    },
+    {
+      "start": 263.83,
+      "end": 264.69,
+      "text": "There is one more"
+    },
+    {
+      "start": 264.63,
+      "end": 265.18,
+      "text": "trick,"
+    },
+    {
+      "start": 265.19,
+      "end": 266.17,
+      "text": "hidden in the balance"
+    },
+    {
+      "start": 266.1,
+      "end": 266.62,
+      "text": "sheet."
+    },
+    {
+      "start": 267.21,
+      "end": 268.8,
+      "text": "Think about everything sitting"
+    },
+    {
+      "start": 268.76,
+      "end": 270.44,
+      "text": "on Costco's shelves right"
+    },
+    {
+      "start": 270.39,
+      "end": 270.99,
+      "text": "now."
+    },
+    {
+      "start": 271.3,
+      "end": 271.93,
+      "text": "At the end of"
+    },
+    {
+      "start": 271.88,
+      "end": 272.57,
+      "text": "the year,"
+    },
+    {
+      "start": 272.72,
+      "end": 273.99,
+      "text": "all those goods were"
+    },
+    {
+      "start": 273.92,
+      "end": 275.94,
+      "text": "worth about nineteen billion"
+    },
+    {
+      "start": 276.17,
+      "end": 277.16,
+      "text": "dollars."
+    },
+    {
+      "start": 277.43,
+      "end": 278.46,
+      "text": "On the same day,"
+    },
+    {
+      "start": 278.42,
+      "end": 280.02,
+      "text": "Costco's unpaid bills were"
+    },
+    {
+      "start": 279.98,
+      "end": 280.91,
+      "text": "even bigger."
+    },
+    {
+      "start": 281.09,
+      "end": 283.48,
+      "text": "About twenty-three billion dollars."
+    },
+    {
+      "start": 283.77,
+      "end": 284.74,
+      "text": "Put them side by"
+    },
+    {
+      "start": 284.72,
+      "end": 285.27,
+      "text": "side."
+    },
+    {
+      "start": 286.29,
+      "end": 287.31,
+      "text": "The bills are bigger"
+    },
+    {
+      "start": 287.25,
+      "end": 288.74,
+      "text": "than the whole stockroom."
+    },
+    {
+      "start": 289.03,
+      "end": 290.48,
+      "text": "Costco explains it in"
+    },
+    {
+      "start": 290.44,
+      "end": 291.54,
+      "text": "its own words."
+    },
+    {
+      "start": 291.95,
+      "end": 292.88,
+      "text": "It often sells the"
+    },
+    {
+      "start": 292.84,
+      "end": 294.15,
+      "text": "goods before it even"
+    },
+    {
+      "start": 294.1,
+      "end": 294.83,
+      "text": "has to pay for"
+    },
+    {
+      "start": 294.78,
+      "end": 295.31,
+      "text": "them."
+    },
+    {
+      "start": 295.6,
+      "end": 296.32,
+      "text": "On average,"
+    },
+    {
+      "start": 296.24,
+      "end": 296.95,
+      "text": "the goods sit on"
+    },
+    {
+      "start": 296.89,
+      "end": 298.13,
+      "text": "the shelves for only"
+    },
+    {
+      "start": 298.09,
+      "end": 299.46,
+      "text": "about four weeks."
+    },
+    {
+      "start": 299.73,
+      "end": 301.02,
+      "text": "So shoppers often pay"
+    },
+    {
+      "start": 301.01,
+      "end": 301.46,
+      "text": "first,"
+    },
+    {
+      "start": 301.38,
+      "end": 302.55,
+      "text": "and suppliers get paid"
+    },
+    {
+      "start": 302.53,
+      "end": 303.06,
+      "text": "later."
+    },
+    {
+      "start": 303.47,
+      "end": 304.72,
+      "text": "A thin margin feels"
+    },
+    {
+      "start": 304.67,
+      "end": 305.6,
+      "text": "a lot less thin"
+    },
+    {
+      "start": 305.56,
+      "end": 306.47,
+      "text": "when the cash shows"
+    },
+    {
+      "start": 306.43,
+      "end": 307.22,
+      "text": "up early."
+    },
+    {
+      "start": 307.5,
+      "end": 308.94,
+      "text": "And Costco's cash earns"
+    },
+    {
+      "start": 308.87,
+      "end": 309.79,
+      "text": "something too."
+    },
+    {
+      "start": 310.39,
+      "end": 311.9,
+      "text": "Its interest and other"
+    },
+    {
+      "start": 311.88,
+      "end": 313.2,
+      "text": "income was about five"
+    },
+    {
+      "start": 313.13,
+      "end": 314.61,
+      "text": "times its interest bill."
+    },
+    {
+      "start": 314.9,
+      "end": 315.72,
+      "text": "Out of those two"
+    },
+    {
+      "start": 315.68,
+      "end": 316.28,
+      "text": "dollars,"
+    },
+    {
+      "start": 316.35,
+      "end": 317.89,
+      "text": "Costco still has to"
+    },
+    {
+      "start": 317.85,
+      "end": 318.79,
+      "text": "pay tax."
+    },
+    {
+      "start": 318.86,
+      "end": 319.6,
+      "text": "So how does a"
+    },
+    {
+      "start": 319.57,
+      "end": 321.01,
+      "text": "company on a slice"
+    },
+    {
+      "start": 321.09,
+      "end": 322.25,
+      "text": "this thin end up"
+    },
+    {
+      "start": 322.2,
+      "end": 323.83,
+      "text": "with nine billion dollars"
+    },
+    {
+      "start": 323.78,
+      "end": 324.71,
+      "text": "of profit?"
+    },
+    {
+      "start": 327.6,
+      "end": 329.11,
+      "text": "Remember the membership card?"
+    },
+    {
+      "start": 329.18,
+      "end": 329.88,
+      "text": "The one that was"
+    },
+    {
+      "start": 329.86,
+      "end": 331.04,
+      "text": "not in your cart?"
+    },
+    {
+      "start": 331.33,
+      "end": 332.3,
+      "text": "In the US,"
+    },
+    {
+      "start": 332.26,
+      "end": 333.72,
+      "text": "a basic membership costs"
+    },
+    {
+      "start": 333.67,
+      "end": 335.52,
+      "text": "sixty-five dollars a year."
+    },
+    {
+      "start": 335.8,
+      "end": 336.53,
+      "text": "It used to be"
+    },
+    {
+      "start": 336.47,
+      "end": 337.15,
+      "text": "sixty."
+    },
+    {
+      "start": 337.5,
+      "end": 338.92,
+      "text": "Then Costco raised it."
+    },
+    {
+      "start": 338.89,
+      "end": 340.1,
+      "text": "The first raise in"
+    },
+    {
+      "start": 340.12,
+      "end": 341.19,
+      "text": "seven years."
+    },
+    {
+      "start": 341.47,
+      "end": 343.31,
+      "text": "And around eighty-four million"
+    },
+    {
+      "start": 343.29,
+      "end": 345.0,
+      "text": "households and businesses pay"
+    },
+    {
+      "start": 344.98,
+      "end": 346.07,
+      "text": "for one."
+    },
+    {
+      "start": 346.37,
+      "end": 347.3,
+      "text": "Half of them pay"
+    },
+    {
+      "start": 347.3,
+      "end": 348.7,
+      "text": "extra for an Executive"
+    },
+    {
+      "start": 348.63,
+      "end": 349.18,
+      "text": "card."
+    },
+    {
+      "start": 349.47,
+      "end": 350.52,
+      "text": "They get two percent"
+    },
+    {
+      "start": 350.49,
+      "end": 350.98,
+      "text": "back,"
+    },
+    {
+      "start": 350.96,
+      "end": 351.71,
+      "text": "and they tend to"
+    },
+    {
+      "start": 351.65,
+      "end": 353.15,
+      "text": "be the biggest spenders."
+    },
+    {
+      "start": 353.43,
+      "end": 354.3,
+      "text": "How much more?"
+    },
+    {
+      "start": 354.64,
+      "end": 355.99,
+      "text": "Executive members make up"
+    },
+    {
+      "start": 355.94,
+      "end": 357.14,
+      "text": "about three quarters of"
+    },
+    {
+      "start": 357.1,
+      "end": 358.6,
+      "text": "all Costco sales."
+    },
+    {
+      "start": 358.87,
+      "end": 360.19,
+      "text": "The fee money climbs"
+    },
+    {
+      "start": 360.14,
+      "end": 361.75,
+      "text": "year after year."
+    },
+    {
+      "start": 361.83,
+      "end": 362.64,
+      "text": "Altogether,"
+    },
+    {
+      "start": 362.74,
+      "end": 363.74,
+      "text": "it grew by about"
+    },
+    {
+      "start": 363.72,
+      "end": 364.91,
+      "text": "forty percent."
+    },
+    {
+      "start": 365.2,
+      "end": 365.82,
+      "text": "Last year,"
+    },
+    {
+      "start": 365.75,
+      "end": 366.63,
+      "text": "those fees came to"
+    },
+    {
+      "start": 366.62,
+      "end": 368.32,
+      "text": "almost six billion dollars."
+    },
+    {
+      "start": 368.6,
+      "end": 369.64,
+      "text": "Now put two numbers"
+    },
+    {
+      "start": 369.58,
+      "end": 370.58,
+      "text": "side by side."
+    },
+    {
+      "start": 370.81,
+      "end": 372.0,
+      "text": "Everything left over from"
+    },
+    {
+      "start": 371.96,
+      "end": 373.41,
+      "text": "selling every product in"
+    },
+    {
+      "start": 373.47,
+      "end": 374.58,
+      "text": "every warehouse."
+    },
+    {
+      "start": 374.8,
+      "end": 376.36,
+      "text": "And the membership fees."
+    },
+    {
+      "start": 376.67,
+      "end": 377.73,
+      "text": "The card brings in"
+    },
+    {
+      "start": 377.7,
+      "end": 378.82,
+      "text": "slightly more than the"
+    },
+    {
+      "start": 378.78,
+      "end": 380.12,
+      "text": "entire store does,"
+    },
+    {
+      "start": 380.4,
+      "end": 381.28,
+      "text": "once the goods and"
+    },
+    {
+      "start": 381.23,
+      "end": 382.15,
+      "text": "the staff are paid"
+    },
+    {
+      "start": 382.11,
+      "end": 382.76,
+      "text": "for."
+    },
+    {
+      "start": 383.03,
+      "end": 383.9,
+      "text": "And the card does"
+    },
+    {
+      "start": 383.85,
+      "end": 384.55,
+      "text": "not come with a"
+    },
+    {
+      "start": 384.52,
+      "end": 385.62,
+      "text": "cost of goods."
+    },
+    {
+      "start": 385.9,
+      "end": 386.83,
+      "text": "No pallets,"
+    },
+    {
+      "start": 386.93,
+      "end": 387.86,
+      "text": "no shelves,"
+    },
+    {
+      "start": 387.97,
+      "end": 388.95,
+      "text": "no hot dogs to"
+    },
+    {
+      "start": 388.91,
+      "end": 389.91,
+      "text": "buy first."
+    },
+    {
+      "start": 390.2,
+      "end": 391.28,
+      "text": "Compare the fees with"
+    },
+    {
+      "start": 391.22,
+      "end": 393.06,
+      "text": "Costco's final profit after"
+    },
+    {
+      "start": 393.03,
+      "end": 393.69,
+      "text": "tax."
+    },
+    {
+      "start": 393.91,
+      "end": 395.22,
+      "text": "They equal almost two"
+    },
+    {
+      "start": 395.22,
+      "end": 396.15,
+      "text": "thirds of it."
+    },
+    {
+      "start": 396.43,
+      "end": 397.83,
+      "text": "Now a thought experiment."
+    },
+    {
+      "start": 397.94,
+      "end": 399.44,
+      "text": "Take away every membership"
+    },
+    {
+      "start": 399.41,
+      "end": 399.89,
+      "text": "fee."
+    },
+    {
+      "start": 400.17,
+      "end": 401.98,
+      "text": "Costco's profit before tax"
+    },
+    {
+      "start": 402.09,
+      "end": 403.26,
+      "text": "would be cut roughly"
+    },
+    {
+      "start": 403.21,
+      "end": 404.1,
+      "text": "in half."
+    },
+    {
+      "start": 404.37,
+      "end": 405.81,
+      "text": "Costco says it plainly"
+    },
+    {
+      "start": 405.78,
+      "end": 407.4,
+      "text": "in its annual report."
+    },
+    {
+      "start": 407.69,
+      "end": 409.03,
+      "text": "The membership format is"
+    },
+    {
+      "start": 409.02,
+      "end": 410.97,
+      "text": "integral to its profitability."
+    },
+    {
+      "start": 411.23,
+      "end": 412.15,
+      "text": "Quick check on your"
+    },
+    {
+      "start": 412.09,
+      "end": 413.01,
+      "text": "hundred dollars."
+    },
+    {
+      "start": 413.15,
+      "end": 413.91,
+      "text": "Most of it paid"
+    },
+    {
+      "start": 413.85,
+      "end": 414.71,
+      "text": "for the goods."
+    },
+    {
+      "start": 414.89,
+      "end": 415.92,
+      "text": "A slice ran the"
+    },
+    {
+      "start": 415.87,
+      "end": 416.53,
+      "text": "company."
+    },
+    {
+      "start": 416.76,
+      "end": 417.89,
+      "text": "A sliver was left"
+    },
+    {
+      "start": 417.85,
+      "end": 418.39,
+      "text": "over."
+    },
+    {
+      "start": 418.99,
+      "end": 419.77,
+      "text": "And on top of"
+    },
+    {
+      "start": 419.73,
+      "end": 420.47,
+      "text": "all that,"
+    },
+    {
+      "start": 420.97,
+      "end": 422.15,
+      "text": "sits the card."
+    },
+    {
+      "start": 425.07,
+      "end": 425.85,
+      "text": "Here is the part"
+    },
+    {
+      "start": 425.82,
+      "end": 427.3,
+      "text": "other stores dream about."
+    },
+    {
+      "start": 427.64,
+      "end": 428.51,
+      "text": "In the US and"
+    },
+    {
+      "start": 428.47,
+      "end": 429.21,
+      "text": "Canada,"
+    },
+    {
+      "start": 429.32,
+      "end": 430.37,
+      "text": "about nine out of"
+    },
+    {
+      "start": 430.33,
+      "end": 431.95,
+      "text": "ten members renew every"
+    },
+    {
+      "start": 431.92,
+      "end": 432.92,
+      "text": "single year."
+    },
+    {
+      "start": 433.2,
+      "end": 434.22,
+      "text": "Even after the price"
+    },
+    {
+      "start": 434.15,
+      "end": 434.66,
+      "text": "went up,"
+    },
+    {
+      "start": 434.59,
+      "end": 435.62,
+      "text": "almost all of them"
+    },
+    {
+      "start": 435.58,
+      "end": 436.55,
+      "text": "came back."
+    },
+    {
+      "start": 436.83,
+      "end": 438.12,
+      "text": "They renew because the"
+    },
+    {
+      "start": 438.06,
+      "end": 439.37,
+      "text": "prices feel low."
+    },
+    {
+      "start": 439.97,
+      "end": 440.95,
+      "text": "And the prices can"
+    },
+    {
+      "start": 440.9,
+      "end": 441.96,
+      "text": "stay low because the"
+    },
+    {
+      "start": 441.91,
+      "end": 443.02,
+      "text": "card pays a big"
+    },
+    {
+      "start": 443.0,
+      "end": 444.27,
+      "text": "part of the bills."
+    },
+    {
+      "start": 444.57,
+      "end": 446.33,
+      "text": "Low prices bring members."
+    },
+    {
+      "start": 446.47,
+      "end": 447.84,
+      "text": "Members pay fees."
+    },
+    {
+      "start": 447.98,
+      "end": 449.68,
+      "text": "Fees keep prices low."
+    },
+    {
+      "start": 449.83,
+      "end": 451.45,
+      "text": "And around it goes."
+    },
+    {
+      "start": 454.33,
+      "end": 455.2,
+      "text": "This is not only"
+    },
+    {
+      "start": 455.16,
+      "end": 456.34,
+      "text": "an American habit."
+    },
+    {
+      "start": 456.56,
+      "end": 457.7,
+      "text": "About three in ten"
+    },
+    {
+      "start": 457.69,
+      "end": 459.55,
+      "text": "Costco warehouses are outside"
+    },
+    {
+      "start": 459.48,
+      "end": 460.28,
+      "text": "the US,"
+    },
+    {
+      "start": 460.36,
+      "end": 461.91,
+      "text": "from Canada to Japan"
+    },
+    {
+      "start": 462.02,
+      "end": 463.26,
+      "text": "to Australia."
+    },
+    {
+      "start": 463.53,
+      "end": 464.45,
+      "text": "And worldwide,"
+    },
+    {
+      "start": 464.37,
+      "end": 465.55,
+      "text": "almost nine in ten"
+    },
+    {
+      "start": 465.52,
+      "end": 466.98,
+      "text": "members still renew."
+    },
+    {
+      "start": 467.27,
+      "end": 468.35,
+      "text": "The United States is"
+    },
+    {
+      "start": 468.28,
+      "end": 469.24,
+      "text": "still the giant."
+    },
+    {
+      "start": 469.34,
+      "end": 470.55,
+      "text": "Nearly three of every"
+    },
+    {
+      "start": 470.51,
+      "end": 471.72,
+      "text": "four dollars come from"
+    },
+    {
+      "start": 471.66,
+      "end": 472.66,
+      "text": "the US."
+    },
+    {
+      "start": 472.93,
+      "end": 473.7,
+      "text": "Now look at how"
+    },
+    {
+      "start": 473.66,
+      "end": 475.03,
+      "text": "much each region keeps"
+    },
+    {
+      "start": 474.98,
+      "end": 476.24,
+      "text": "as operating profit,"
+    },
+    {
+      "start": 476.52,
+      "end": 478.05,
+      "text": "for every hundred dollars"
+    },
+    {
+      "start": 477.98,
+      "end": 479.07,
+      "text": "that comes in."
+    },
+    {
+      "start": 479.37,
+      "end": 481.05,
+      "text": "The surprise is Canada."
+    },
+    {
+      "start": 481.76,
+      "end": 482.82,
+      "text": "It brings in less"
+    },
+    {
+      "start": 482.76,
+      "end": 483.86,
+      "text": "than one in seven"
+    },
+    {
+      "start": 483.8,
+      "end": 485.12,
+      "text": "of Costco's dollars."
+    },
+    {
+      "start": 485.72,
+      "end": 486.94,
+      "text": "Yet it earns close"
+    },
+    {
+      "start": 486.88,
+      "end": 487.99,
+      "text": "to one in five"
+    },
+    {
+      "start": 487.93,
+      "end": 489.64,
+      "text": "of its operating profit."
+    },
+    {
+      "start": 489.93,
+      "end": 490.94,
+      "text": "And the machine keeps"
+    },
+    {
+      "start": 490.91,
+      "end": 491.48,
+      "text": "growing."
+    },
+    {
+      "start": 491.77,
+      "end": 492.45,
+      "text": "Last year,"
+    },
+    {
+      "start": 492.39,
+      "end": 494.22,
+      "text": "Costco opened twenty-eight new"
+    },
+    {
+      "start": 494.18,
+      "end": 495.28,
+      "text": "warehouses."
+    },
+    {
+      "start": 495.57,
+      "end": 496.6,
+      "text": "The gas pumps do"
+    },
+    {
+      "start": 496.56,
+      "end": 497.47,
+      "text": "the same job as"
+    },
+    {
+      "start": 497.42,
+      "end": 498.3,
+      "text": "the hot dog."
+    },
+    {
+      "start": 498.81,
+      "end": 499.95,
+      "text": "Cheap fuel gets you"
+    },
+    {
+      "start": 499.91,
+      "end": 501.07,
+      "text": "into the parking lot."
+    },
+    {
+      "start": 501.24,
+      "end": 502.14,
+      "text": "The card gets you"
+    },
+    {
+      "start": 502.09,
+      "end": 503.14,
+      "text": "through the door."
+    },
+    {
+      "start": 506.03,
+      "end": 507.29,
+      "text": "Put everything together,"
+    },
+    {
+      "start": 507.58,
+      "end": 509.01,
+      "text": "goods and cards,"
+    },
+    {
+      "start": 509.24,
+      "end": 510.45,
+      "text": "and Costco made about"
+    },
+    {
+      "start": 510.43,
+      "end": 511.86,
+      "text": "nine billion dollars in"
+    },
+    {
+      "start": 511.82,
+      "end": 513.15,
+      "text": "profit last year."
+    },
+    {
+      "start": 513.43,
+      "end": 514.58,
+      "text": "The government took its"
+    },
+    {
+      "start": 514.51,
+      "end": 515.58,
+      "text": "share first."
+    },
+    {
+      "start": 516.17,
+      "end": 517.28,
+      "text": "About a quarter of"
+    },
+    {
+      "start": 517.24,
+      "end": 518.68,
+      "text": "the pre-tax profit went"
+    },
+    {
+      "start": 518.61,
+      "end": 519.71,
+      "text": "to taxes."
+    },
+    {
+      "start": 520.0,
+      "end": 521.01,
+      "text": "Of what was left,"
+    },
+    {
+      "start": 520.93,
+      "end": 522.25,
+      "text": "about a quarter was"
+    },
+    {
+      "start": 522.19,
+      "end": 523.62,
+      "text": "set aside for shareholders"
+    },
+    {
+      "start": 523.56,
+      "end": 524.5,
+      "text": "as dividends."
+    },
+    {
+      "start": 524.91,
+      "end": 525.65,
+      "text": "Most of the rest"
+    },
+    {
+      "start": 525.58,
+      "end": 526.97,
+      "text": "stays in the business."
+    },
+    {
+      "start": 527.27,
+      "end": 528.1,
+      "text": "Here is a strange"
+    },
+    {
+      "start": 528.03,
+      "end": 528.85,
+      "text": "way to see it."
+    },
+    {
+      "start": 528.87,
+      "end": 530.42,
+      "text": "Costco earns about one"
+    },
+    {
+      "start": 530.35,
+      "end": 531.45,
+      "text": "hundred and ten dollars"
+    },
+    {
+      "start": 531.39,
+      "end": 532.56,
+      "text": "of profit for every"
+    },
+    {
+      "start": 532.53,
+      "end": 533.5,
+      "text": "paying member."
+    },
+    {
+      "start": 533.77,
+      "end": 535.04,
+      "text": "So your yearly fee"
+    },
+    {
+      "start": 534.99,
+      "end": 536.28,
+      "text": "covers a big chunk"
+    },
+    {
+      "start": 536.23,
+      "end": 537.43,
+      "text": "of the profit Costco"
+    },
+    {
+      "start": 537.39,
+      "end": 538.17,
+      "text": "makes on you."
+    },
+    {
+      "start": 538.89,
+      "end": 540.3,
+      "text": "The shopping mostly covers"
+    },
+    {
+      "start": 540.24,
+      "end": 541.3,
+      "text": "the costs."
+    },
+    {
+      "start": 544.2,
+      "end": 545.24,
+      "text": "Which brings us back"
+    },
+    {
+      "start": 545.19,
+      "end": 546.23,
+      "text": "to the hot dog."
+    },
+    {
+      "start": 546.51,
+      "end": 547.92,
+      "text": "Costco does not need"
+    },
+    {
+      "start": 547.85,
+      "end": 548.71,
+      "text": "to make money on"
+    },
+    {
+      "start": 548.66,
+      "end": 549.0,
+      "text": "it."
+    },
+    {
+      "start": 549.15,
+      "end": 550.07,
+      "text": "It needs you to"
+    },
+    {
+      "start": 550.06,
+      "end": 550.92,
+      "text": "walk in,"
+    },
+    {
+      "start": 550.99,
+      "end": 551.85,
+      "text": "and to feel that"
+    },
+    {
+      "start": 551.78,
+      "end": 553.45,
+      "text": "the card was worth"
+    },
+    {
+      "start": 553.42,
+      "end": 553.91,
+      "text": "it."
+    },
+    {
+      "start": 554.2,
+      "end": 555.3,
+      "text": "Costco said it sold"
+    },
+    {
+      "start": 555.26,
+      "end": 556.67,
+      "text": "nearly two hundred million"
+    },
+    {
+      "start": 556.62,
+      "end": 557.53,
+      "text": "of these combos in"
+    },
+    {
+      "start": 557.47,
+      "end": 558.62,
+      "text": "a single year."
+    },
+    {
+      "start": 558.9,
+      "end": 559.79,
+      "text": "Do the math."
+    },
+    {
+      "start": 560.13,
+      "end": 561.36,
+      "text": "Each combo costs a"
+    },
+    {
+      "start": 561.34,
+      "end": 562.51,
+      "text": "dollar fifty."
+    },
+    {
+      "start": 562.73,
+      "end": 564.13,
+      "text": "Multiply that by all"
+    },
+    {
+      "start": 564.09,
+      "end": 565.12,
+      "text": "those combos,"
+    },
+    {
+      "start": 565.17,
+      "end": 566.12,
+      "text": "and you get roughly"
+    },
+    {
+      "start": 566.14,
+      "end": 568.33,
+      "text": "three hundred million dollars."
+    },
+    {
+      "start": 568.63,
+      "end": 569.6,
+      "text": "Sounds big."
+    },
+    {
+      "start": 570.2,
+      "end": 570.97,
+      "text": "But it is only"
+    },
+    {
+      "start": 570.92,
+      "end": 572.08,
+      "text": "about one dollar out"
+    },
+    {
+      "start": 572.02,
+      "end": 573.06,
+      "text": "of every eight hundred"
+    },
+    {
+      "start": 573.03,
+      "end": 574.67,
+      "text": "Costco sold that year."
+    },
+    {
+      "start": 575.01,
+      "end": 576.12,
+      "text": "Even if every combo"
+    },
+    {
+      "start": 576.08,
+      "end": 577.09,
+      "text": "lost a little money,"
+    },
+    {
+      "start": 577.24,
+      "end": 578.2,
+      "text": "you would barely see"
+    },
+    {
+      "start": 578.14,
+      "end": 578.63,
+      "text": "it."
+    },
+    {
+      "start": 578.9,
+      "end": 580.02,
+      "text": "When people worried the"
+    },
+    {
+      "start": 579.96,
+      "end": 581.23,
+      "text": "price might rise,"
+    },
+    {
+      "start": 581.3,
+      "end": 583.3,
+      "text": "Costco's finance chief answered"
+    },
+    {
+      "start": 583.26,
+      "end": 584.74,
+      "text": "on an earnings call."
+    },
+    {
+      "start": 584.81,
+      "end": 586.01,
+      "text": "The dollar fifty hot"
+    },
+    {
+      "start": 585.96,
+      "end": 587.73,
+      "text": "dog price is safe."
+    },
+    {
+      "start": 588.03,
+      "end": 588.93,
+      "text": "A hot dog that"
+    },
+    {
+      "start": 588.89,
+      "end": 590.15,
+      "text": "never changes price is"
+    },
+    {
+      "start": 590.11,
+      "end": 590.99,
+      "text": "a promise you can"
+    },
+    {
+      "start": 590.94,
+      "end": 591.5,
+      "text": "taste."
+    },
+    {
+      "start": 592.1,
+      "end": 592.82,
+      "text": "It tells you the"
+    },
+    {
+      "start": 592.77,
+      "end": 594.04,
+      "text": "whole store plays by"
+    },
+    {
+      "start": 594.0,
+      "end": 595.05,
+      "text": "the same rule."
+    },
+    {
+      "start": 595.33,
+      "end": 596.21,
+      "text": "So the puzzle was"
+    },
+    {
+      "start": 596.18,
+      "end": 597.24,
+      "text": "never really about hot"
+    },
+    {
+      "start": 597.19,
+      "end": 597.81,
+      "text": "dogs."
+    },
+    {
+      "start": 598.53,
+      "end": 599.67,
+      "text": "Costco sells you the"
+    },
+    {
+      "start": 599.61,
+      "end": 600.89,
+      "text": "goods at a razor-thin"
+    },
+    {
+      "start": 600.87,
+      "end": 601.58,
+      "text": "margin."
+    },
+    {
+      "start": 602.29,
+      "end": 603.21,
+      "text": "And it sells you"
+    },
+    {
+      "start": 603.26,
+      "end": 604.16,
+      "text": "the door."
+    },
+    {
+      "start": 604.47,
+      "end": 605.33,
+      "text": "Here is where your"
+    },
+    {
+      "start": 605.31,
+      "end": 606.61,
+      "text": "hundred dollars went."
+    },
+    {
+      "start": 606.95,
+      "end": 608.32,
+      "text": "About eighty-nine for the"
+    },
+    {
+      "start": 608.26,
+      "end": 608.89,
+      "text": "goods."
+    },
+    {
+      "start": 609.11,
+      "end": 610.27,
+      "text": "About nine to run"
+    },
+    {
+      "start": 610.2,
+      "end": 610.95,
+      "text": "the company."
+    },
+    {
+      "start": 611.0,
+      "end": 612.52,
+      "text": "About two left over."
+    },
+    {
+      "start": 612.74,
+      "end": 613.55,
+      "text": "And the card in"
+    },
+    {
+      "start": 613.51,
+      "end": 614.63,
+      "text": "your pocket brought in"
+    },
+    {
+      "start": 614.59,
+      "end": 615.99,
+      "text": "about as much again."
+    },
+    {
+      "start": 616.3,
+      "end": 618.06,
+      "text": "Next time: a fifteen"
+    },
+    {
+      "start": 618.03,
+      "end": 619.53,
+      "text": "dollar movie ticket."
+    },
+    {
+      "start": 620.39,
+      "end": 621.29,
+      "text": "You will not believe"
+    },
+    {
+      "start": 621.22,
+      "end": 621.96,
+      "text": "how little of it"
+    },
+    {
+      "start": 621.9,
+      "end": 623.13,
+      "text": "the cinema keeps."
+    }
+  ]
+}

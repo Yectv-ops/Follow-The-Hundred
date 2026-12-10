@@ -9,98 +9,570 @@
  },
  {
   "file": "assets/sfx/whoosh.wav",
-  "at": 13.2
+  "at": 9.833
  },
  {
   "file": "assets/sfx/whoosh.wav",
-  "at": 17.8
+  "at": 13.7
  },
  {
   "file": "assets/sfx/whoosh.wav",
-  "at": 20.4
+  "at": 20.267
  },
  {
   "file": "assets/sfx/pop.wav",
-  "at": 20.65
+  "at": 20.517
  },
  {
   "file": "assets/sfx/whoosh.wav",
-  "at": 28.0
- },
- {
-  "file": "assets/sfx/tick.wav",
-  "at": 28.2
+  "at": 26.233
  },
  {
   "file": "assets/sfx/whoosh.wav",
-  "at": 35.6
- },
- {
-  "file": "assets/sfx/whoosh.wav",
-  "at": 38.2
- },
- {
-  "file": "assets/sfx/tick.wav",
-  "at": 38.5
- },
- {
-  "file": "assets/sfx/whoosh.wav",
-  "at": 44.8
- },
- {
-  "file": "assets/sfx/whoosh.wav",
-  "at": 47.4
- },
- {
-  "file": "assets/sfx/whoosh.wav",
-  "at": 55.0
- },
- {
-  "file": "assets/sfx/whoosh.wav",
-  "at": 57.6
- },
- {
-  "file": "assets/sfx/whoosh.wav",
-  "at": 66.2
- },
- {
-  "file": "assets/sfx/whoosh.wav",
-  "at": 68.8
+  "at": 28.833
  },
  {
   "file": "assets/sfx/pop.wav",
-  "at": 69.05
+  "at": 29.083
  },
  {
   "file": "assets/sfx/whoosh.wav",
-  "at": 76.4
+  "at": 37.067
+ },
+ {
+  "file": "assets/sfx/whoosh.wav",
+  "at": 45.2
+ },
+ {
+  "file": "assets/sfx/whoosh.wav",
+  "at": 52.833
  },
  {
   "file": "assets/sfx/tick.wav",
-  "at": 76.6
+  "at": 53.133
+ },
+ {
+  "file": "assets/sfx/whoosh.wav",
+  "at": 58.433
+ },
+ {
+  "file": "assets/sfx/whoosh.wav",
+  "at": 66.367
+ },
+ {
+  "file": "assets/sfx/whoosh.wav",
+  "at": 73.5
  },
  {
   "file": "assets/sfx/tick.wav",
-  "at": 76.867
+  "at": 73.7
  },
  {
   "file": "assets/sfx/tick.wav",
-  "at": 77.133
+  "at": 74.1
  },
  {
   "file": "assets/sfx/tick.wav",
-  "at": 77.4
+  "at": 74.5
+ },
+ {
+  "file": "assets/sfx/whoosh.wav",
+  "at": 77.433
  },
  {
   "file": "assets/sfx/tick.wav",
-  "at": 77.667
+  "at": 77.633
+ },
+ {
+  "file": "assets/sfx/whoosh.wav",
+  "at": 85.733
+ },
+ {
+  "file": "assets/sfx/tick.wav",
+  "at": 86.033
+ },
+ {
+  "file": "assets/sfx/whoosh.wav",
+  "at": 92.467
+ },
+ {
+  "file": "assets/sfx/whoosh.wav",
+  "at": 101.167
+ },
+ {
+  "file": "assets/sfx/whoosh.wav",
+  "at": 103.767
+ },
+ {
+  "file": "assets/sfx/whoosh.wav",
+  "at": 109.8
+ },
+ {
+  "file": "assets/sfx/whoosh.wav",
+  "at": 118.267
+ },
+ {
+  "file": "assets/sfx/whoosh.wav",
+  "at": 124.233
+ },
+ {
+  "file": "assets/sfx/whoosh.wav",
+  "at": 129.4
+ },
+ {
+  "file": "assets/sfx/whoosh.wav",
+  "at": 136.033
+ },
+ {
+  "file": "assets/sfx/whoosh.wav",
+  "at": 148.1
+ },
+ {
+  "file": "assets/sfx/tick.wav",
+  "at": 148.4
+ },
+ {
+  "file": "assets/sfx/whoosh.wav",
+  "at": 158.5
+ },
+ {
+  "file": "assets/sfx/whoosh.wav",
+  "at": 166.833
+ },
+ {
+  "file": "assets/sfx/whoosh.wav",
+  "at": 176.7
+ },
+ {
+  "file": "assets/sfx/whoosh.wav",
+  "at": 179.3
+ },
+ {
+  "file": "assets/sfx/pop.wav",
+  "at": 179.55
+ },
+ {
+  "file": "assets/sfx/whoosh.wav",
+  "at": 187.533
+ },
+ {
+  "file": "assets/sfx/tick.wav",
+  "at": 187.833
+ },
+ {
+  "file": "assets/sfx/whoosh.wav",
+  "at": 191.633
+ },
+ {
+  "file": "assets/sfx/tick.wav",
+  "at": 191.933
+ },
+ {
+  "file": "assets/sfx/whoosh.wav",
+  "at": 198.067
+ },
+ {
+  "file": "assets/sfx/whoosh.wav",
+  "at": 204.8
+ },
+ {
+  "file": "assets/sfx/whoosh.wav",
+  "at": 212.1
+ },
+ {
+  "file": "assets/sfx/tick.wav",
+  "at": 212.3
+ },
+ {
+  "file": "assets/sfx/tick.wav",
+  "at": 212.7
+ },
+ {
+  "file": "assets/sfx/whoosh.wav",
+  "at": 222.367
+ },
+ {
+  "file": "assets/sfx/tick.wav",
+  "at": 222.667
+ },
+ {
+  "file": "assets/sfx/whoosh.wav",
+  "at": 227.333
+ },
+ {
+  "file": "assets/sfx/whoosh.wav",
+  "at": 229.933
+ },
+ {
+  "file": "assets/sfx/tick.wav",
+  "at": 230.133
+ },
+ {
+  "file": "assets/sfx/tick.wav",
+  "at": 230.533
+ },
+ {
+  "file": "assets/sfx/tick.wav",
+  "at": 230.933
+ },
+ {
+  "file": "assets/sfx/whoosh.wav",
+  "at": 236.067
+ },
+ {
+  "file": "assets/sfx/tick.wav",
+  "at": 236.367
+ },
+ {
+  "file": "assets/sfx/whoosh.wav",
+  "at": 238.1
+ },
+ {
+  "file": "assets/sfx/whoosh.wav",
+  "at": 242.667
+ },
+ {
+  "file": "assets/sfx/whoosh.wav",
+  "at": 248.533
+ },
+ {
+  "file": "assets/sfx/whoosh.wav",
+  "at": 254.567
+ },
+ {
+  "file": "assets/sfx/whoosh.wav",
+  "at": 261.233
+ },
+ {
+  "file": "assets/sfx/whoosh.wav",
+  "at": 263.833
+ },
+ {
+  "file": "assets/sfx/pop.wav",
+  "at": 264.083
+ },
+ {
+  "file": "assets/sfx/whoosh.wav",
+  "at": 271.3
+ },
+ {
+  "file": "assets/sfx/tick.wav",
+  "at": 271.6
+ },
+ {
+  "file": "assets/sfx/whoosh.wav",
+  "at": 277.433
+ },
+ {
+  "file": "assets/sfx/tick.wav",
+  "at": 277.733
+ },
+ {
+  "file": "assets/sfx/whoosh.wav",
+  "at": 283.767
+ },
+ {
+  "file": "assets/sfx/whoosh.wav",
+  "at": 289.033
+ },
+ {
+  "file": "assets/sfx/whoosh.wav",
+  "at": 295.6
+ },
+ {
+  "file": "assets/sfx/tick.wav",
+  "at": 295.9
+ },
+ {
+  "file": "assets/sfx/whoosh.wav",
+  "at": 299.733
+ },
+ {
+  "file": "assets/sfx/whoosh.wav",
+  "at": 307.5
+ },
+ {
+  "file": "assets/sfx/tick.wav",
+  "at": 307.8
+ },
+ {
+  "file": "assets/sfx/whoosh.wav",
+  "at": 314.9
+ },
+ {
+  "file": "assets/sfx/whoosh.wav",
+  "at": 325.0
+ },
+ {
+  "file": "assets/sfx/whoosh.wav",
+  "at": 327.6
+ },
+ {
+  "file": "assets/sfx/whoosh.wav",
+  "at": 331.333
+ },
+ {
+  "file": "assets/sfx/tick.wav",
+  "at": 331.633
+ },
+ {
+  "file": "assets/sfx/whoosh.wav",
+  "at": 335.8
+ },
+ {
+  "file": "assets/sfx/whoosh.wav",
+  "at": 341.467
+ },
+ {
+  "file": "assets/sfx/tick.wav",
+  "at": 341.767
+ },
+ {
+  "file": "assets/sfx/whoosh.wav",
+  "at": 346.367
+ },
+ {
+  "file": "assets/sfx/whoosh.wav",
+  "at": 353.433
+ },
+ {
+  "file": "assets/sfx/tick.wav",
+  "at": 353.733
+ },
+ {
+  "file": "assets/sfx/whoosh.wav",
+  "at": 358.867
+ },
+ {
+  "file": "assets/sfx/whoosh.wav",
+  "at": 365.2
+ },
+ {
+  "file": "assets/sfx/tick.wav",
+  "at": 365.5
+ },
+ {
+  "file": "assets/sfx/whoosh.wav",
+  "at": 368.6
+ },
+ {
+  "file": "assets/sfx/whoosh.wav",
+  "at": 376.667
+ },
+ {
+  "file": "assets/sfx/whoosh.wav",
+  "at": 383.033
+ },
+ {
+  "file": "assets/sfx/whoosh.wav",
+  "at": 390.2
+ },
+ {
+  "file": "assets/sfx/tick.wav",
+  "at": 390.5
+ },
+ {
+  "file": "assets/sfx/whoosh.wav",
+  "at": 396.433
+ },
+ {
+  "file": "assets/sfx/tick.wav",
+  "at": 396.733
+ },
+ {
+  "file": "assets/sfx/whoosh.wav",
+  "at": 404.367
+ },
+ {
+  "file": "assets/sfx/whoosh.wav",
+  "at": 411.233
+ },
+ {
+  "file": "assets/sfx/tick.wav",
+  "at": 411.433
+ },
+ {
+  "file": "assets/sfx/tick.wav",
+  "at": 411.833
+ },
+ {
+  "file": "assets/sfx/tick.wav",
+  "at": 412.233
+ },
+ {
+  "file": "assets/sfx/whoosh.wav",
+  "at": 422.467
+ },
+ {
+  "file": "assets/sfx/whoosh.wav",
+  "at": 425.067
+ },
+ {
+  "file": "assets/sfx/tick.wav",
+  "at": 425.367
+ },
+ {
+  "file": "assets/sfx/whoosh.wav",
+  "at": 433.2
+ },
+ {
+  "file": "assets/sfx/whoosh.wav",
+  "at": 436.833
+ },
+ {
+  "file": "assets/sfx/whoosh.wav",
+  "at": 444.567
+ },
+ {
+  "file": "assets/sfx/pop.wav",
+  "at": 444.817
+ },
+ {
+  "file": "assets/sfx/whoosh.wav",
+  "at": 451.733
+ },
+ {
+  "file": "assets/sfx/whoosh.wav",
+  "at": 454.333
+ },
+ {
+  "file": "assets/sfx/whoosh.wav",
+  "at": 463.533
+ },
+ {
+  "file": "assets/sfx/tick.wav",
+  "at": 463.833
+ },
+ {
+  "file": "assets/sfx/whoosh.wav",
+  "at": 467.267
+ },
+ {
+  "file": "assets/sfx/tick.wav",
+  "at": 467.567
+ },
+ {
+  "file": "assets/sfx/whoosh.wav",
+  "at": 472.933
+ },
+ {
+  "file": "assets/sfx/whoosh.wav",
+  "at": 479.367
+ },
+ {
+  "file": "assets/sfx/tick.wav",
+  "at": 479.667
+ },
+ {
+  "file": "assets/sfx/whoosh.wav",
+  "at": 489.933
+ },
+ {
+  "file": "assets/sfx/whoosh.wav",
+  "at": 495.567
+ },
+ {
+  "file": "assets/sfx/whoosh.wav",
+  "at": 503.433
+ },
+ {
+  "file": "assets/sfx/whoosh.wav",
+  "at": 506.033
+ },
+ {
+  "file": "assets/sfx/tick.wav",
+  "at": 506.333
+ },
+ {
+  "file": "assets/sfx/whoosh.wav",
+  "at": 513.433
+ },
+ {
+  "file": "assets/sfx/tick.wav",
+  "at": 513.733
+ },
+ {
+  "file": "assets/sfx/whoosh.wav",
+  "at": 520.0
+ },
+ {
+  "file": "assets/sfx/whoosh.wav",
+  "at": 527.267
+ },
+ {
+  "file": "assets/sfx/tick.wav",
+  "at": 527.567
+ },
+ {
+  "file": "assets/sfx/whoosh.wav",
+  "at": 533.767
+ },
+ {
+  "file": "assets/sfx/whoosh.wav",
+  "at": 541.6
+ },
+ {
+  "file": "assets/sfx/whoosh.wav",
+  "at": 544.2
+ },
+ {
+  "file": "assets/sfx/pop.wav",
+  "at": 544.45
+ },
+ {
+  "file": "assets/sfx/whoosh.wav",
+  "at": 554.2
+ },
+ {
+  "file": "assets/sfx/tick.wav",
+  "at": 554.5
+ },
+ {
+  "file": "assets/sfx/whoosh.wav",
+  "at": 558.9
+ },
+ {
+  "file": "assets/sfx/tick.wav",
+  "at": 559.2
+ },
+ {
+  "file": "assets/sfx/whoosh.wav",
+  "at": 568.633
+ },
+ {
+  "file": "assets/sfx/whoosh.wav",
+  "at": 578.9
+ },
+ {
+  "file": "assets/sfx/whoosh.wav",
+  "at": 588.033
+ },
+ {
+  "file": "assets/sfx/whoosh.wav",
+  "at": 595.333
+ },
+ {
+  "file": "assets/sfx/whoosh.wav",
+  "at": 604.467
+ },
+ {
+  "file": "assets/sfx/tick.wav",
+  "at": 604.667
+ },
+ {
+  "file": "assets/sfx/tick.wav",
+  "at": 604.933
+ },
+ {
+  "file": "assets/sfx/tick.wav",
+  "at": 605.2
  },
  {
   "file": "assets/sfx/chime.wav",
-  "at": 78.067
+  "at": 605.6
  },
  {
   "file": "assets/sfx/whoosh.wav",
-  "at": 86.0
+  "at": 616.3
  }
 ]

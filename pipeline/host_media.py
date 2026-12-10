@@ -49,6 +49,8 @@ def upload(src: Path, slug: str) -> str:
     worktree()
     dest = WT / dt.date.today().isoformat() / slug / src.name
     dest.parent.mkdir(parents=True, exist_ok=True)
+    if src.stat().st_size > 99 * 1024**2:
+        sys.exit(f"{src.name} is over GitHub's 100 MB file limit: re-encode first (x264 -preset slow -tune animation -crf 20).")
     shutil.copy2(src, dest)
     if size() > LIMIT:
         sys.exit("media branch would exceed 3 GB — run --prune first.")
