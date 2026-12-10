@@ -12,9 +12,30 @@ import re
 import sys
 
 
+ONES = "zero one two three four five six seven eight nine ten eleven twelve thirteen fourteen fifteen sixteen seventeen eighteen nineteen".split()
+TENS = "_ _ twenty thirty forty fifty sixty seventy eighty ninety".split()
+
+
+def spell(n: int) -> str:
+    """Integer -> English words (enough for spoken figures in our scripts)."""
+    if n < 20:
+        return ONES[n]
+    if n < 100:
+        return TENS[n // 10] + ("" if n % 10 == 0 else " " + ONES[n % 10])
+    for size, name in ((10**9, "billion"), (10**6, "million"), (1000, "thousand"), (100, "hundred")):
+        if n >= size:
+            rest = n % size
+            return spell(n // size) + " " + name + ("" if rest == 0 else " " + spell(rest))
+    return str(n)
+
+
 def norm(t: str) -> list[str]:
+    # STT writes "21" and "$1.50" where the script says "twenty-one" / "a dollar fifty": spell digits out and drop
+    # filler words so number formatting doesn't count as errors.
     t = t.lower().replace("%", " percent").replace("$", " dollars ")
-    return re.sub(r"[^a-z0-9' ]+", " ", t).split()
+    t = re.sub(r"\d[\d,]*", lambda m: " " + spell(int(m.group().replace(",", ""))) + " ", t)
+    t = t.replace("-", " ")
+    return [w for w in re.sub(r"[^a-z' ]+", " ", t).split() if w not in {"a", "one", "and", "point"}]
 
 
 def wer(ref: list[str], hyp: list[str]) -> float:

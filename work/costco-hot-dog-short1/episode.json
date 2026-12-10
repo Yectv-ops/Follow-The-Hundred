@@ -1,0 +1,115 @@
+{
+  "slug": "costco-hot-dog-short1",
+  "title": "Costco keeps $2 of your $100. So how does it make billions?",
+  "placeholder": false,
+  "split": {
+    "slices": [
+      {
+        "label": "Cost of the goods",
+        "value": 88.91
+      },
+      {
+        "label": "Running the company",
+        "value": 9.15
+      },
+      {
+        "label": "Left over",
+        "value": 1.94,
+        "profit": true
+      }
+    ]
+  },
+  "scenes": [
+    {
+      "id": "a1",
+      "type": "number",
+      "seconds": 8.1,
+      "narration": "Spend a hundred dollars at Costco. After paying for the goods and running the place, about two are left.",
+      "instant": true,
+      "title": "Left from your $100",
+      "value": "$1.94",
+      "comparison": "after the goods and running the company",
+      "source": {
+        "figure": "Net sales − merchandise costs − SG&A = $5,778M = 1.94%",
+        "ref": "Computed from Costco 10-K FY2026"
+      }
+    },
+    {
+      "id": "a2",
+      "type": "bar",
+      "seconds": 5.4,
+      "narration": "About eighty-nine dollars pays for the goods. About nine runs the company.",
+      "title": "Your $100 at Costco",
+      "upTo": 3,
+      "highlight": 2,
+      "source": {
+        "figure": "Merchandise costs $88.91; SG&A $9.15 per $100 of net sales",
+        "ref": "Costco 10-K FY2026, Income statement"
+      }
+    },
+    {
+      "id": "a3",
+      "type": "title",
+      "seconds": 4.3,
+      "narration": "So where do the billions in profit come from?",
+      "kicker": "THE PUZZLE",
+      "title": "Then where's the money?"
+    },
+    {
+      "id": "a4",
+      "type": "number",
+      "seconds": 5.8,
+      "narration": "The card in your wallet. A basic membership costs sixty-five dollars a year.",
+      "title": "Basic membership, US",
+      "value": "$65",
+      "comparison": "per year, before you buy a thing",
+      "source": {
+        "figure": "Annual fee $65 in the U.S.",
+        "ref": "Costco 10-K FY2026, Item 1, Membership"
+      }
+    },
+    {
+      "id": "a5",
+      "type": "number",
+      "seconds": 4.3,
+      "narration": "About eighty-four million households and businesses pay for one.",
+      "title": "Paid members",
+      "value": "84.1M",
+      "comparison": "and about 9 in 10 renew",
+      "source": {
+        "figure": "84.1M paid members; renewal 92.3% U.S. & Canada",
+        "ref": "Costco 10-K FY2026, Item 1, Membership"
+      }
+    },
+    {
+      "id": "a6",
+      "type": "bars",
+      "seconds": 6.6,
+      "narration": "Last year, those fees brought in slightly more than everything left over from selling goods.",
+      "title": "Left from goods vs. card fees ($B)",
+      "data": [
+        {
+          "label": "Selling goods",
+          "value": 5.78
+        },
+        {
+          "label": "Card fees",
+          "value": 5.91
+        }
+      ],
+      "unit": "",
+      "source": {
+        "figure": "Fees $5,907M vs. $5,778M left from goods",
+        "ref": "Computed from Costco 10-K FY2026"
+      }
+    },
+    {
+      "id": "a7",
+      "type": "title",
+      "seconds": 7.3,
+      "narration": "Thin margins in the store, and the card does the heavy lifting. Full breakdown on the channel.",
+      "kicker": "THE TWIST",
+      "title": "The card beats the store"
+    }
+  ]
+}

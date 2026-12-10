@@ -40,6 +40,7 @@ export const scene = z.object({
   kicker: z.string().optional(),
   value: z.string().optional(), // for 'number'
   comparison: z.string().optional(),
+  instant: z.boolean().optional(), // start with entry animations already finished (Short frame 0 = thumbnail)
   upTo: z.number().optional(), // for 'bar': how many slices are visible
   highlight: z.number().optional(), // index of slice to highlight
   data: z.array(z.object({label: z.string(), value: z.number()})).optional(),

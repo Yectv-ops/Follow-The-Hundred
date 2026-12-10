@@ -1,7 +1,8 @@
-# Weekly run: one long video, end to end
+# Weekly run: one long video + two Shorts cut from it, end to end
 
 A scheduled task runs this every Thursday. Goal: next Sunday's long video is produced, checked and scheduled in
-Buffer for Sunday 10:00 America/New_York. The owner authorised publishing without per-episode approval on
+Buffer for Sunday 10:00 America/New_York, plus two vertical Shorts cut from it for Monday and Wednesday 18:00 ET.
+Keep each run lean (the owner is on a Claude Pro plan): no extra renders or check rounds beyond what a gate needs. The owner authorised publishing without per-episode approval on
 2026-12-10 (CLAUDE.md §1), but only when every gate below passes. Follow CLAUDE.md in full; this file sets the
 order of work. Messages to the owner are in Turkish, short, and lead with the outcome.
 
@@ -72,6 +73,29 @@ order of work. Messages to the owner are in Turkish, short, and lead with the ou
 8. Gate, visuals: build a contact sheet of frames (`ffmpeg ... -vf "fps=1/26,scale=384:216,tile=6x4"`) and look
    for broken or empty scenes.
 
+## 5b. Two Shorts cut from the long video
+- Example: `work/costco-hot-dog/build_shorts.py`. It writes `work/<slug>-short1/` and `-short2/`, each with an
+  `episode.json` (and the parent's `split`) and a `meta.json` (title ≤100 incl. "#shorts", short description ending
+  with the disclaimer, `short_title` / `short_description` = the same).
+- Each Short:
+  - 30–50 s, which is about 85–100 words;
+  - its own hook;
+  - re-edited for vertical, not a crop;
+  - one idea from the long video;
+  - built only from facts already in claims.md;
+  - last spoken line "Full breakdown on the channel."
+- First scene `"instant": true`, so frame 0 is a finished cover (the Short's thumbnail).
+- The two Shorts must differ from each other in scene types. Captions are automatic in the vertical format.
+- Run the independent check on both Shorts with one fresh agent (same rules, same gate).
+- Narrate each: `python3 pipeline/eleven.py narrate <slug>-shortN`.
+- Render each: `npx remotion render Short ../work/<slug>-shortN/out/raw_short.mp4 --props=<built props> --gl=swangle --muted`
+  (about 1 min each).
+- Then for each: `sfx.py plan`, then `mix.py` into `short.mp4`, then `stt_check.py --engine eleven` (WER ≤ 8 %).
+- Contact sheet: look for clipped labels.
+- Publish: `host_media.py`, `upload_asset`, `buffer_post.py short <slug>-shortN <asset_id> <Monday / Wednesday after the
+  long video>`, `create_post`, then `log_video.py`.
+- If a Short fails a gate, skip that Short (the long video still goes out) and say so in the report.
+
 ## 6. Publish (only when every gate above passed)
 - Copy `long_web.mp4` to a file named `long.mp4`, then run `python3 pipeline/host_media.py <that file> <slug>`. It
   prints the raw URL and checks that it returns 200.
@@ -90,8 +114,8 @@ order of work. Messages to the owner are in Turkish, short, and lead with the ou
 
 ## 7. Report (Turkish, ≤80 words)
 - Include:
-  - the title;
-  - the Sunday time in Turkey (18:00 in winter, 17:00 in summer);
+  - the titles (long video + both Shorts);
+  - the Sunday / Monday / Wednesday times in Turkey (18:00 in winter, 17:00 in summer);
   - the PR link;
   - the thumbnail, copied to `/mnt/project-files/<slug>/` when available.
 - Buffer cannot set YouTube thumbnails, so the owner sets it in YouTube Studio after the video goes live.

@@ -85,9 +85,11 @@ export const HundredBar: React.FC<{
                 key={i}
                 style={{
                   position: 'absolute',
-                  left,
-                  top: height + 14 + (i % 2) * 64,
-                  width: Math.max(w, 160),
+                  // keep thin end slices' labels inside the frame (right-aligned at the bar's end)
+                  left: Math.min(left, width - 220),
+                  top: height + 14 + (left > width - 220 ? i : i % 2) * 76,
+                  width: left > width - 220 ? 220 : Math.max(w, 160),
+                  textAlign: left > width - 220 ? 'right' : 'left',
                   opacity: o * (highlight !== undefined && highlight !== i ? 0.4 : 1),
                   fontFamily: TITLE,
                   color: C.ink,

@@ -88,3 +88,7 @@ Round 1 (2026-12-09, general-purpose agent with no access to this research): **N
 10. Combo got a water option in May 2026 at the same price (Axios 2026-05-02; Fortune 2026-03-21 CEO confirms $1.50) — "still the price today" holds.
 
 Round 2 (2026-12-09, a different fresh agent): **APPROVED**. Optional notes applied: hook2 source tag says NPR gives "mid-1980s"; thin4 says "same-store sales".
+
+## Shorts (build_shorts.py → costco-hot-dog-short1/2)
+
+Use only C/D items above. Independent check 2026-12-10: round 1 NOT APPROVED (a1/b1/b2 two numbers per sentence, "keeps" → "left", SG&A wording, "isn't groceries" → "outside the aisles", hot-dog causal line removed, e-commerce added); round 2: short1 APPROVED, short2 fixed ("tire installation", not "tires") — tires sit in Non-Foods.

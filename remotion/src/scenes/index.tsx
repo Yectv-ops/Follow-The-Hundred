@@ -126,7 +126,7 @@ const Bars: React.FC<P> = ({s, vertical}) => {
   const {fps} = useVideoConfig();
   const d = s.data ?? [];
   const max = Math.max(...d.map((x) => x.value), 1);
-  const W = vertical ? 700 : 1000;
+  const W = vertical ? 480 : 1000;
   return (
     <Frame>
       <div style={{position: 'absolute', top: vertical ? 280 : 90, width: '100%'}}>{s.title && <Big size={56}>{s.title}</Big>}</div>
@@ -135,7 +135,7 @@ const Bars: React.FC<P> = ({s, vertical}) => {
           const p = spring({frame: f - 6 - i * 8, fps, config: {damping: 18}});
           return (
             <div key={i} style={{display: 'flex', alignItems: 'center', gap: 20}}>
-              <div style={{width: vertical ? 260 : 340, fontSize: vertical ? 34 : 40, textAlign: 'right'}}>{x.label}</div>
+              <div style={{width: vertical ? 250 : 340, fontSize: vertical ? 34 : 40, textAlign: 'right'}}>{x.label}</div>
               <div
                 style={{
                   height: vertical ? 64 : 76,
@@ -213,13 +213,13 @@ const Waffle: React.FC<P> = ({s, vertical}) => {
   const cells: number[] = [];
   floors.forEach((n, i) => { for (let k = 0; k < n; k++) cells.push(i); });
   const colors = [C.green, C.slice1, C.slice2, C.gold, C.slice3];
-  const cell = vertical ? 78 : 72;
+  const cell = vertical ? 64 : 72;
   const gap = vertical ? 10 : 8;
   const hl = s.highlight;
   return (
     <Frame>
-      <div style={{position: 'absolute', top: vertical ? 220 : 80, width: '100%'}}>{s.title && <Big size={vertical ? 58 : 54}>{s.title}</Big>}</div>
-      <div style={{position: 'absolute', left: vertical ? (1080 - (cell * 10 + gap * 9)) / 2 : 180, top: vertical ? 420 : 200, display: 'grid', gridTemplateColumns: `repeat(10, ${cell}px)`, gap}}>
+      <div style={{position: 'absolute', top: vertical ? 160 : 80, width: '100%'}}>{s.title && <Big size={vertical ? 58 : 54}>{s.title}</Big>}</div>
+      <div style={{position: 'absolute', left: vertical ? (1080 - (cell * 10 + gap * 9)) / 2 : 180, top: vertical ? 300 : 200, display: 'grid', gridTemplateColumns: `repeat(10, ${cell}px)`, gap}}>
         {cells.map((c, k) => {
           const p = spring({frame: f - 8 - c * 10 - (k % 10) * 0.6 - Math.floor(k / 10) * 0.4, fps, config: {damping: 14, stiffness: 160}});
           const dim = hl !== undefined && hl !== c ? 0.35 : 1;
@@ -230,7 +230,7 @@ const Waffle: React.FC<P> = ({s, vertical}) => {
           );
         })}
       </div>
-      <div style={{position: 'absolute', left: vertical ? 80 : 1060, top: vertical ? 1340 : 390, display: 'flex', flexDirection: 'column', gap: vertical ? 22 : 34}}>
+      <div style={{position: 'absolute', left: vertical ? 170 : 1060, top: vertical ? 1060 : 390, display: 'flex', flexDirection: 'column', gap: vertical ? 14 : 34}}>
         {d.map((x, i) => {
           const p = spring({frame: f - 14 - i * 10, fps, config: {damping: 18}});
           const dim = hl !== undefined && hl !== i ? 0.4 : 1;

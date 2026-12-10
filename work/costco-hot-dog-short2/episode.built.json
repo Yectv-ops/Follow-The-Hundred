@@ -1,0 +1,367 @@
+{
+  "slug": "costco-hot-dog-short2",
+  "title": "$21 of your $100 Costco trip never hits the aisles",
+  "placeholder": false,
+  "split": {
+    "slices": [
+      {
+        "label": "Cost of the goods",
+        "value": 88.91
+      },
+      {
+        "label": "Running the company",
+        "value": 9.15
+      },
+      {
+        "label": "Left over",
+        "value": 1.94,
+        "profit": true
+      }
+    ]
+  },
+  "scenes": [
+    {
+      "id": "b1",
+      "type": "title",
+      "seconds": 6.37,
+      "narration": "Take your Costco hundred. About twenty-one dollars of it never reaches the warehouse aisles.",
+      "instant": true,
+      "kicker": "YOUR $100 AT COSTCO",
+      "title": "$21 outside the aisles",
+      "source": {
+        "figure": "Warehouse ancillary & other businesses = 20.6% of net sales",
+        "ref": "Costco 10-K FY2026, Net sales by category"
+      }
+    },
+    {
+      "id": "b2",
+      "type": "waffle",
+      "seconds": 7.25,
+      "narration": "Picture your hundred as a grid of squares. About thirty-nine go to packaged food and household basics.",
+      "title": "Your $100, by aisle",
+      "data": [
+        {
+          "label": "Food & sundries",
+          "value": 39.29
+        },
+        {
+          "label": "Non-foods",
+          "value": 26.03
+        },
+        {
+          "label": "Fresh foods",
+          "value": 14.03
+        },
+        {
+          "label": "Outside the aisles",
+          "value": 20.65
+        }
+      ],
+      "highlight": 0,
+      "source": {
+        "figure": "Foods & sundries $116,788M = 39.3% of net sales",
+        "ref": "Costco 10-K FY2026, Net sales by category"
+      }
+    },
+    {
+      "id": "b3",
+      "type": "waffle",
+      "seconds": 3.7,
+      "narration": "About twenty-six go to TVs, tires and clothes.",
+      "title": "Non-foods: ~$26",
+      "data": [
+        {
+          "label": "Food & sundries",
+          "value": 39.29
+        },
+        {
+          "label": "Non-foods",
+          "value": 26.03
+        },
+        {
+          "label": "Fresh foods",
+          "value": 14.03
+        },
+        {
+          "label": "Outside the aisles",
+          "value": 20.65
+        }
+      ],
+      "highlight": 1,
+      "source": {
+        "figure": "Non-foods $77,375M = 26.0%",
+        "ref": "Costco 10-K FY2026, Net sales by category"
+      }
+    },
+    {
+      "id": "b4",
+      "type": "waffle",
+      "seconds": 2.79,
+      "narration": "Fresh food takes about fourteen.",
+      "title": "Fresh foods: ~$14",
+      "data": [
+        {
+          "label": "Food & sundries",
+          "value": 39.29
+        },
+        {
+          "label": "Non-foods",
+          "value": 26.03
+        },
+        {
+          "label": "Fresh foods",
+          "value": 14.03
+        },
+        {
+          "label": "Outside the aisles",
+          "value": 20.65
+        }
+      ],
+      "highlight": 2,
+      "source": {
+        "figure": "Fresh foods $41,715M = 14.0%",
+        "ref": "Costco 10-K FY2026, Net sales by category"
+      }
+    },
+    {
+      "id": "b5",
+      "type": "waffle",
+      "seconds": 3.07,
+      "narration": "And about twenty-one go outside the aisles.",
+      "title": "Outside the aisles: ~$21",
+      "data": [
+        {
+          "label": "Food & sundries",
+          "value": 39.29
+        },
+        {
+          "label": "Non-foods",
+          "value": 26.03
+        },
+        {
+          "label": "Fresh foods",
+          "value": 14.03
+        },
+        {
+          "label": "Outside the aisles",
+          "value": 20.65
+        }
+      ],
+      "highlight": 3,
+      "source": {
+        "figure": "Warehouse ancillary & other $61,369M = 20.6%",
+        "ref": "Costco 10-K FY2026, Net sales by category"
+      }
+    },
+    {
+      "id": "b6",
+      "type": "title",
+      "seconds": 9.66,
+      "narration": "Gas pumps. The pharmacy. Glasses and hearing aids. Tire installation. Online orders and travel. And the food court.",
+      "kicker": "THE OTHER CART",
+      "title": "Gas, glasses, tires… hot dogs",
+      "source": {
+        "figure": "Ancillary: gasoline, pharmacy, food court, optical, hearing aids, tire installation; other: e-commerce, travel",
+        "ref": "Costco 10-K FY2026, Item 7"
+      }
+    },
+    {
+      "id": "b7",
+      "type": "number",
+      "seconds": 3.99,
+      "narration": "Gasoline alone is about eleven dollars of every hundred.",
+      "title": "Gasoline, per $100",
+      "value": "~$11",
+      "comparison": "more than half of the outside pile",
+      "source": {
+        "figure": "Gasoline ≈ 11% of net sales",
+        "ref": "Costco 10-K FY2026, Item 1"
+      }
+    },
+    {
+      "id": "b8",
+      "type": "bars",
+      "seconds": 7.2,
+      "narration": "That pile grew about twenty percent in a year. The aisles grew about eight. Full breakdown on the channel.",
+      "title": "Sales growth in one year",
+      "data": [
+        {
+          "label": "The aisles",
+          "value": 8
+        },
+        {
+          "label": "Outside the aisles",
+          "value": 20
+        }
+      ],
+      "unit": "%",
+      "source": {
+        "figure": "Core +$17,136M (8%); ancillary & other +$10,199M (20%)",
+        "ref": "Costco 10-K FY2026, Item 7"
+      }
+    }
+  ],
+  "audio": "episodes/costco-hot-dog-short2/narration.mp3",
+  "captions": [
+    {
+      "start": 0.0,
+      "end": 1.55,
+      "text": "Take your Costco hundred."
+    },
+    {
+      "start": 1.78,
+      "end": 3.22,
+      "text": "About twenty-one dollars of"
+    },
+    {
+      "start": 3.19,
+      "end": 4.3,
+      "text": "it never reaches the"
+    },
+    {
+      "start": 4.26,
+      "end": 5.67,
+      "text": "warehouse aisles."
+    },
+    {
+      "start": 5.97,
+      "end": 7.25,
+      "text": "Picture your hundred as"
+    },
+    {
+      "start": 7.2,
+      "end": 8.4,
+      "text": "a grid of squares."
+    },
+    {
+      "start": 8.63,
+      "end": 9.93,
+      "text": "About thirty-nine go to"
+    },
+    {
+      "start": 9.89,
+      "end": 11.7,
+      "text": "packaged food and household"
+    },
+    {
+      "start": 11.63,
+      "end": 12.52,
+      "text": "basics."
+    },
+    {
+      "start": 12.83,
+      "end": 14.16,
+      "text": "About twenty-six go to"
+    },
+    {
+      "start": 14.12,
+      "end": 14.71,
+      "text": "TVs,"
+    },
+    {
+      "start": 14.63,
+      "end": 15.86,
+      "text": "tires and clothes."
+    },
+    {
+      "start": 16.13,
+      "end": 17.32,
+      "text": "Fresh food takes about"
+    },
+    {
+      "start": 17.28,
+      "end": 18.23,
+      "text": "fourteen."
+    },
+    {
+      "start": 18.53,
+      "end": 19.62,
+      "text": "And about twenty-one go"
+    },
+    {
+      "start": 19.58,
+      "end": 20.91,
+      "text": "outside the aisles."
+    },
+    {
+      "start": 21.2,
+      "end": 22.23,
+      "text": "Gas pumps."
+    },
+    {
+      "start": 22.18,
+      "end": 23.12,
+      "text": "The pharmacy."
+    },
+    {
+      "start": 23.23,
+      "end": 25.06,
+      "text": "Glasses and hearing aids."
+    },
+    {
+      "start": 25.03,
+      "end": 26.36,
+      "text": "Tire installation."
+    },
+    {
+      "start": 26.51,
+      "end": 28.66,
+      "text": "Online orders and travel."
+    },
+    {
+      "start": 28.8,
+      "end": 30.17,
+      "text": "And the food court."
+    },
+    {
+      "start": 30.47,
+      "end": 31.9,
+      "text": "Gasoline alone is about"
+    },
+    {
+      "start": 31.85,
+      "end": 33.06,
+      "text": "eleven dollars of every"
+    },
+    {
+      "start": 33.03,
+      "end": 33.77,
+      "text": "hundred."
+    },
+    {
+      "start": 34.07,
+      "end": 35.22,
+      "text": "That pile grew about"
+    },
+    {
+      "start": 35.15,
+      "end": 36.0,
+      "text": "twenty percent in a"
+    },
+    {
+      "start": 35.97,
+      "end": 36.44,
+      "text": "year."
+    },
+    {
+      "start": 36.73,
+      "end": 37.89,
+      "text": "The aisles grew about"
+    },
+    {
+      "start": 37.85,
+      "end": 38.44,
+      "text": "eight."
+    },
+    {
+      "start": 38.78,
+      "end": 39.89,
+      "text": "Full breakdown on the"
+    },
+    {
+      "start": 39.84,
+      "end": 40.58,
+      "text": "channel."
+    }
+  ]
+}
