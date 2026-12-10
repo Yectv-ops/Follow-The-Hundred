@@ -1,3 +1,9 @@
 work/*/out/
 __pycache__/
 *.pyc
+# Local secrets written by `elevenlabs onboard`
+/.env
+
+# local secrets (never commit: public repo)
+.env
+.env.*

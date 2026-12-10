@@ -8,13 +8,14 @@ Reads work/<slug>/episode.json, writes:
   work/<slug>/episode.built.json   (scene seconds fitted to the voice, captions for Shorts)
 """
 import base64
+import os
 import sys
 import tempfile
 from pathlib import Path
 
 import requests
 
-from common import PUBLIC, WORK, duration, env, load_json, run, save_json
+from common import PUBLIC, WORK, duration, load_json, run, save_json
 from timeline import FPS, TRANSITION_FRAMES, starts
 
 API = "https://api.elevenlabs.io/v1"
@@ -28,7 +29,11 @@ MIN_SCENE = 2.0
 
 
 def h():
-    return {"xi-api-key": env("ELEVEN_KEY")}
+    # ELEVEN_KEY (channel convention) or ELEVENLABS_API_KEY (ElevenLabs CLI/SDK convention)
+    key = os.environ.get("ELEVEN_KEY") or os.environ.get("ELEVENLABS_API_KEY")
+    if not key:
+        sys.exit("Set ELEVEN_KEY (or ELEVENLABS_API_KEY) in the environment settings.")
+    return {"xi-api-key": key}
 
 
 def remaining() -> int:
