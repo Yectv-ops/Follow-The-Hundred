@@ -6,7 +6,7 @@ English-language faceless YouTube channel for a US audience (formerly "Verified 
 
 ## 1. Hard rules
 
-- Nothing is published without the owner's explicit approval in the run's session.
+- Publishing: on 2026-12-10 the owner chose "Evet, onaysız otomatik yayın": the weekly scheduled run (`pipeline/WEEKLY.md`) schedules each long video in Buffer WITHOUT per-episode approval, but only after the independent fact check says APPROVED and every check in WEEKLY.md passes; if any gate fails, nothing is published and the owner is notified. Anything outside that runbook still needs the owner's explicit approval.
 - API keys are environment variables only. Never write a key into any file, commit, log or message. This repo is PUBLIC.
 - Never use the ElevenLabs connector (that is another channel's account); use the REST API with `$ELEVEN_KEY`.
 - Buffer: organization `6b10adc856f21532041c22bb`, channel `6b10bbeb8541f09ecb27293c` ONLY. Never touch another channel.
