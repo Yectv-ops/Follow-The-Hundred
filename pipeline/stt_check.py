@@ -2,7 +2,8 @@
 
     python pipeline/stt_check.py <video.mp4> <episode.built.json> [--max-wer 0.08]
 
-Local faster-whisper (no API credits). Prints word error rate and the worst mismatching scenes;
+Local faster-whisper by default (no API credits; needs the model from huggingface).
+--engine eleven uses ElevenLabs Scribe via REST with $ELEVEN_KEY / $ELEVENLABS_API_KEY (cloud fallback when huggingface is blocked). Prints word error rate and the worst mismatching scenes;
 exits 1 if WER is above the limit.
 """
 import argparse
@@ -26,19 +27,39 @@ def wer(ref: list[str], hyp: list[str]) -> float:
     return d[-1] / max(len(ref), 1)
 
 
+def eleven_stt(video: str) -> str:
+    import os, subprocess, tempfile, requests
+    key = os.environ.get("ELEVEN_KEY") or os.environ.get("ELEVENLABS_API_KEY")
+    if not key:
+        sys.exit("Set ELEVEN_KEY (or ELEVENLABS_API_KEY) in the environment.")
+    with tempfile.TemporaryDirectory() as d:
+        mp3 = f"{d}/a.mp3"
+        subprocess.run(["ffmpeg", "-loglevel", "error", "-y", "-i", video, "-vn", "-ac", "1", "-b:a", "64k", mp3], check=True)
+        with open(mp3, "rb") as f:
+            r = requests.post("https://api.elevenlabs.io/v1/speech-to-text", headers={"xi-api-key": key},
+                              data={"model_id": "scribe_v1", "language_code": "en", "tag_audio_events": "false"},
+                              files={"file": ("a.mp3", f, "audio/mpeg")}, timeout=600)
+    r.raise_for_status()
+    return r.json()["text"]
+
+
 def main() -> None:
     ap = argparse.ArgumentParser()
     ap.add_argument("video")
     ap.add_argument("episode")
     ap.add_argument("--max-wer", type=float, default=0.08)
     ap.add_argument("--model", default="small.en")
+    ap.add_argument("--engine", choices=["whisper", "eleven"], default="whisper")
     a = ap.parse_args()
-    from faster_whisper import WhisperModel
 
     ep = json.load(open(a.episode))
     script = " ".join(s.get("narration", "") for s in ep["scenes"])
-    segs, _ = WhisperModel(a.model, device="cpu", compute_type="int8").transcribe(a.video, language="en")
-    heard = " ".join(s.text for s in segs)
+    if a.engine == "eleven":
+        heard = eleven_stt(a.video)
+    else:
+        from faster_whisper import WhisperModel
+        segs, _ = WhisperModel(a.model, device="cpu", compute_type="int8").transcribe(a.video, language="en")
+        heard = " ".join(s.text for s in segs)
     # numbers: whisper may write "1.50" where the script says "a dollar fifty" — review flagged lines by ear
     w = wer(norm(script), norm(heard))
     print(f"WER {w:.1%} (limit {a.max_wer:.0%})")
